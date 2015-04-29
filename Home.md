@@ -14,5 +14,6 @@ dandelion's laboratory
 ## Link
 - 過去のwiki <http://www.atinfinity.info/wiki/>
 - blog <http://www.atinfinity.info/blog/>
-- github <https://github.com/atinfinity>
+- GitHub <https://github.com/atinfinity>
+- Gists <https://gist.github.com/atinfinity>
 - 連載記事 [OpenCV入門 - Build Insider](http://www.buildinsider.net/small/opencv/)
