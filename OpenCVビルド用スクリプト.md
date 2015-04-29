@@ -1,0 +1,29 @@
+OpenCVビルド用スクリプト
+-----
+過去に公開した「OpenCVビルド用スクリプト」をプラットフォーム，OpenCVバージョン毎にまとめました．
+
+# Windows
+## 2.4.x
+| OpenCVバージョン | ビルド用スクリプト |
+|:--|:--|
+| 2.4.9 | [opencv2.4.9_build_vs2012_x64.bat](https://gist.github.com/atinfinity/4e2f831cd078294cd541) |
+| 2.4.10.1 | [opencv2.4.10.1_build_vs2012_x64.bat](https://gist.github.com/atinfinity/2ce87cbc5d651b58bee5) |
+
+## 3.0.x
+| OpenCVバージョン | ビルド用スクリプト |
+|:--|:--|
+| 3.0-alpha | [opencv3.0-alpha_build_vs2012_x64.bat](https://gist.github.com/atinfinity/89d50a69f60b2a94aef3) |
+| 3.0-beta | [opencv3.0-beta_build_vs2012_x64.bat](https://gist.github.com/atinfinity/4e329a8a821c61f3a956) |
+| 3.0-rc1 | [opencv3.0-rc1_build_vs2012_x64.bat](https://gist.github.com/atinfinity/73ef649afbf2b8b44d0f) |
+
+# Linux
+## 2.4.x
+| OpenCVバージョン | ディストリビューション | ビルド用スクリプト |
+|:--|:--|:--|
+| 2.4.9 | CentOS 6.5 | [opencv2.4.9_build-centos6.5.sh](https://gist.github.com/atinfinity/0b828222291992dd5873) |
+| 2.4.9 | Ubuntu14.10 | [opencv2.4.9_build-ubuntu14.10.sh](https://gist.github.com/atinfinity/259249a2ef787e358e72) |
+
+## 3.0.x
+| OpenCVバージョン | ディストリビューション | ビルド用スクリプト |
+|:--|:--|:--|
+| 3.0-rc1 | Ubuntu14.10 | [opencv3.0-rc1_build-ubuntu14.10.sh](https://gist.github.com/atinfinity/65dcb0e6da4f3c5d6156) |
