@@ -1,8 +1,6 @@
 OpenCVを使ったラベリング
 -----
 
-<script src="https://gist.github.com/atinfinity/e725e659b4bd68fb3fb4.js"></script>
-
 ```C++
 #include <opencv2/core/core.hpp>
 #include <opencv2/imgproc.hpp>
