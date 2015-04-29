@@ -3,6 +3,7 @@ dandelion's laboratory
 ここはdandelionの備忘録をまとめたページです．
 
 ## Menu 
+- [[OpenCV]]
 
 ## Contact
 質問等ありましたら，  
