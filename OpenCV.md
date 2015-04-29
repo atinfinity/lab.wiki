@@ -12,3 +12,4 @@ OpenCV
 ### 小ネタ
 - [[OpenCVメモリ使用量計測]]
 - [[OpenCVを使ったラベリング]]
+- [[OpenCVビルド情報、CUDA情報取得]]
