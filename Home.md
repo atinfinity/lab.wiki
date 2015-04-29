@@ -12,6 +12,6 @@ dandelion's laboratory
 までメールにてご連絡ください．
 
 ## Link
-* 過去のwiki <http://www.atinfinity.info/wiki/>
-* blog <http://www.atinfinity.info/blog/>
-* 連載記事 [OpenCV入門 - Build Insider](http://www.buildinsider.net/small/opencv/)
+- 過去のwiki <http://www.atinfinity.info/wiki/>
+- blog <http://www.atinfinity.info/blog/>
+- 連載記事 [OpenCV入門 - Build Insider](http://www.buildinsider.net/small/opencv/)
