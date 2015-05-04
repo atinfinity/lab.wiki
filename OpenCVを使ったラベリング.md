@@ -63,5 +63,5 @@ int main( int argc, const char** argv )
 * 便利なユーティリティ関数も用意されている．ライセンスも修正BSDなので使いやすい．
 * ただし，OpenCVのMatを直接扱えない．
 
-### cv::findContours関数を使って自前実装
+### [cv::findContoursメソッド](http://docs.opencv.org/2.4.11/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html#findcontours)を使って自前実装
 * もともとラベリング専用の関数ではないので使い勝手はイマイチ（ユーティリティ関数も自作する必要あり）．
