@@ -27,19 +27,20 @@ OpenCV 3.0からラベリング専用APIが提供されるようになるため�
 
 int main( int argc, const char** argv )
 {
-    // source image
+    // グレースケールで画像読み込み
     cv::Mat src = cv::imread("input.bmp", cv::IMREAD_GRAYSCALE);
 
-    // image thresholding
+    // 二値化
     cv::Mat bin;
-    cv::threshold(src, bin, 0, 255, cv::THRESH_BINARY|cv::THRESH_OTSU);
+    cv::threshold(src, bin, 0, 255, cv::THRESH_BINARY | cv::THRESH_OTSU);
 
-    // image for labeling
+    // ラベル用画像生成(※CV_32S or CV_16Uにする必要あり)
     cv::Mat labelImage(src.size(), CV_32S);
 
+    // ラベリング実行．戻り値がラベル数．また，このサンプルでは8近傍でラベリングする．
     int nLabels = cv::connectedComponents(bin, labelImage, 8);
 
-    // generate the color of label
+    // ラベリング結果の描画色を決定
     std::vector<cv::Vec3b> colors(nLabels);
     colors[0] = cv::Vec3b(0, 0, 0);
     for(int label = 1; label < nLabels; ++label)
@@ -47,7 +48,7 @@ int main( int argc, const char** argv )
         colors[label] = cv::Vec3b((rand()&255), (rand()&255), (rand()&255));
     }
 
-    // draw labeled area
+    // ラベリング結果の描画
     cv::Mat dst(src.size(), CV_8UC3);
     for(int y = 0; y < dst.rows; ++y)
     {
