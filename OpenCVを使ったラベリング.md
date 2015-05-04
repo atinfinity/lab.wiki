@@ -55,7 +55,13 @@ int main( int argc, const char** argv )
 ```
 
 ## その他の実現方法
-### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)を使う
+### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)
 * pthreadを用いて並列化されており，OpenCVとの親和性も高い．
-* 2014年3月で更新が止まっている．た，ライセンスがGNU LGPL v3なので用途によってはネック．
+* 2014年3月で更新が止まっている．ただし，ライセンスがGNU LGPL v3なので用途によってはネック．
 
+### [Labelingクラス](http://oshiro.bpe.es.osaka-u.ac.jp/people/staff/imura/products/labeling)
+* 便利なユーティリティ関数も用意されている．ライセンスも修正BSDなので使いやすい．
+* ただし，OpenCVのMatを直接扱えない．
+
+### cv::findContours関数を使って自前実装
+* もともとラベリング専用の関数ではないので使い勝手はイマイチ（ユーティリティ関数も自作する必要あり）．
