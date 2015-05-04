@@ -3,7 +3,7 @@ OpenCVメモリ使用量計測
 
 ## 使い方
 1. [OpenCVメモリ使用量計測機能が入ったソース](https://github.com/BloodAxe/opencv/tree/memory-snapshots)を取得する
-2. 必要な箇所をマージする
+2. 必要な箇所をマージする（後程追記します）
 3. CMakeオプション<code>ENABLE_MEMORY_SNAPSHOTS</code>をONにしてOpenCVをビルドする
 4. OpenCVを利用したプログラム中で計測したい箇所を<code>MEASURE_MEMORY</code>マクロで囲む
 
