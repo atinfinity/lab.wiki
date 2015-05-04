@@ -1,6 +1,16 @@
 OpenCVを使ったラベリング
 -----
 
+## はじめに
+OpenCV 3.0からラベリング専用APIが提供されるので，このAPIを使うことで簡単にラベリングを行うことができる．
+
+### 簡易版API
+<code>int connectedComponents(InputArray image, OutputArray labels, int connectivity=8, int ltype=CV_32S)</code>
+
+### 詳細な情報（面積，重心，幅，高さ etc...）を取得できるAPI
+<code>int connectedComponentsWithStats(InputArray image, OutputArray labels, OutputArray stats, OutputArray centroids, int connectivity=8, int ltype=CV_32S)
+</code>
+
 ## サンプルコード
 ```C++
 #include <opencv2/core/core.hpp>
