@@ -1,6 +1,32 @@
 OpenCVメモリ使用量計測
 -----
 
+## 使い方
+1. [OpenCVメモリ使用量計測機能が入ったソース](https://github.com/BloodAxe/opencv/tree/memory-snapshots)を取得する
+2. 必要な箇所をマージする
+3. CMakeオプション<code>ENABLE_MEMORY_SNAPSHOTS</code>をONにしてOpenCVをビルドする
+4. OpenCVを利用したプログラム中で計測したい箇所を<code>MEASURE_MEMORY</code>マクロで囲む
+
+## MEASURE_MEMORYマクロの処理内容
+
+```C++
+#define MEASURE_MEMORY(x) { \
+    size_t memOnStart = cv::memorySnapshot().allocatedMemory; x;\
+    size_t memOnEnd  = cv::memorySnapshot().allocatedMemory;     \
+    std::cout << #x << "," << "\t" << memOnStart / (1024.0*1024.0) << "[MB]" << \
+    " -> " << \
+    memOnEnd / (1024.0*1024.0) << "[MB]" << std::endl; }
+```
+
+* 処理xを行う前のOpenCVメモリ使用量（memOnStart）を取得する
+* 処理xを実行する
+* 処理xを行った後のOpenCVメモリ使用量（memOnEnd）を取得する
+* memOnStart、 memOnEndの値を標準出力する
+
+## 注意点
+
+## サンプルコード
+
 ```C++
 #include <opencv2/core/core.hpp>
 #include <opencv2/imgcodecs.hpp>
@@ -28,4 +54,11 @@ int main(int argc, char** argv)
     MEASURE_MEMORY(dst.release());
     return 0;
 }
+```
+
+## 標準出力結果
+```
+src = cv::imread("lena.jpg", cv::IMREAD_COLOR), 0.332099[MB] -> 1.0821[MB]
+cv::resize(src, dst, cv::Size(), 5.0, 5.0),     1.0821[MB] -> 19.8321[MB]
+dst.release(),  19.8321[MB] -> 1.0821[MB]
 ```
