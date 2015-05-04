@@ -1,6 +1,9 @@
 OpenCVメモリ使用量計測
 -----
 
+## はじめに
+[Hacking OpenCV for fun and profit](http://computer-vision-talks.com/articles/hacking-opencv-for-fun-and-profit/)というブログ記事にて「OpenCVを拡張したメモリ使用量計測方法」が紹介されていたので，ここではその機能について紹介します．
+
 ## 使い方
 1. [OpenCVメモリ使用量計測機能が入ったソース](https://github.com/BloodAxe/opencv/tree/memory-snapshots)を取得する
 2. 必要な箇所をマージする（後程追記します）
