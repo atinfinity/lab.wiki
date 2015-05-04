@@ -52,3 +52,9 @@ int main( int argc, const char** argv )
     return 0;
 }
 ```
+
+## その他の実現方法
+### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)を使う
+* pthreadを用いて並列化されており，OpenCVとの親和性も高い．
+* 2014年3月で更新が止まっている．た，ライセンスがGNU LGPL v3なので用途によってはネック．
+
