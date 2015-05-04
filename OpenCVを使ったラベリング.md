@@ -1,6 +1,7 @@
 OpenCVを使ったラベリング
 -----
 
+## サンプルコード
 ```C++
 #include <opencv2/core/core.hpp>
 #include <opencv2/imgproc.hpp>
