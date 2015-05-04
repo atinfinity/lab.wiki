@@ -2,7 +2,7 @@ OpenCVを使ったラベリング
 -----
 
 ## はじめに
-OpenCV 3.0からラベリング専用APIが提供されるので，このAPIを使うことで簡単にラベリングを行うことができる．
+OpenCV 3.0からラベリング専用APIが提供されるようになるため，このAPIを使うことで簡単にラベリングを行うことができる．
 
 ### 簡易版API
 <code>int connectedComponents(InputArray image, OutputArray labels, int connectivity=8, int ltype=CV_32S)</code>
