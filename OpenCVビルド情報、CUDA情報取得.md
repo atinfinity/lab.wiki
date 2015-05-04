@@ -13,16 +13,16 @@ OpenCVビルド情報、CUDA情報取得
 ## サンプルコード
 ```C++
 #include <opencv2/core.hpp>
-#include <opencv2/core/cuda.hpp>
 #include <opencv2/core/utility.hpp>
+#include <opencv2/core/cuda.hpp>
 #include <iostream>
 
 int main(int argc, const char* argv[])
 {
-    //(1) Build Information
+    // (1) OpenCVビルド情報を表示する
     std::cout << cv::getBuildInformation() << std::endl;
 
-    //(2) CUDA Information
+    // (2) CUDA情報を表示する
     cv::cuda::printShortCudaDeviceInfo(cv::cuda::getDevice());
     return 0;
 }
