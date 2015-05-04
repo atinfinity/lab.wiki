@@ -24,6 +24,8 @@ OpenCVメモリ使用量計測
 * memOnStart、 memOnEndの値を標準出力する
 
 ## 注意点
+* OpenCV APIが使用するメモリ量しか計測できない
+* CMakeオプション<code>ENABLE_MEMORY_SNAPSHOTS</code>をONにしたOpenCVビルドでしか計測できない
 
 ## サンプルコード
 
