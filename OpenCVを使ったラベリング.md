@@ -87,6 +87,10 @@ int main( int argc, const char** argv )
 
 ## 実行例
 
+| 入力 | 出力 |
+|:--:|:--:|
+| ![AAAA](http://atinfinity.info/opencv/sample/labeling_sample/src.png "AAA")| ![BBB](http://atinfinity.info/opencv/sample/labeling_sample/dst.png "BBB") |
+
 ## その他の実現方法
 ### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)
 * pthreadを用いて並列化されており，OpenCVとの親和性も高い．
