@@ -53,11 +53,29 @@ OpenCV bindingまとめ
 |:--|:--|
 | Cv | <https://metacpan.org/release/Cv> |
 
+## Haskell
+
+| プロジェクト名 | URL |
+|:--|:--|
+| HOpenCV | <https://github.com/sinelaw/HOpenCV> |
+
 ## Gauche
 
 | プロジェクト名 | URL |
 |:--|:--|
 | Gauche-CV | <https://github.com/aharisu/Gauche-CV> |
+
+## node.js
+
+| プロジェクト名 | URL |
+|:--|:--|
+| node-opencv | <https://github.com/peterbraden/node-opencv> |
+
+## Common Lisp
+
+| プロジェクト名 | URL |
+|:--|:--|
+| cl-opencv | <https://github.com/ryepup/cl-opencv> |
 
 ## openFramworks's addon
 
