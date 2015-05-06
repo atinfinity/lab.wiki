@@ -33,3 +33,9 @@ OpenCV bindingまとめ
 |:--|:--|
 | Delphi-OpenCV | <https://github.com/Laex/Delphi-OpenCV> |
 | DelphiOpenCV | <http://netakiri.net/labo/cv_preparation.shtml> |
+
+## Perl
+
+| プロジェクト名 | URL |
+|:--|:--|
+| Cv | <https://metacpan.org/release/Cv> |
