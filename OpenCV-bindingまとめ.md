@@ -13,3 +13,10 @@ OpenCV bindingまとめ
 | プロジェクト名 | URL |
 |:--|:--|
 | JavaCV | <https://github.com/bytedeco/javacv> |
+
+## Ruby
+
+| プロジェクト名 | URL |
+|:--|:--|
+| ruby-opencv | <https://github.com/ruby-opencv/ruby-opencv> |
+| ropencv | <https://github.com/d-alex/ropencv> |
