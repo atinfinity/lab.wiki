@@ -18,7 +18,7 @@ OpenCV bindingまとめ
 
 | プロジェクト名 | URL |
 |:--|:--|
-| ofxOpenCv（バンドルされているアドオン） | <https://github.com/openframeworks/openFrameworks/tree/master/addons/ofxOpenCv> |
+| ofxOpenCv（バンドルのアドオン） | <https://github.com/openframeworks/openFrameworks/tree/master/addons/ofxOpenCv> |
 | ofxCv | <https://github.com/kylemcdonald/ofxCv> |
 
 ## Ruby
