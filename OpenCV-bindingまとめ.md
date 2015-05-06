@@ -71,6 +71,12 @@ OpenCV bindingまとめ
 |:--|:--|
 | node-opencv | <https://github.com/peterbraden/node-opencv> |
 
+## Julia
+
+| プロジェクト名 | URL |
+|:--|:--|
+| Julia-OpenCV-binding | <https://github.com/Daetalus/Julia-OpenCV-binding> |
+
 ## Common Lisp
 
 | プロジェクト名 | URL |
