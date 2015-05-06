@@ -53,6 +53,11 @@ OpenCV bindingまとめ
 |:--|:--|
 | Cv | <https://metacpan.org/release/Cv> |
 
+## PHP
+| プロジェクト名 | URL |
+|:--|:--|
+| OpenCV-for-PHP | <https://github.com/mgdm/OpenCV-for-PHP> |
+
 ## Haskell
 
 | プロジェクト名 | URL |
