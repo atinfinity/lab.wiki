@@ -14,13 +14,6 @@ OpenCV bindingまとめ
 |:--|:--|
 | JavaCV | <https://github.com/bytedeco/javacv> |
 
-## openFramworks's addon
-
-| プロジェクト名 | URL |
-|:--|:--|
-| ofxOpenCv | <https://github.com/openframeworks/openFrameworks/tree/master/addons/ofxOpenCv> |
-| ofxCv | <https://github.com/kylemcdonald/ofxCv> |
-
 ## Ruby
 
 | プロジェクト名 | URL |
@@ -65,3 +58,9 @@ OpenCV bindingまとめ
 | プロジェクト名 | URL |
 |:--|:--|
 | Gauche-CV | <https://github.com/aharisu/Gauche-CV> |
+
+## openFramworks's addon
+
+| プロジェクト名 | URL |
+|:--|:--|
+| ofxCv | <https://github.com/kylemcdonald/ofxCv> |
