@@ -39,3 +39,9 @@ OpenCV bindingまとめ
 | プロジェクト名 | URL |
 |:--|:--|
 | Cv | <https://metacpan.org/release/Cv> |
+
+## Gauche
+
+| プロジェクト名 | URL |
+|:--|:--|
+| Gauche-CV | <https://github.com/aharisu/Gauche-CV> |
