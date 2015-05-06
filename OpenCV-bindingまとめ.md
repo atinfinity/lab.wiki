@@ -41,6 +41,19 @@ OpenCV bindingまとめ
 | Delphi-OpenCV | <https://github.com/Laex/Delphi-OpenCV> |
 | DelphiOpenCV | <http://netakiri.net/labo/cv_preparation.shtml> |
 
+## D
+
+| プロジェクト名 | URL |
+|:--|:--|
+| cv4d | <https://github.com/shoo/cv4d> |
+
+## Go
+
+| プロジェクト名 | URL |
+|:--|:--|
+| go-opencv | <https://github.com/lazywei/go-opencv> |
+
+
 ## Perl
 
 | プロジェクト名 | URL |
