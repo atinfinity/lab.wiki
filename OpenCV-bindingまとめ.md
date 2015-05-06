@@ -20,3 +20,16 @@ OpenCV bindingまとめ
 |:--|:--|
 | ruby-opencv | <https://github.com/ruby-opencv/ruby-opencv> |
 | ropencv | <https://github.com/d-alex/ropencv> |
+
+## Lua
+
+| プロジェクト名 | URL |
+|:--|:--|
+| LuaCV | <https://github.com/egonSchiele/luacv> |
+
+## Delphi
+
+| プロジェクト名 | URL |
+|:--|:--|
+| Delphi-OpenCV | <https://github.com/Laex/Delphi-OpenCV> |
+| DelphiOpenCV | <http://netakiri.net/labo/cv_preparation.shtml> |
