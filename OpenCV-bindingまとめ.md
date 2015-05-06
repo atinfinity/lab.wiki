@@ -14,6 +14,12 @@ OpenCV bindingまとめ
 |:--|:--|
 | JavaCV | <https://github.com/bytedeco/javacv> |
 
+## Python
+
+| プロジェクト名 | URL |
+|:--|:--|
+| SimpleCV | <http://simplecv.org/> |
+
 ## Ruby
 
 | プロジェクト名 | URL |
@@ -54,9 +60,16 @@ OpenCV bindingまとめ
 | Cv | <https://metacpan.org/release/Cv> |
 
 ## PHP
+
 | プロジェクト名 | URL |
 |:--|:--|
 | OpenCV-for-PHP | <https://github.com/mgdm/OpenCV-for-PHP> |
+
+## Processing
+
+| プロジェクト名 | URL |
+|:--|:--|
+| opencv-processing | <https://github.com/atduskgreg/opencv-processing> |
 
 ## Haskell
 
