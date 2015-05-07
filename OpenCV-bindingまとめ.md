@@ -1,6 +1,9 @@
 OpenCV bindingまとめ
 -----
 
+## 目次
+- [Python](#Python)
+
 ## .NET Framework
 
 | プロジェクト名 | URL |
@@ -14,7 +17,7 @@ OpenCV bindingまとめ
 |:--|:--|
 | JavaCV | <https://github.com/bytedeco/javacv> |
 
-## Python
+## Python <a name="Python"></a>
 
 | プロジェクト名 | URL |
 |:--|:--|
