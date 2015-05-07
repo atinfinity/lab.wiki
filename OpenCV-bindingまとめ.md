@@ -15,7 +15,9 @@ OpenCV bindingまとめ
 - [Haskell](#Haskell)
 - [Gauche](#Gauche)
 - [node.js](#nodejs)
-
+- [Julia](#Julia)
+- [Common Lisp](#cl)
+- [openFramworks's addon](#ofxAddon)
 ---
 
 <a name="dotNet"></a>
@@ -120,18 +122,21 @@ OpenCV bindingまとめ
 |:--|:--|
 | node-opencv | <https://github.com/peterbraden/node-opencv> |
 
+<a name="Julia"></a>
 ## Julia
 
 | プロジェクト名 | URL |
 |:--|:--|
 | Julia-OpenCV-binding | <https://github.com/Daetalus/Julia-OpenCV-binding> |
 
+<a name="cl"></a>
 ## Common Lisp
 
 | プロジェクト名 | URL |
 |:--|:--|
 | cl-opencv | <https://github.com/ryepup/cl-opencv> |
 
+<a name="ofxAddon"></a>
 ## openFramworks's addon
 
 | プロジェクト名 | URL |
