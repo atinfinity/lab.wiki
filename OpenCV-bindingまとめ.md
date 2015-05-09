@@ -5,6 +5,7 @@ OpenCV bindingまとめ
 - [Java](#Java)
 - [Python](#Python)
 - [Ruby](#Ruby)
+- [Rust](#Rust)
 - [Lua](#Lua)
 - [Delphi](#Delphi)
 - [D](#D)
@@ -50,6 +51,13 @@ OpenCV bindingまとめ
 |:--|:--|
 | ruby-opencv | <https://github.com/ruby-opencv/ruby-opencv> |
 | ropencv | <https://github.com/d-alex/ropencv> |
+
+<a name="Rust"></a>
+## Rust
+
+| プロジェクト名 | URL |
+|:--|:--|
+| opencv-rust | <https://github.com/kali/opencv-rust> |
 
 <a name="Lua"></a>
 ## Lua
