@@ -86,14 +86,14 @@ int main( int argc, const char** argv )
 ```
 
 ## 実行例
-
-| 入力 |
-|:--:|
 | ![AAAA](http://atinfinity.info/opencv/sample/labeling_sample/src.png "AAA")|
-
-| 出力 |
 |:--:|
+| 入力画像 |
+
 | ![BBB](http://atinfinity.info/opencv/sample/labeling_sample/dst.png "BBB") |
+|:--:|
+| 出力画像 |
+
 
 ## その他の実現方法
 ### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)
