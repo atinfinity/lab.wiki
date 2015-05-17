@@ -1,7 +1,7 @@
 OpenCVビルド情報、CUDA情報取得
 -----
 ## OpenCVビルド情報取得
-<code>cv::getBuildInformation</code>メソッドを使うことでOpenCVビルド時のカスタマイズ情報を取得することができます．詳細は[公式APIドキュメントの説明](http://docs.opencv.org/2.4.11/modules/core/doc/utility_and_system_functions_and_macros.html#getbuildinformation)を参照ください．
+<code>cv::getBuildInformation</code>メソッドを使うことでOpenCVビルド時のカスタマイズ情報を取得することができます．詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0-rc1/db/de0/group__core__utils.html#ga0ae377100bc03ce22322926bba7fdbb5)を参照ください．
 
 ※このAPIを使うには<code>opencv2/core/utility.hpp</code>をインクルードする必要があります．
 
@@ -29,4 +29,4 @@ int main(int argc, const char* argv[])
 ```
 
 ## 備考
-筆者は[OpenCV 2.4.11](https://github.com/Itseez/opencv/releases/tag/2.4.11)で動作確認しました．
+筆者は[OpenCV 3.0.0-rc1](https://github.com/Itseez/opencv/releases/tag/3.0.0-rc1)で動作確認しました．
