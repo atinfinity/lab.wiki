@@ -29,6 +29,8 @@ int main(int argc, const char* argv[])
 ```
 
 ## 出力例
+筆者の環境における各関数の出力例を以下に示します．
+
 ### cv::getBuildInformation出力例
 ```
 General configuration for OpenCV 3.0.0-rc1 =====================================
