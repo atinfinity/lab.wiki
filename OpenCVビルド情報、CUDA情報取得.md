@@ -29,6 +29,131 @@ int main(int argc, const char* argv[])
 ```
 
 ## 出力例
+### cv::getBuildInformation出力例
+```
+General configuration for OpenCV 3.0.0-rc1 =====================================
+  Version control:               unknown
+
+  Platform:
+    Host:                        Windows 6.2 AMD64
+    CMake:                       3.2.1
+    CMake generator:             Visual Studio 11 2012 Win64
+    CMake build tool:            C:/Windows/Microsoft.NET/Framework/v4.0.30319/MSBuild.exe
+    MSVC:                        1700
+
+  C/C++:
+    Built as dynamic libs?:      YES
+    C++ Compiler:                C:/Program Files (x86)/Microsoft Visual Studio 11.0/VC/bin/x86_amd64/cl.exe  (ver 17.0.61030.0)
+    C++ flags (Release):         /DWIN32 /D_WINDOWS /W4 /GR /EHa  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /wd4251 /wd4324 /MP12  /MD /O2 /Ob2 /D NDEBUG  /Zi
+    C++ flags (Debug):           /DWIN32 /D_WINDOWS /W4 /GR /EHa  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /wd4251 /wd4324 /MP12  /D_DEBUG /MDd /Zi /Ob0 /Od /RTC1 
+    C Compiler:                  C:/Program Files (x86)/Microsoft Visual Studio 11.0/VC/bin/x86_amd64/cl.exe
+    C flags (Release):           /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi    /MP12  /MD /O2 /Ob2 /D NDEBUG  /Zi
+    C flags (Debug):             /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi    /MP12  /D_DEBUG /MDd /Zi /Ob0 /Od /RTC1 
+    Linker flags (Release):      /machine:x64  /INCREMENTAL:NO  /debug
+    Linker flags (Debug):        /machine:x64  /debug /INCREMENTAL 
+    Precompiled headers:         YES
+
+  OpenCV modules:
+    To be built:                 hal cudev core cudaarithm flann imgproc ml video cudabgsegm cudafilters cudaimgproc cudawarping imgcodecs photo shape videoio highgui objdetect ts features2d calib3d cudafeatures2d cudalegacy cudaobjdetect cudaoptflow cudastereo stitching superres videostab python3
+    Disabled:                    cudacodec python2 world
+    Disabled by dependency:      -
+    Unavailable:                 androidcamera java viz
+
+  Windows RT support:            NO
+
+  GUI: 
+    QT:                          NO
+    Win32 UI:                    YES
+    OpenGL support:              NO
+    VTK support:                 NO
+
+  Media I/O: 
+    ZLib:                        build (ver 1.2.8)
+    JPEG:                        build (ver 90)
+    WEBP:                        build (ver 0.3.1)
+    PNG:                         build (ver 1.5.12)
+    TIFF:                        build (ver 42 - 4.0.2)
+    JPEG 2000:                   build (ver 1.900.1)
+    OpenEXR:                     build (ver 1.7.1)
+    GDAL:                        NO
+
+  Video I/O:
+    Video for Windows:           NO
+    DC1394 1.x:                  NO
+    DC1394 2.x:                  NO
+    FFMPEG:                      YES (prebuilt binaries)
+      codec:                     YES (ver 55.18.102)
+      format:                    YES (ver 55.12.100)
+      util:                      YES (ver 52.38.100)
+      swscale:                   YES (ver 2.3.100)
+      resample:                  NO
+      gentoo-style:              YES
+    OpenNI:                      NO
+    OpenNI PrimeSensor Modules:  NO
+    OpenNI2:                     NO
+    PvAPI:                       NO
+    GigEVisionSDK:               NO
+    DirectShow:                  YES
+    Media Foundation:            YES
+    XIMEA:                       NO
+    Intel PerC:                  NO
+
+  Other third-party libraries:
+    Use IPP:                     NO
+    Use IPP Async:               NO
+    Use Eigen:                   YES (ver 3.2.2)
+    Use TBB:                     YES (ver 4.3 interface 8003)
+    Use OpenMP:                  NO
+    Use GCD                      NO
+    Use Concurrency              NO
+    Use C=:                      NO
+    Use Cuda:                    YES (ver 6.5)
+    Use OpenCL:                  YES
+
+  NVIDIA CUDA
+    Use CUFFT:                   YES
+    Use CUBLAS:                  YES
+    USE NVCUVID:                 NO
+    NVIDIA GPU arch:             30
+    NVIDIA PTX archs:
+    Use fast math:               NO
+
+  OpenCL:
+    Version:                     dynamic
+    Include path:                C:/dev/opencv-3.0.0-rc1/3rdparty/include/opencl/1.2
+    Use AMDFFT:                  NO
+    Use AMDBLAS:                 NO
+
+  Python 2:
+    Interpreter:                 C:/Python34/python.exe (ver 3.4.3)
+
+  Python 3:
+    Interpreter:                 C:/Python34/python.exe (ver 3.4.3)
+    Libraries:                   C:/Python34/libs/python34.lib (ver 3.4.3)
+    numpy:                       C:/Python34/lib/site-packages/numpy/core/include (ver 1.9.2)
+    packages path:               C:/Python34/Lib/site-packages
+
+  Python (for build):            C:/Python34/python.exe
+
+  Java:
+    ant:                         NO
+    JNI:                         NO
+    Java wrappers:               NO
+    Java tests:                  NO
+
+  Matlab:
+    mex:                         NO
+
+  Tests and samples:
+    Tests:                       NO
+    Performance tests:           NO
+    C/C++ Examples:              NO
+
+  Install path:                  C:/dev/opencv-3.0.0-rc1/build/install
+
+  cvconfig.h is in:              C:/dev/opencv-3.0.0-rc1/build
+-----------------------------------------------------------------
+```
 ### cv::cuda::printShortCudaDeviceInfo出力例
 ```
 Device 0:  "GeForce GTX 680"  2048Mb, sm_30, 1536 cores, Driver/Runtime ver.6.50/6.50
