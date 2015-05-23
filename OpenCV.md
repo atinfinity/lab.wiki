@@ -13,7 +13,7 @@ OpenCV
 - [[OpenCV bindingまとめ]]
 
 ### Python I/F関連
-- [[画像の幅、高さ、チャンネル数、depth取得]]
+- [[[opencv/python]画像の幅、高さ、チャンネル数、depth取得]]
 
 ### 小ネタ
 - [[OpenCVメモリ使用量計測]]
