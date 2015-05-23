@@ -8,6 +8,8 @@ import sys
 
 if __name__ == "__main__":
     img = cv2.imread("lena.jpg", cv2.IMREAD_UNCHANGED)
+
+    # 画像ファイルの読み込みに失敗したらエラー終了
     if img is None:
         print("Failed to load image file.")
         sys.exit(1)
