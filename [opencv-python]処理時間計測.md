@@ -52,6 +52,6 @@ cv2.useOptimized: True
 ```
 
 ## 備考
-筆者は以下の環境でで作確認しました．
+筆者は以下の環境で作確認しました．
 - [OpenCV 3.0.0-rc1](https://github.com/Itseez/opencv/releases/tag/3.0.0-rc1)
 - Python 3.4.3 64bit
