@@ -25,3 +25,11 @@ if __name__ == "__main__":
     print("channels: " + str(channels))
     print("dtype: " + str(img.dtype))
 ```
+
+## 標準出力結果
+```
+width: 512
+height: 512
+channels: 3
+dtype: uint8
+```
