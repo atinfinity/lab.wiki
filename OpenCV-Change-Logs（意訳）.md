@@ -4,7 +4,7 @@ June, 2015
 3.0 rc1から以下の変更点があります．
 
 ![](http://code.opencv.org/attachments/949/bug.png)
-- <http://code.opencv.org/projects/opencv/issues>で報告された200以上のバグ修正（ドキュメントやビルドスクリプト，python wrappers，core，imgproc，photo，features2d，objdetect， contribモジュールやパフォーマンス改善などの多くの修正も含みます）．
+- <http://code.opencv.org/projects/opencv/issues>で報告された200以上のバグ修正（ドキュメントやビルドスクリプト，python wrappers，core，imgproc，photo，features2d，objdetect， contribモジュールの修正やパフォーマンス改善などの多くの変更も含みます）．
 
 ![](http://code.opencv.org/attachments/download/1129)
 - cv::parallel_for_のためのpthreadベースのバックエンド追加．そのため，QNX含むPOSIX-compatible OS上でそのまま使用できる．
