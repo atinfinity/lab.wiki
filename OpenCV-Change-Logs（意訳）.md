@@ -1,8 +1,7 @@
-このページは<http://code.opencv.org/projects/opencv/wiki/ChangeLog>を個人的に意訳したページです．  
-また，原文にある内容が全て含まれていない場合があります．
+このページは<http://code.opencv.org/projects/opencv/wiki/ChangeLog>を個人的に意訳したページです．また，原文にある内容が全て含まれていない場合があります．
 
 - [3.0](#3.0)
-
+---
 <a name="3.0"></a>
 ## 3.0
 June, 2015
