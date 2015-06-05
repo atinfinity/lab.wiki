@@ -11,6 +11,7 @@ June, 2015
 
 - <http://code.opencv.org/projects/opencv/issues>で報告された200以上のバグ修正（ドキュメントやビルドスクリプト，python wrappers，core，imgproc，photo，features2d，objdetect， contribモジュールやパフォーマンス改善などの多くの修正も含みます）．
 
+![](http://code.opencv.org/attachments/download/1129).
 - cv::parallel_for_のためのpthreadベースのバックエンド追加．そのため，QNX含むPOSIX-compatible OS上でそのまま使用できる．
 
 - OpenCV Manager on Androidは完全にJavaで書き直され，OpenCV2.4/3.0の両方をサポート．
