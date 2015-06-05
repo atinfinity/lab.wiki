@@ -12,7 +12,7 @@ June, 2015
 ![](http://code.opencv.org/attachments/960/android_ocv_small.png)
 - OpenCV Manager on Androidは完全にJavaで書き直され，OpenCV2.4/3.0の両方をサポート．
 
-- 残念ながらAndroid上でのnativecameraサポートをドロップ（ドキュメントされていないAPIを使うと安定して動作しないかもしれない）．
+- 残念ながらAndroid上でのnativecameraサポートをドロップ（ドキュメント化されていないAPIを使うと安定した動作をしないかもしれない）．
 
 ![](http://code.opencv.org/attachments/download/1797)
 - opencv_contrib/xfeatures2dに対する多くの素晴らしいcontribution
