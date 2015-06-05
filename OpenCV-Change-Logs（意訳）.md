@@ -28,4 +28,4 @@ June, 2015
 	- LATCH binary descriptor(Gil Leviからのcontribute)
 
 ![](http://code.opencv.org/attachments/download/1493)
-- 3.0 rcからのpull request（80件以上）のマージしました．
+- 3.0 rcからのpull request（80件以上）をマージしました．
