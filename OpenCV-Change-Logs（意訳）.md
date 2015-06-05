@@ -1,0 +1,24 @@
+OpenCV Change Logs
+===
+---
+# 3.0
+---
+June, 2015
+
+3.0 rc1から以下の変更点があります．
+
+- <http://code.opencv.org/projects/opencv/issues>で報告された200以上のバグ修正（ドキュメントやビルドスクリプト，python wrappers，core，imgproc，photo，features2d，objdetect， contribモジュールやパフォーマンス改善などの多くの修正も含みます）．
+
+- cv::parallel_for_のためのpthreadベースのバックエンド追加．そのため，QNX含むPOSIX-compatible OS上でそのまま使用できる．
+
+- OpenCV Manager on Androidは完全にJavaで書き直され，OpenCV2.4/3.0の両方をサポート．
+
+- 残念ながらAndroid上でのnativecameraサポートをドロップ（ドキュメントされていないAPIを使うと安定して動作しないかもしれない）．
+
+- opencv_contrib/xfeatures2dに対する多くの素晴らしいcontribution
+	- DAISY features(Christian Balintからのcontribute)
+	- rotation-invariant BRISK descriptorの改善(Gil Leviからのcontribute)
+	- LATCH binary descriptor(Gil Leviからのcontribute)
+
+
+- 3.0 rcからのpull request（80件以上）のマージ．
