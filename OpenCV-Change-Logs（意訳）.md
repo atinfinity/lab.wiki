@@ -1,7 +1,7 @@
 OpenCV Change Logs
 ===
 ---
-# 3.0
+## 3.0
 ---
 June, 2015
 
