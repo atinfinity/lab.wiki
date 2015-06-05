@@ -20,3 +20,6 @@ OpenCV
 - [[OpenCVを使ったラベリング]]
 - [[OpenCVビルド情報、CUDA情報取得]]
 
+### その他
+- [[OpenCV Change Logs（意訳）]]
+
