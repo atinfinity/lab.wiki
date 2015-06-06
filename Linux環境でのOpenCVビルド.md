@@ -7,6 +7,11 @@ Linux環境でのOpenCVビルド
 
 <a name="ubuntu15.04"></a>
 ## Ubuntu 15.04
+- [パッケージのインストール](#pkg_install)
+- [OpenCVのインストール](#opencv_install)
+- [動作確認](#checking)
+
+<a name="pkg_install"></a>
 ### パッケージのインストール
 <code>apt-get</code>コマンドを用いて各種パッケージをインストールする
 
@@ -38,29 +43,33 @@ sudo apt-get -yV install libtiff-dev
 sudo apt-get -yV install libopenexr-dev
 sudo apt-get -yV install libwebp-dev
 ```
+---
 
-### ソースの入手
+<a name="opencv_install"></a>
+### OpenCVのインストール
+#### ソースの入手
 <https://github.com/Itseez/opencv/releases/tag/3.0.0>からopencv-3.0.0.tar.gzを入手して展開する
 
-### CMakeの実行
+#### CMakeの実行
 
-### ビルド
+#### ビルド
 ```
 make -j8
 ```
 
-### インストール
+#### インストール
 ```
 sudo make install
 ```
 
-### ldconfigの実行
+#### ldconfigの実行
 ```
 sudo ldconfig
 ```
 
 ---
 
+<a name="checking"></a>
 ### 動作確認
 #### サンプルプログラム
 ```C++
