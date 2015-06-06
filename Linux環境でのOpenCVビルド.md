@@ -21,3 +21,18 @@ sudo apt-get -yV install freeglut3-dev
 ```
 
 #### 並列処理関連
+```
+sudo apt-get -yV install opencl-headers
+sudo apt-get -yV install libtbb-dev
+sudo apt-get -yV install libeigen3-dev
+```
+
+#### 画像フォーマット関連
+```
+sudo apt-get -yV install libjpeg-dev
+sudo apt-get -yV install libjasper-dev
+sudo apt-get -yV install libpng++-dev
+sudo apt-get -yV install libtiff-dev
+sudo apt-get -yV install libopenexr-dev
+sudo apt-get -yV install libwebp-dev
+```
