@@ -59,10 +59,11 @@ sudo apt-get -yV install python3-numpy python3-scipy python3-matplotlib
 <https://github.com/Itseez/opencv/releases/tag/3.0.0>からopencv-3.0.0.tar.gzを入手して展開する
 
 #### CMakeの実行
+<https://gist.github.com/atinfinity/aa0d4efb98837abd39bb>を参考にCMakeを実行してMakefileを生成する
 
 #### ビルド
 ```
-make -j8
+make -j4
 ```
 
 #### インストール
