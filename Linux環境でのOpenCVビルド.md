@@ -44,9 +44,14 @@ sudo apt-get -yV install libwebp-dev
 
 ### CMakeの実行
 
-### Makeの実行
+### ビルド
 ```
 make -j8
+```
+
+### インストール
+```
+sudo make install
 ```
 
 ### ldconfigの実行
