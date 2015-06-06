@@ -4,6 +4,7 @@ OpenCV
 ## OpenCV Tips
 ### 環境構築関連
 - [[OpenCVビルド用スクリプト]]
+- [[Linux環境でのOpenCVビルド]]
 - [[OpenCVプロパティシート]]
 - [[OpenCVを使ったプログラムのCMakeサンプル]]
 - [[opencv2.framework(for Mac OS X)生成方法]]
