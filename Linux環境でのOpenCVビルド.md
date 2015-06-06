@@ -8,6 +8,8 @@ Linux環境でのOpenCVビルド
 <a name="ubuntu15.04"></a>
 ## Ubuntu 15.04
 ### パッケージのインストール
+<code>apt-get</code>コマンドを用いて各種パッケージをインストールする
+
 #### 開発ツール
 ```
 sudo apt-get -yV install cmake
