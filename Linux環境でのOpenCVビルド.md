@@ -24,6 +24,7 @@ sudo apt-get -yV install libeigen3-dev
 #### GUIフレームワーク関連
 ```
 sudo apt-get -yV install libgtk2.0-dev
+sudo apt-get -yV install libgtkglext1-dev
 sudo apt-get -yV install libqt4-dev
 sudo apt-get -yV install freeglut3-dev
 ```
@@ -43,6 +44,12 @@ sudo apt-get -yV install libtiff-dev
 sudo apt-get -yV install libopenexr-dev
 sudo apt-get -yV install libwebp-dev
 ```
+#### Python関連
+```
+sudo apt-get -yV install python-numpy python-scipy python-matplotlib
+sudo apt-get -yV install python3-numpy python3-scipy python3-matplotlib
+```
+
 ---
 
 <a name="opencv_install"></a>
