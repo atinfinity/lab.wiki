@@ -59,6 +59,8 @@ sudo make install
 sudo ldconfig
 ```
 
+---
+
 ### 動作確認
 #### サンプルプログラム
 ```C++
