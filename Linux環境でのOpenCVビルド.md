@@ -36,3 +36,8 @@ sudo apt-get -yV install libtiff-dev
 sudo apt-get -yV install libopenexr-dev
 sudo apt-get -yV install libwebp-dev
 ```
+
+### ソースの入手
+<https://github.com/Itseez/opencv/releases/tag/3.0.0>からopencv-3.0.0.tar.gzを入手して展開する
+
+####
