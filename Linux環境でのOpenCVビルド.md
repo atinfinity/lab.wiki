@@ -59,7 +59,8 @@ sudo make install
 sudo ldconfig
 ```
 
-### サンプルコード
+### 動作確認
+#### サンプルプログラム
 ```C++
 #include <opencv2/core.hpp>
 #include <opencv2/imgcodecs.hpp>
@@ -85,4 +86,9 @@ int main(int argc, const char* argv[])
 
   return 0;
 }
+```
+
+#### サンプルプログラムのコンパイル
+```
+g++ test.cpp -I/usr/local/include/opencv2 -I/usr/local/include/opencv -L/usr/local/lib　-lopencv_core　-lopencv_imgcodecs　-lopencv_highgui
 ```
