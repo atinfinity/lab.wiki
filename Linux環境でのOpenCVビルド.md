@@ -18,6 +18,7 @@ Linux環境でのOpenCVビルド
 #### 開発ツール
 ```
 sudo apt-get -yV install cmake
+sudo apt-get -yV install libeigen3-dev
 ```
 
 #### GUIフレームワーク関連
@@ -31,7 +32,6 @@ sudo apt-get -yV install freeglut3-dev
 ```
 sudo apt-get -yV install opencl-headers
 sudo apt-get -yV install libtbb-dev
-sudo apt-get -yV install libeigen3-dev
 ```
 
 #### 画像フォーマット関連
