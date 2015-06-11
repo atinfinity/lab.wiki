@@ -4,7 +4,7 @@
 OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機能を備え，最も高速で，高い安定性を実現した最新版のOpenCV 3.0正式リリースを発表した．  
 
 3.0-rcからの変更点は<http://code.opencv.org/projects/opencv/wiki/ChangeLog>から知ることができます．
-以降はOpenCV3.0の2.4系からの変更点に関する簡単なサマリーです．  
+以降はOpenCV 3.0の2.4系からの変更点に関するサマリーです．  
 
 - githubでプルリクエストとして提出された1500以上のパッチをマージしました．
 - opencv_contrib (<http://github.com/itseez/opencv_contrib>) リポジトリを追加しました．新機能の多くはこのリポジトリにあります．<code>opencv_contrib</code>は3.0およびmasterブランチのみに互換性があります（2.4系には互換性がありません）．使用する場合は<code>opencv_contrib</code>リポジトリをクローンして，<code>-D OPENCV_EXTRA_MODULES_PATH=\<path_to opencv_contrib/modules></code>のオプションを使用して，opencvとopencv_contribを一緒にビルドしてください．
