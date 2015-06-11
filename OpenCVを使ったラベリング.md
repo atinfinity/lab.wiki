@@ -1,7 +1,7 @@
 OpenCVを使ったラベリング
 -----
 
-## はじめに
+### はじめに
 OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用API（<code>connectedComponents</code>，<code>connectedComponentsWithStats</code>）が提供されるようになりました．そのため，これらのAPIを使うことで簡単にラベリングを行うことができるようになります．
 
 - [簡易版ラベリングAPI](#connectedComponents)
