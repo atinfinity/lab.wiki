@@ -2,6 +2,7 @@
 
 -----
 OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機能を備え，最も高速で，高い安定性を実現した最新版のOpenCV 3.0正式リリースを発表した．  
+
 3.0-rcからの変更点は<http://code.opencv.org/projects/opencv/wiki/ChangeLog>から知ることができます．
 以降はOpenCV3.0の2.4系からの変更点に関する簡単なサマリーです．  
 
