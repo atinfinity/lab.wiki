@@ -2,7 +2,7 @@ OpenCVを使ったラベリング
 -----
 
 ## はじめに
-OpenCV 3.0からラベリング専用API（<code>connectedComponents</code>，<code>connectedComponentsWithStats</code>）が提供されるようになりました．そのため，これらAPIを使うことで簡単にラベリングを行うことができるようになります．
+OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用API（<code>connectedComponents</code>，<code>connectedComponentsWithStats</code>）が提供されるようになりました．そのため，これらAPIを使うことで簡単にラベリングを行うことができるようになります．
 
 ### 簡易版API
 <code>int connectedComponents(InputArray image, OutputArray labels, int connectivity=8, int ltype=CV_32S)</code>
