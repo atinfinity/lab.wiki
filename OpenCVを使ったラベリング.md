@@ -7,6 +7,8 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 - [簡易版ラベリングAPI](#connectedComponents)
 - [詳細な情報（面積，重心，幅，高さ etc...）を取得できるラベリングAPI](#connectedComponentsWithStats)
 - [サンプルコード](#samplecode)
+- [実行例](#result)
+- [その他の実現方法](#othermethod)
 
 <a name="connectedComponents"></a>
 ### 簡易版ラベリングAPI
@@ -38,7 +40,7 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gae57b028a2b2ca327227c2399a9d53241)を参照ください．
 
 <a name="samplecode"></a>
-## サンプルコード
+### サンプルコード
 ```C++
 #include <opencv2/core.hpp>
 #include <opencv2/imgproc.hpp>
@@ -92,7 +94,8 @@ int main( int argc, const char** argv )
 }
 ```
 
-## 実行例
+<a name="result"></a>
+### 実行例
 | ![AAAA](http://atinfinity.info/opencv/sample/labeling_sample/src.png "AAA")|
 |:--:|
 | 入力画像 |
@@ -101,15 +104,15 @@ int main( int argc, const char** argv )
 |:--:|
 | 出力画像 |
 
-
-## その他の実現方法
-### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)
+<a name="othermethod"></a>
+### その他の実現方法
+#### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)
 * pthreadを用いて並列化されており，OpenCVとの親和性も高い．
 * 2014年3月で更新が止まっている．ただし，ライセンスがGNU LGPL v3なので用途によってはネック．
 
-### [Labelingクラス](http://oshiro.bpe.es.osaka-u.ac.jp/people/staff/imura/products/labeling)
+#### [Labelingクラス](http://oshiro.bpe.es.osaka-u.ac.jp/people/staff/imura/products/labeling)
 * 便利なユーティリティ関数も用意されている．ライセンスも修正BSDなので使いやすい．
 * ただし，OpenCVのMatを直接扱えない．
 
-### [cv::findContoursメソッド](http://docs.opencv.org/2.4.11/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html#findcontours)を使って自前実装
+#### [cv::findContoursメソッド](http://docs.opencv.org/2.4.11/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html#findcontours)を使って自前実装
 * もともとラベリング専用の関数ではないので使い勝手はイマイチ（ユーティリティ関数も自作する必要あり）．
