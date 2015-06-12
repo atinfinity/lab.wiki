@@ -23,4 +23,5 @@ OpenCV
 
 ### その他
 - [[OpenCV Change Logs（意訳）]]
+- [[OpenCV-3.0（サマリー＆意訳）]]
 
