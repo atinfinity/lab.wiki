@@ -17,6 +17,6 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 
 - NEON最適化の実装を容易にし，OpenCVのアクセラレーションの基盤となるOpenCV HALレイヤーが新たに追加されました．
 
-
+- 現在のドキュメントはDoxygenを用いて作成されています． <http://docs.opencv.org/master/> 
 
 以降，鋭意翻訳中です・・・
