@@ -28,6 +28,6 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 - WinRTサポートが改善されました（ビデオキャプチャやmulti-threading capabilitiesを含む）．Microsoftのチームに感謝します．
 
 - GSoC 2013，2014プロジェクトの成果がOpenCV 3.0や<code>opencv_contrib</code>に取り込まれました．
-
+	- text detection
 
 以降，鋭意翻訳中です・・・
