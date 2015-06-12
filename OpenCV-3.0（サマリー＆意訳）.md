@@ -39,6 +39,7 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 	- VTK-based 3D visualization module
 
 Googleの他にコミュニティからの有益なコントリビューションによって以下の機能が追加されました
+
 	- biologically inspired vision module
 	- DAISY features, LATCH descriptor, improved BRIEF
 	- image registration module
