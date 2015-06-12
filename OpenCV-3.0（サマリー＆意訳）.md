@@ -19,4 +19,6 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 
 - 現在のドキュメントはDoxygenを用いて作成されています． <http://docs.opencv.org/master/> 
 
+- <code>features2d</code>，<code>calib3d</code>，<code>objdetec</code>などから多くの高レベルのアルゴリズムのAPIをクリーンアップしました．それらは一様な抽象インターフェースに従い，スマートポインタが広範囲に渡って使われています (<code>Ptr<></code>)．
+
 以降，鋭意翻訳中です・・・
