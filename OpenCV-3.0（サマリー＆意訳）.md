@@ -19,10 +19,15 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 
 - 現在のドキュメントはDoxygenを用いて作成されています． <http://docs.opencv.org/master/> 
 
-- <code>features2d</code>，<code>calib3d</code>，<code>objdetec</code>などから多くの高レベルのアルゴリズムのAPIをクリーンアップしました．それらは一様な抽象インターフェースに従い，スマートポインタが広範囲に渡って使われています (<code>Ptr<></code>)．
+- <code>features2d</code>，<code>calib3d</code>，<code>objdetect</code>などから多くの高レベルのアルゴリズムのAPIをクリーンアップしました．それらは一様な抽象インターフェースに従い，スマートポインタが広範囲に渡って使われています (<code>Ptr<></code>)．
 
 - PythonとJavaのバインディングが改善&拡張されています（Pythonバインディングについては後述します）．また，新たにMatlabバインディングも追加しました（これはまだalphaレベルという位置付けです）．
 
-― Androidサポートを改善しました．現在の**OpenCV Manager**はJavaであり，OpenCV 2.4.xと3.0の両方をサポートしています．
+- Androidサポートを改善しました．現在の**OpenCV Manager**はJavaであり，OpenCV 2.4.xと3.0の両方をサポートしています．
+
+- WinRTサポートが改善されました（ビデオキャプチャやmulti-threading capabilitiesを含む）．Microsoftのチームに感謝します．
+
+- GSoC 2013，2014プロジェクトの成果がOpenCV 3.0や<code>opencv_contrib</code>に取り込まれました．
+
 
 以降，鋭意翻訳中です・・・
