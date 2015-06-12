@@ -38,7 +38,7 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 	- RGB-D module
 	- VTK-based 3D visualization module
 
-Googleの他にコミュニティからの有益なコントリビューションによって以下の機能が追加されました
+- Googleの他にコミュニティからの有益なコントリビューションによって以下の機能が追加されました
 
 	- biologically inspired vision module
 	- DAISY features, LATCH descriptor, improved BRIEF
