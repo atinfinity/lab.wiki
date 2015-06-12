@@ -44,7 +44,7 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 	- DAISY features, LATCH descriptor, improved BRIEF
 	- image registration module
 
-OpenCV 3.0は2.4.xとかなり互換性がありますが，いくつか異なる点があります．3.0への移行ガイドは<http://docs.opencv.org/master/db/dfa/tutorial_transition_guide.html>にあります．obsolete/unstableなアルゴリズムや関数を削除したり，別のモジュールや<code>opencv_contrib</code>に移動しています．
+OpenCV 3.0は，2.4.xとかなり互換性がありますがいくつか異なる点があります．3.0への移行ガイドは<http://docs.opencv.org/master/db/dfa/tutorial_transition_guide.html>にあります．obsolete/unstableなアルゴリズムや関数を削除したり，別のモジュールや<code>opencv_contrib</code>に移動しています．
 
 また，OpenCV 3.0以降からバージョン番号の付け方が変わります．2.4系では例えば<code>2.4.9</code>というように3桁のバージョン番号にしていましたが，OpenCV 3.0以降から<code>3.0, 3.1</code>というように2桁のバージョン番号になります．
 
