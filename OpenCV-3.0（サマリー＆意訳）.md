@@ -51,7 +51,6 @@ OpenCV 3.0は2.4.xとかなり互換性がありますが，いくつか異な�
 
 いつものように，最新バージョンはSourceForgeのサイトからダウンロードできます．
 
-
 - Windows self-extracting archive: <https://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.0.0/>
 - iOS framework: <https://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.0.0/>
 - and the source code for all the platforms can be downloaded from GitHub: <https://github.com/Itseez/opencv/archive/3.0.0.zip>
