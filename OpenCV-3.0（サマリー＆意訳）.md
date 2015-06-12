@@ -9,7 +9,7 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 - githubでプルリクエストとして提出された1500以上のパッチをマージしました．
 - opencv_contrib (<http://github.com/itseez/opencv_contrib>) リポジトリを追加しました．新機能の多くはこのリポジトリにあります．<code>opencv_contrib</code>は3.0およびmasterブランチのみに互換性があります（2.4系とは互換性がありません）．使用する場合は<code>opencv_contrib</code>リポジトリをクローンして，<code>-D OPENCV_EXTRA_MODULES_PATH=\<path_to opencv_contrib/modules></code>のオプションを使用して，opencvとopencv_contribを一緒にビルドしてください．
 
-- Intel IPPのサブセット (IPPCV) は，商用・非商用問わず無料で利用することができます．IPPCVはWindows，Linux，Macのx86，x64ビルドにてデフォルトで使用されます．
+- Intel IPPのサブセット (**IPPCV**) は，商用・非商用問わず無料で利用することができます．**IPPCV**はWindows，Linux，Macのx86，x64ビルドにてデフォルトで使用されます．
 
 - **T-API (transparent API)**が導入されました．**T-API**はOpenCLを用いた透過的なGPUアクセラレーションレイヤーです．これはコンパイル時または実行時におけるOpenCLへの依存関係を持たせず，OpenCLが利用できることを検出した時にOpenCLを利用します．一方でコンパイル時または実行時に無効にすることができます．また，**T-API**は100以上のOpenCVの関数をカバーしています．この作業はAMD社とIntel社からの寛大なサポートを受けて行われてきました．
 
