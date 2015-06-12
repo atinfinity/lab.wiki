@@ -29,5 +29,15 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 
 - GSoC 2013，2014プロジェクトの成果がOpenCV 3.0や<code>opencv_contrib</code>に取り込まれました．
 	- text detection
+	- many computational photography algorithms (HDR, inpainting, edge-aware filters, superpixels, …)
+	- tracking and optical flow algorithms
+	- new features, including line descriptors, KAZE/AKAZE
+	- general use optimization (hill climbing, linear programming)
+	- greatly improved Python support, including Python 3.0 support, many new tutorials & samples on how to use OpenCV with Python.
+	- 2d shape matching module and 3d surface matching module
+	- RGB-D module
+	- VTK-based 3D visualization module
+
+
 
 以降，鋭意翻訳中です・・・
