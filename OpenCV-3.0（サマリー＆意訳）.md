@@ -38,6 +38,9 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 	- RGB-D module
 	- VTK-based 3D visualization module
 
+Googleの他にコミュニティからの有益なコントリビューションによって以下の機能が追加されました
+	- biologically inspired vision module
+	- DAISY features, LATCH descriptor, improved BRIEF
+	- image registration module
 
-
-以降，鋭意翻訳中です・・・
+OpenCV 3.0は2.4.xとかなり互換性がありますが，いくつか異なる点があります．3.0への移行ガイドは<http://docs.opencv.org/master/db/dfa/tutorial_transition_guide.html>にあります．obsolete/unstableなアルゴリズムや関数を削除したり，別のモジュールや<code>opencv_contrib</code>に移動しています．
