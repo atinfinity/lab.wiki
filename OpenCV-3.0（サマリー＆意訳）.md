@@ -19,7 +19,7 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 
 - 現在のドキュメントはDoxygenを用いて作成されています． <http://docs.opencv.org/master/> 
 
-- <code>features2d</code>，<code>calib3d</code>，<code>objdetect</code>などから多くの高レベルのアルゴリズムのAPIをクリーンアップしました．それらは一様な抽象インターフェースに従い，スマートポインタが広範囲に渡って使われています (<code>Ptr<></code>)．
+- <code>features2d</code>，<code>calib3d</code>，<code>objdetect</code>などから多くの高レベルのアルゴリズムのAPIをクリーンアップしました．それらは一様な抽象インターフェースに従い，スマートポインタ<code>Ptr<></code>が広範囲に渡って使われています．
 
 - PythonとJavaのバインディングが改善&拡張されています（Pythonバインディングについては後述します）．また，新たにMatlabバインディングも追加しました（これはまだalphaレベルという位置付けです）．
 
