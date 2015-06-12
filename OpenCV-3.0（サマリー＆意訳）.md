@@ -48,3 +48,10 @@ OpenCV 3.0は2.4.xとかなり互換性がありますが，いくつか異な�
 また，OpenCV 3.0以降からバージョン番号の付け方が変わります．2.4系では例えば<code>2.4.9</code>というように3桁の番号にしていましたが，OpenCV 3.0以降から3.0, 3.1 etcというように2桁の番号になります．
 
 つまり，次の1〜2年以上で，我々はそれらの間に非常に良好な互換性を持つ3.xリリースをして進化させていく必要があります．
+
+いつものように，最新バージョンはSourceForgeのサイトからダウンロードできます．
+
+
+- Windows self-extracting archive: <https://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.0.0/>
+- iOS framework: <https://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.0.0/>
+- and the source code for all the platforms can be downloaded from GitHub: <https://github.com/Itseez/opencv/archive/3.0.0.zip>
