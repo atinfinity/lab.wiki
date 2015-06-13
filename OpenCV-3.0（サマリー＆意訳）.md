@@ -7,7 +7,7 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 以降はOpenCV 3.0の2.4系からの変更点に関するサマリーです．  
 
 - githubでプルリクエストとして提出された1500以上のパッチをマージしました．
-- opencv_contrib (<http://github.com/itseez/opencv_contrib>) リポジトリを追加しました．新機能の多くはこのリポジトリにあります．<code>opencv_contrib</code>は3.0およびmasterブランチのみに互換性があります（2.4系とは互換性がありません）．使用する場合は<code>opencv_contrib</code>リポジトリをクローンして，<code>-D OPENCV_EXTRA_MODULES_PATH=\<path_to opencv_contrib/modules></code>のオプションを使用して，opencvとopencv_contribを一緒にビルドしてください．
+- opencv_contrib (<http://github.com/itseez/opencv_contrib>) リポジトリを追加しました．新機能の多くはこのリポジトリにあります．<code>opencv_contrib</code>は3.0およびmasterブランチのみに互換性があります（2.4系とは互換性がありません）．使用する場合は<code>opencv_contrib</code>リポジトリをクローンして，<code>-D OPENCV_EXTRA_MODULES_PATH=\<path_to opencv_contrib/modules></code>のオプションを使用し，opencvとopencv_contribを一緒にビルドしてください．
 
 - Intel IPPのサブセット (**IPPCV**) は，商用・非商用問わず無料で利用することができます．**IPPCV**はWindows，Linux，Macのx86，x64ビルドにてデフォルトで使用されます．
 
@@ -19,11 +19,11 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 
 - 現在のドキュメントはDoxygenを用いて作成されています． <http://docs.opencv.org/master/> 
 
-- <code>features2d</code>，<code>calib3d</code>，<code>objdetect</code>などから多くの高レベルのアルゴリズムのAPIをクリーンアップしました．それらは一様な抽象インターフェースに従い，スマートポインタ<code>Ptr<></code>が広範囲に渡って使われています．
+- <code>features2d</code>，<code>calib3d</code>，<code>objdetect</code>などから多くの高レベルのアルゴリズムのAPIをクリーンアップしました．それらは一様の抽象インターフェースに従い，スマートポインタ<code>Ptr<></code>が広範囲に渡って使われています．
 
-- PythonとJavaのバインディングが改善&拡張されています（Pythonバインディングについては後述します）．また，新たにMatlabバインディングも追加しました（これはまだalphaレベルという位置付けです）．
+- PythonとJavaのバインディングが改善および拡張されています（Pythonバインディングについては後述します）．また，新たにMatlabバインディングも追加しました（これはまだalphaレベルという位置付けです）．
 
-- Androidサポートを改善しました．現在の**OpenCV Manager**はJavaであり，OpenCV 2.4.xと3.0の両方をサポートしています．
+- Androidサポートを改善しました．現在の**OpenCV Manager**はJavaで作られ，OpenCV 2.4.xと3.0の両方をサポートしています．
 
 - WinRTサポートが改善されました（ビデオキャプチャやmulti-threading capabilitiesを含む）．Microsoftのチームに感謝します．
 
@@ -44,11 +44,9 @@ OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機�
 	- DAISY features, LATCH descriptor, improved BRIEF
 	- image registration module
 
-OpenCV 3.0は，2.4.xとかなり互換性がありますがいくつか異なる点があります．3.0への移行ガイドは<http://docs.opencv.org/master/db/dfa/tutorial_transition_guide.html>にあります．obsolete/unstableなアルゴリズムや関数を削除したり，別のモジュールや<code>opencv_contrib</code>に移動しています．
+OpenCV 3.0は，2.4.xとかなり互換性がありますがいくつか異なる点があります．3.0への移行ガイドは<http://docs.opencv.org/master/db/dfa/tutorial_transition_guide.html>にあります．また，いくつかのobsolete/unstableなアルゴリズムや関数を削除したり，別のモジュールや<code>opencv_contrib</code>に移動しています．
 
-また，OpenCV 3.0以降からバージョン番号の付け方が変わります．2.4系では例えば<code>2.4.9</code>というように3桁のバージョン番号にしていましたが，OpenCV 3.0以降から<code>3.0, 3.1</code>というように2桁のバージョン番号になります．
-
-つまり，次の1〜2年以上で，我々はそれらの間に非常に良好な互換性を持つ3.xリリースをして進化させていく必要があります．
+また，OpenCV 3.0以降からバージョン番号の付け方が変わります．2.4系では例えば<code>2.4.9</code>というように3桁のバージョン番号にしていましたが，OpenCV 3.0以降から<code>3.0, 3.1</code>というように2桁のバージョン番号になります．つまり，次の1〜2年以上で，我々はそれらの間に非常に良好な互換性を持つ3.xリリースをして進化させていく必要があります．
 
 いつものように，最新バージョンはSourceForgeのサイトからダウンロードできます．
 
