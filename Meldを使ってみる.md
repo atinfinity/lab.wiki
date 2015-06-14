@@ -13,3 +13,6 @@ OSSのdiffツール[meld](http://meldmerge.org/)をUbuntu 15.04にインスト�
 ### ディレクトリの比較
 
 ## 実行例
+| ![実行例](https://pbs.twimg.com/media/CHb0rl5UkAEFPdh.png "実行例") |
+|:--:|
+| 出力画像 |
