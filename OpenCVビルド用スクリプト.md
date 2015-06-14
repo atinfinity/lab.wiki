@@ -15,6 +15,7 @@ OpenCVビルド用スクリプト
 | 3.0-alpha | [opencv3.0-alpha_build_vs2012_x64.bat](https://gist.github.com/atinfinity/89d50a69f60b2a94aef3) |
 | 3.0-beta | [opencv3.0-beta_build_vs2012_x64.bat](https://gist.github.com/atinfinity/4e329a8a821c61f3a956) |
 | 3.0-rc1 | [opencv3.0-rc1_build_vs2012_x64.bat](https://gist.github.com/atinfinity/73ef649afbf2b8b44d0f) |
+| 3.0 | [opencv3.0_build_vs2013_x64.bat](https://gist.github.com/atinfinity/89f39a270273ec5125de) |
 
 # Linux
 ## 2.4.x
