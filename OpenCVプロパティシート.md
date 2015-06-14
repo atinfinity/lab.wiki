@@ -5,7 +5,7 @@ OpenCVプロパティシート
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
 |:--|:--|:--|
 | VS2010/VS2012/VS2013共通 | 無効 | [opencv249.props](https://gist.github.com/atinfinity/1ed353ffbbe4f32976e7) |
-| VS2010/VS2012/VS2013共通 | 有効 | opencv249_with_cuda.props |
+| VS2010/VS2012/VS2013共通 | 有効 | [opencv249_with_cuda.props](https://gist.github.com/atinfinity/1e9f2f631bcb6bece474) |
 
 ## OpenCV 3.0.0
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
