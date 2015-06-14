@@ -11,3 +11,5 @@ OSSのdiffツール[meld](http://meldmerge.org/)をUbuntuにインストール�
 ## 使い方
 ### ファイルの比較
 ### ディレクトリの比較
+
+## 実行例
