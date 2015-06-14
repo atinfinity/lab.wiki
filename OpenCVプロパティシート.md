@@ -11,6 +11,6 @@ OpenCVプロパティシート
 
 ## OpenCV 3.0.0
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
-|:--|:--|
+|:--|:--|:--|
 | VS2010/VS2012/VS2013共通 | 無効 | [opencv300.props]() |
 | VS2010/VS2012/VS2013共通 | 有効 | [opencv300_with_cuda.props]() |
