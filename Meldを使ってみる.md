@@ -2,7 +2,7 @@ Meldを使ってみる
 -----
 
 ## はじめに
-OSSのdiffツール[meld](http://meldmerge.org/)をUbuntuにインストールして使ってみた．
+OSSのdiffツール[meld](http://meldmerge.org/)をUbuntu 15.04にインストールして使ってみた．
 
 ## インストール
 以下のコマンドを実行してmeldをインストールする．
