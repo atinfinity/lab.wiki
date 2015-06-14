@@ -2,7 +2,7 @@ Ubuntu 15.04でMeldを使ってみる
 -----
 
 ## はじめに
-OSSのdiffツール[meld](http://meldmerge.org/)をUbuntu 15.04にインストールして使ってみたのでその手順をまとめた．
+Ubuntu 15.04にOSSのdiffツール[meld](http://meldmerge.org/)をインストールして使ってみたのでその手順をまとめた．
 
 ## インストール
 以下のコマンドを実行してmeldをインストールする．
