@@ -6,6 +6,7 @@ OSSのdiffツール[meld](http://meldmerge.org/)をUbuntu 15.04にインスト�
 
 ## インストール
 以下のコマンドを実行してmeldをインストールする．
+
 <code>sudo apt-get install meld</code>
 
 ## 使い方
