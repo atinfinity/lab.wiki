@@ -5,6 +5,7 @@ Meldを使ってみる
 OSSのdiffツール[meld](http://meldmerge.org/)をUbuntuにインストールして使ってみた．
 
 ## インストール
+以下のコマンドを実行してmeldをインストールする．
 <code>sudo apt-get install meld</code>
 
 ## 使い方
