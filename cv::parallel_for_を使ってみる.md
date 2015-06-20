@@ -83,10 +83,10 @@ int main(int argc, char *argv[])
 
     // cv::parallel_for_を使って自作二値化関数を並列化
     cv::parallel_for_
-        (
-            cv::Range(0, dst.rows),
-            TestParallelLoopBody(src, dst, 100, 255)
-        );
+    (
+        cv::Range(0, dst.rows),
+        TestParallelLoopBody(src, dst, 100, 255)
+    );
 
     end = cv::getTickCount();
     std::cout << "my_threshold(parallel_for_): " 
