@@ -5,7 +5,7 @@ cv::parallel_for_を使ってみる
 
 ## 使い方
 1. cv::ParallelLoopBodyを継承したクラスを作成する
-1. cv::parallel_for_の第2引数に1.で作成したクラスを指定する
+1. cv::parallel_for_の第2引数に1.で作成したクラスメソッドを指定する
 
 ## サンプルコード
 cv::parallel_for_を使って二値化を行うサンプルです．
