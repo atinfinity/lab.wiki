@@ -18,7 +18,7 @@ OpenCVにて提供される<code>cv::parallel_for_</code>を利用すること�
 ## 使い方
 <code>cv::parallel_for_</code>の大まかな使い方は以下の通りです．
 
-1. cv::ParallelLoopBodyを継承したクラスを作成する
+1. cv::ParallelLoopBodyを継承したクラス，クラスメソッドを作成する
 1. cv::parallel_for_の第2引数に1.で作成したクラスメソッドを指定する
 
 ## サンプルコード
