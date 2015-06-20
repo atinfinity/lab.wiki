@@ -3,6 +3,18 @@ cv::parallel_for_を使ってみる
 
 ## はじめに
 
+OpenCVには以下の並列処理フレームワークを共通の呼び出しで利用可能にする[cv::parallel_for_](http://docs.opencv.org/3.0.0/db/de0/group__core__utils.html#gaa42ec9937b847cb52a97c613fc894c4a)が提供されています．
+
+- Intel TBB
+- C=
+- OpenMP
+- CGD
+- Concurrency
+- pthread
+
+この<code>cv::parallel_for_</code>を利用することで容易に並列処理を行うコードを実装できます．  
+ここではサンプルコードを用いて<code>cv::parallel_for_</code>の利用方法を紹介します．
+
 ## 使い方
 1. cv::ParallelLoopBodyを継承したクラスを作成する
 1. cv::parallel_for_の第2引数に1.で作成したクラスメソッドを指定する
