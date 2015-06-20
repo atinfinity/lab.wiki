@@ -82,7 +82,7 @@ public:
 int main(int argc, char *argv[])
 {
     cv::Mat src(cv::Size(5000, 5000), CV_8UC1, cv::Scalar(255));
-    cv::Mat dst = cv::Mat::zeros(src.size(), CV_8UC1);
+    cv::Mat dst = cv::Mat::zeros(src.size(), src.type());
     double f = 1000.0f / cv::getTickFrequency();
 
     int64 start = cv::getTickCount();
