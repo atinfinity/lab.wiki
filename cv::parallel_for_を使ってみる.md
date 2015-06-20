@@ -3,7 +3,7 @@ cv::parallel_for_を使ってみる
 
 ## はじめに
 
-OpenCVには共通APIから以下の並列処理フレームワークを利用可能にする[cv::parallel_for_](http://docs.opencv.org/3.0.0/db/de0/group__core__utils.html#gaa42ec9937b847cb52a97c613fc894c4a)が提供されています．  
+OpenCVは以下の並列処理フレームワークを利用可能にするため共通APIとして[cv::parallel_for_](http://docs.opencv.org/3.0.0/db/de0/group__core__utils.html#gaa42ec9937b847cb52a97c613fc894c4a)を提供しています．  
 ※どの並列処理フレームワークが使われるかはOpenCVのビルド設定で決まります．
 
 - Intel TBB
