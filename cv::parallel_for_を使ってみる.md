@@ -12,6 +12,7 @@ cv::parallel_for_を使って二値化を行うサンプルです．
 #include <opencv2/highgui.hpp>
 #include <iostream>
 
+// 自作二値化関数
 void my_threshold
 (
     const cv::Mat& src, cv::Mat& dst,
@@ -37,6 +38,7 @@ void my_threshold
     }
 }
 
+// cv::parallel_for_利用コード
 class TestParallelLoopBody : public cv::ParallelLoopBody
 {
 private:
@@ -68,16 +70,19 @@ int main(int argc, char *argv[])
     double f = 1000.0f / cv::getTickFrequency();
 
     int64 start = cv::getTickCount();
-    my_threshold(src, dst, 100, 255);
+    my_threshold(src, dst, 100, 255); // 自作二値化関数の実行
     int64 end = cv::getTickCount();
     std::cout << "my_threshold: " << (end - start) * f << "[ms]" << std::endl;
 
     start = cv::getTickCount();
+
+    // cv::parallel_for_を使って自作二値化関数を並列化
     cv::parallel_for_
         (
         cv::Range(0, dst.rows),
         TestParallelLoopBody(src, dst, 100, 255)
         );
+
     end = cv::getTickCount();
     std::cout << "my_threshold(parallel_for_): " << (end - start) * f << "[ms]" << std::endl;
 
