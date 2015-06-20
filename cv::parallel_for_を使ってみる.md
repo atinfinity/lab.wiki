@@ -74,7 +74,10 @@ int main(int argc, char *argv[])
     double f = 1000.0f / cv::getTickFrequency();
 
     int64 start = cv::getTickCount();
-    my_threshold(src, dst, 100, 255); // 自作二値化関数の実行
+
+    // 自作二値化関数の実行
+    my_threshold(src, dst, 100, 255);
+
     int64 end = cv::getTickCount();
     std::cout << "my_threshold: " << 
         (end - start) * f << "[ms]" << std::endl;
