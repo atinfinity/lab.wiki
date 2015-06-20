@@ -20,6 +20,7 @@ OpenCV
 - [[OpenCVメモリ使用量計測]]
 - [[OpenCVを使ったラベリング]]
 - [[OpenCVビルド情報、CUDA情報取得]]
+- [[cv::parallel_for_を使ってみる]]
 
 ### その他
 - [[OpenCV Change Logs（意訳）]]
