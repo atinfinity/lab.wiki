@@ -4,7 +4,7 @@ cv::parallel_for_を使ってみる
 ## はじめに
 
 ## サンプルコード
-行毎に並列化して二値化を行うサンプルです．
+cv::parallel_for_を使って二値化を行うサンプルです．
 
 ```C++
 #include <opencv2/core.hpp>
