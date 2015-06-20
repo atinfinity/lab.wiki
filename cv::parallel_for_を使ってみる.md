@@ -72,7 +72,8 @@ int main(int argc, char *argv[])
     int64 start = cv::getTickCount();
     my_threshold(src, dst, 100, 255); // 自作二値化関数の実行
     int64 end = cv::getTickCount();
-    std::cout << "my_threshold: " << (end - start) * f << "[ms]" << std::endl;
+    std::cout << "my_threshold: " << 
+        (end - start) * f << "[ms]" << std::endl;
 
     start = cv::getTickCount();
 
@@ -84,7 +85,8 @@ int main(int argc, char *argv[])
         );
 
     end = cv::getTickCount();
-    std::cout << "my_threshold(parallel_for_): " << (end - start) * f << "[ms]" << std::endl;
+    std::cout << "my_threshold(parallel_for_): " 
+        << (end - start) * f << "[ms]" << std::endl;
 
     return 0;
 }
