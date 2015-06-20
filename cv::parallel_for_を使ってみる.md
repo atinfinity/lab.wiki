@@ -26,8 +26,6 @@ cv::parallel_for_を使って二値化を行うサンプルです．
 
 ```C++
 #include <opencv2/core.hpp>
-#include <opencv2/imgcodecs.hpp>
-#include <opencv2/highgui.hpp>
 #include <iostream>
 
 // 自作二値化関数
