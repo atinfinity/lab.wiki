@@ -13,10 +13,12 @@ OpenCVには以下の並列処理フレームワークを共通の呼び出し�
 - Concurrency
 - pthread
 
-この<code>cv::parallel_for_</code>を利用することで容易に並列処理を行うコードを実装できます．  
-ここではサンプルコードを用いて<code>cv::parallel_for_</code>の利用方法を紹介します．
+OpenCVにて提供される<code>cv::parallel_for_</code>を利用することで容易に並列処理を行うコードを実装できます．  
+このページではサンプルコードを用いて<code>cv::parallel_for_</code>の利用方法を紹介します．
 
 ## 使い方
+<code>cv::parallel_for_</code>の大まかな使い方は以下の通りです．
+
 1. cv::ParallelLoopBodyを継承したクラスを作成する
 1. cv::parallel_for_の第2引数に1.で作成したクラスメソッドを指定する
 
