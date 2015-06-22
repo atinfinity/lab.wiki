@@ -6,7 +6,7 @@ OpenCV 2.4.xでは処理時間を計測するための<code>cv::TickMeter</code>
 
 ## 使い方
 - <code>opencv-3.0.0\samples\gpu</code>にあるtick_meter.hppをプロジェクトにコピーする
-- OpenCV 3.0に同梱されるtick_meter.hppにはバグがあるので修正する（※修正方法は後述）
+- OpenCV 3.0に同梱されるtick_meter.hppには**時間の計算方法にバグがあるので修正する**（※修正方法は後述）
 - 使用したいコードにて，**OpenCVヘッダインクルードの後に**<code>#include "tick_meter.hpp"</code>としてインクルードする
 
 ### tick_meter.hppの修正方法
