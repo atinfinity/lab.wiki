@@ -68,7 +68,7 @@ int main(int argc, const char* argv[])
 ```
 
 ## 注意点
-- OpenCV 2.4.xではcv名前空間にて定義されていたので<code>cv::TickMeter</code>として使用できましたが，3.0同梱のtick_meter.hppでは名前空間が使われていないので<code>TickMeter</code>として使用する必要があります．
+- OpenCV 2.4.xではcv名前空間内で定義されていたので<code>cv::TickMeter</code>として使用できましたが，3.0同梱のtick_meter.hppでは名前空間が使われていないので<code>TickMeter</code>として使用する必要があります．
 	- tick_meter.hppにnamespaceを追加すればOpenCV 2.4.xと同じような使い方が可能です．
 
 ## 備考
