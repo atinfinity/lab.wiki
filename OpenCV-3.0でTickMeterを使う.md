@@ -34,7 +34,7 @@ OpenCV 3.0でTickMeterを使うサンプルコードは以下の通りです．
 #include <opencv2/core.hpp>
 #include <opencv2/imgproc.hpp>
 #include <opencv2/imgcodecs.hpp>
-#include "tick_meter.hpp" // cv::TickMeterクラスを使うためにインクルードする
+#include "tick_meter.hpp" // TickMeterクラスを使うためにインクルードする
 #include <iostream>
 
 int main(int argc, const char* argv[])
