@@ -10,7 +10,7 @@ OpenCV 2.4.xでは処理時間を計測するための<code>cv::TickMeter</code>
 - 使用したいコードにて，**OpenCVヘッダインクルードの後に**<code>#include "tick_meter.hpp"</code>としてインクルードする
 
 ### tick_meter.hppの修正方法
-OpenCV 3.0に同梱されるtick_meter.hppでは秒，ミリ秒，マイクロ秒の計算方法が誤っているので以下のようにtick_meter.hppを変更する．
+OpenCV 3.0に同梱されるtick_meter.hppは秒，ミリ秒，マイクロ秒の計算方法が誤っているので以下のようにtick_meter.hppを変更する．
 
 #### オリジナルのtick_meter.hpp
 ```C++
