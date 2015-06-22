@@ -11,7 +11,7 @@ OpenCV 3.0でTickMeterを使う方法は以下の通りです．
 - 使用したいソースコードにて，**OpenCVヘッダインクルードの後に**<code>#include "tick_meter.hpp"</code>としてインクルードする
 
 ### tick_meter.hppの修正方法
-OpenCV 3.0に同梱されるtick_meter.hppは秒，ミリ秒，マイクロ秒の計算方法が誤っているので以下のようにtick_meter.hppを変更する．
+OpenCV 3.0に同梱されるtick_meter.hppは秒，ミリ秒，マイクロ秒の計算方法が誤っているので以下のようにtick_meter.hppを変更する必要があります．
 
 #### オリジナルのtick_meter.hpp（※バグあり）
 ```C++
