@@ -21,6 +21,7 @@ OpenCV
 - [[OpenCVを使ったラベリング]]
 - [[OpenCVビルド情報、CUDA情報取得]]
 - [[cv::parallel_for_を使ってみる]]
+- [[OpenCV 3.0でTickMeterを使う]]
 
 ### その他
 - [[OpenCV Change Logs（意訳）]]
