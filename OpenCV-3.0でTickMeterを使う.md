@@ -13,7 +13,7 @@ OpenCV 3.0でTickMeterを使う方法は以下の通りです．
 ### tick_meter.hppの修正方法
 OpenCV 3.0に同梱されるtick_meter.hppは秒，ミリ秒，マイクロ秒の計算方法が誤っているので以下のようにtick_meter.hppを変更する．
 
-#### オリジナルのtick_meter.hpp
+#### オリジナルのtick_meter.hpp（※バグあり）
 ```C++
 double TickMeter::getTimeMicro() const { return (double)getTimeTicks()/cv::getTickFrequency(); }
 double TickMeter::getTimeMilli() const { return getTimeMicro()*1e-3; }
