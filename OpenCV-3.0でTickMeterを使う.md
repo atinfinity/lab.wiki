@@ -24,7 +24,7 @@ double TickMeter::getTimeSec() const { return getTimeMilli()*1e-3; }
 ```C++
 double TickMeter::getTimeMicro() const { return getTimeMilli()*1e3; }
 double TickMeter::getTimeMilli() const { return getTimeSec()*1e3; }
-double TickMeter::getTimeSec() const { return getTimeTicks() / cv::getTickFrequency(); }
+double TickMeter::getTimeSec() const { return (double)getTimeTicks()/cv::getTickFrequency(); }
 ```
 
 ## サンプルコード
