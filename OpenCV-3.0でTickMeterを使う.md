@@ -37,6 +37,7 @@ double TickMeter::getTimeSec() const { return getTimeTicks() / cv::getTickFreque
 int main(int argc, const char* argv[])
 {
     cv::Mat src = cv::imread("lena.jpg", cv::IMREAD_COLOR);
+    cv::Mat dst;
 
     // 画像の読み込みに失敗したらエラー終了する
     if (src.empty())
@@ -45,7 +46,6 @@ int main(int argc, const char* argv[])
         return -1;
     }
 
-    cv::Mat dst;
     TickMeter meter;
 
     // 測りたい処理の前にTickMeterクラスのstartメソッドを呼ぶ
