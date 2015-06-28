@@ -5,7 +5,7 @@ dandelion's laboratory
 ## Menu 
 - [[OpenCV]]
 - [[開発ツール]]
-- [[勉強会資料]]
+- [[勉強会発表資料]]
 
 ## Contact
 質問等ありましたら，  
