@@ -4,10 +4,16 @@ OpenCV
 ## OpenCV Tips
 ### 環境構築関連
 - [[OpenCVビルド用スクリプト]]
+- [[OpenCVを使ったプログラムのCMakeサンプル]]
+
+#### Windows
+- [[OpenCVプロパティシート]]
+
+#### Linux
 - [[Linux環境でのOpenCVビルド]]
 - [[ODROID-U3環境でのOpenCVビルド]]
-- [[OpenCVプロパティシート]]
-- [[OpenCVを使ったプログラムのCMakeサンプル]]
+
+#### Mac OS
 - [[opencv2.framework(for Mac OS X)生成方法]]
 
 ### binding関連
