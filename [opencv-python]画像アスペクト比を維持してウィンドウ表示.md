@@ -6,6 +6,8 @@ namedWindowの第2引数に<code>WINDOW_NORMAL</code>というフラグを付与
 
 これらのフラグを併用することで，ユーザのウィンドウサイズ変更に追従してアスペクト比を維持した画像表示を行うことができます．
 
+詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d7/dfc/group__highgui.html#ga5afdf8410934fd099df85c75b2e0888b)を参照ください．
+
 ## サンプルコード
 ```Python
 import cv2
