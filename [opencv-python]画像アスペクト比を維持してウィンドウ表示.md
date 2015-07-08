@@ -2,6 +2,8 @@
 -----
 
 ## 説明
+OpenCVのhighguiでは<code>WITH_QT</code>をONにした場合のみ，
+画像アスペクト比を維持してウィンドウ表示するフラグ<code>WINDOW_KEEPRATIO</code>が使用できるようになります．
 
 ## サンプルコード
 ```Python
