@@ -2,7 +2,7 @@
 -----
 
 ## 説明
-namedWindowの第2引数に<code>WINDOW_NORMAL</code>というフラグを付与すると，ユーザにてウィンドウサイズを変更可能になります．さらに，<code>WITH_QT=ON</code>の場合のみですが，画像アスペクト比を維持してウィンドウ表示するフラグ<code>WINDOW_KEEPRATIO</code>が使用できるようになります．
+namedWindowの第2引数に<code>WINDOW_NORMAL</code>というフラグを付与することで，ユーザからウィンドウサイズを変更することができるようになります．さらに，<code>WITH_QT=ON</code>の場合のみですが，画像アスペクト比を維持してウィンドウ表示するためのフラグ<code>WINDOW_KEEPRATIO</code>が使用できるようになります．
 
 これらのフラグを併用することで，ユーザのウィンドウサイズ変更に追従してアスペクト比を維持した画像表示を行うことができます．
 
