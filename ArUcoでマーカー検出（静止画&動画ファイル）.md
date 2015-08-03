@@ -7,9 +7,10 @@ ArUcoでマーカー検出（静止画&動画ファイル）
 #include <iostream>
 #include <aruco.h>
 #include <cvdrawingutils.h>
-#include <opencv2/core/core.hpp>
-#include <opencv2/videoio/videoio.hpp>
-#include <opencv2/highgui/highgui.hpp>
+#include <opencv2/core.hpp>
+#include <opencv2/imgcodecs.hpp>
+#include <opencv2/videoio.hpp>
+#include <opencv2/highgui.hpp>
 
 int main(int argc, const char* argv[])
 {
