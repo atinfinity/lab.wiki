@@ -4,6 +4,7 @@ dandelion's laboratory
 
 ## Menu 
 - [[OpenCV]]
+- [[ArUco]]
 - [[開発ツール]]
 - [[勉強会発表資料]]
 
