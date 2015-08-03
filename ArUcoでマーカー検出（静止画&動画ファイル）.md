@@ -5,8 +5,8 @@ ArUcoでマーカー検出（静止画&動画ファイル）
 ### サンプルコード
 ```C++
 #include <iostream>
-#include <aruco.h>
-#include <cvdrawingutils.h>
+#include <aruco/aruco.h>
+#include <aruco/cvdrawingutils.h>
 #include <opencv2/core.hpp>
 #include <opencv2/imgcodecs.hpp>
 #include <opencv2/videoio.hpp>
