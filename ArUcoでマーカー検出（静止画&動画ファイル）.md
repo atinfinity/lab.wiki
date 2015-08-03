@@ -87,3 +87,6 @@ int main(int argc, const char* argv[])
     return 0;
 }
 ```
+
+## 備考
+筆者は[OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)，[ArUco 1.3.0](http://sourceforge.net/projects/aruco/files/1.3.0/)で動作確認しました．
