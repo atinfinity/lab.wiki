@@ -2,6 +2,12 @@ ArUcoでマーカー検出（静止画&動画ファイル）
 
 -----
 
+### はじめに
+[ArUco](http://www.uco.es/investiga/grupos/ava/node/26) はOpenCVをベースに実装されたARライブラリです。<br>
+このArUcoには<code>aruco_simple.cpp</code>というサンプルコードが同梱されているのですが、<br>
+動画ファイルを入力とした場合に最初のフレームしか処理対象とならないので<br>
+動画ファイル中の全フレームを連続で処理するサンプルコードを作成しました。
+
 ### サンプルコード
 ```C++
 #include <iostream>
