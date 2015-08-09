@@ -1,8 +1,9 @@
 ArUcoのAPIについて
 -----
 ### はじめに
+[ArUco 1.3.0](http://sourceforge.net/projects/aruco/files/1.3.0/)のコードを読んでみて，よく使いそうだと思ったAPIについて使い方をまとめます．
 
-### MarkerDetector
+### MarkerDetectorクラス
 #### aruco::MarkerDetector::setThresholdMethod
 
 ### 備考
