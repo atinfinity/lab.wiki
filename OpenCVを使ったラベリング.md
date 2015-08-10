@@ -14,12 +14,12 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 ### 簡易版ラベリングAPI
 <code>int connectedComponents(InputArray image, OutputArray labels, int connectivity=8, int ltype=CV_32S)</code>
 
-| パラメータ | 意味 |
-|:--|:--|
-| image | 入力画像|
-| labels | ラベリング結果画像 |
-| connectivity | 4 or 8を指定 |
-| ltype| ラベリング結果画像の型（CV_32SとCV_16Uがサポートされる） |
+| パラメータ | Input/Output | 意味 |
+|:--|:--|:--|
+| image | Input | 入力画像 |
+| labels | Output | ラベリング結果画像 |
+| connectivity | Input | 4 or 8を指定|
+| ltype | Input | ラベリング結果画像の型（CV_32SとCV_16Uがサポートされる）|
 
 詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac2718a64ade63475425558aa669a943a)を参照ください．
 
