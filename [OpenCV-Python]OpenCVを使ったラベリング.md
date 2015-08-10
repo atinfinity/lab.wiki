@@ -42,11 +42,11 @@ if __name__ == "__main__":
 ```
 
 ### 実行例
-| ![入力画像](http://atinfinity.info/opencv/sample/labeling_sample/src.png "入力画像")|
+| ![入力画像](http://atinfinity.info/opencv/sample/python/labeling_sample/src.png "入力画像")|
 |:--:|
 | 入力画像 |
 
-| ![出力画像](http://atinfinity.info/opencv/sample/labeling_sample/dst.png "出力画像") |
+| ![出力画像](http://atinfinity.info/opencv/sample/python/labeling_sample/dst.png "出力画像") |
 |:--:|
 | 出力画像 |
 
