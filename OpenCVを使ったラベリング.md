@@ -19,7 +19,7 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 | image | Input | 入力画像 |
 | labels | Output | ラベリング結果画像 |
 | connectivity | Input | 4 or 8を指定|
-| ltype | Input | ラベリング結果画像の型（CV_32SとCV_16Uがサポートされる）|
+| ltype | Input | ラベリング結果画像の型<br>（CV_32SとCV_16Uがサポートされる）|
 
 詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac2718a64ade63475425558aa669a943a)を参照ください．
 
