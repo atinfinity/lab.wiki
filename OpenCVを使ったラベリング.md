@@ -110,7 +110,7 @@ int main( int argc, const char** argv )
 * pthreadを用いて並列化されており，OpenCVとの親和性も高い．
 * 2014年3月で更新が止まっている．ただし，ライセンスがGNU LGPL v3なので用途によってはネック．
 
-#### [Labelingクラス](http://oshiro.bpe.es.osaka-u.ac.jp/people/staff/imura/products/labeling)
+#### [Labelingクラス](http://imura-lab.org/products/labeling/)
 * 便利なユーティリティ関数も用意されている．ライセンスも修正BSDなので使いやすい．
 * ただし，OpenCVのMatを直接扱えない．
 
