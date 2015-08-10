@@ -11,12 +11,12 @@ import sys
 
 if __name__ == "__main__":
     src = cv2.imread("src.png", cv2.IMREAD_COLOR)
-    dst = copy.copy(src)
     if src is None:
         print("Failed to load image file.")
         sys.exit(1)
 
     height, width, channels = src.shape[:3]
+    dst = copy.copy(src)
     gray = cv2.cvtColor(src, cv2.COLOR_BGR2GRAY)
     ret, bin = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
     nLabels, labelImage = cv2.connectedComponents(bin)
