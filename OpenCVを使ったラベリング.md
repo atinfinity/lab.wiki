@@ -107,7 +107,7 @@ int main( int argc, const char** argv )
 <a name="othermethod"></a>
 ### その他の実現方法
 #### [OpenCVBlobsLib](http://opencvblobslib.github.io/opencvblobslib/)
-* pthreadを用いて並列化されている
+* pthreadを用いて並列化されている．
 * OpenCVとの親和性が高い．
 * 2014年3月で更新が止まっている．
 * ライセンスがGNU LGPL v3なので用途によってはネック．
