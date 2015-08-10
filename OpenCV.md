@@ -22,6 +22,7 @@ OpenCV
 - [[[opencv/python]画像の幅、高さ、チャンネル数、depth取得]]
 - [[[opencv/python]処理時間計測]]
 - [[[opencv/python]画像アスペクト比を維持したウィンドウ表示]]
+- [[[opencv/python]OpenCVを使ったラベリング]]
 
 ## 小ネタ
 - [[OpenCVメモリ使用量計測]]
