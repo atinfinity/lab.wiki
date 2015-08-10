@@ -96,11 +96,11 @@ int main( int argc, const char** argv )
 
 <a name="result"></a>
 ### 実行例
-| ![AAAA](http://atinfinity.info/opencv/sample/labeling_sample/src.png "AAA")|
+| ![入力画像](http://atinfinity.info/opencv/sample/labeling_sample/src.png "入力画像")|
 |:--:|
 | 入力画像 |
 
-| ![BBB](http://atinfinity.info/opencv/sample/labeling_sample/dst.png "BBB") |
+| ![出力画像](http://atinfinity.info/opencv/sample/labeling_sample/dst.png "出力画像") |
 |:--:|
 | 出力画像 |
 
