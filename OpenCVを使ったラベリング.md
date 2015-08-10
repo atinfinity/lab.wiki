@@ -28,14 +28,14 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 <code>int connectedComponentsWithStats(InputArray image, OutputArray labels, OutputArray stats, OutputArray centroids, int connectivity=8, int ltype=CV_32S)
 </code>
 
-| パラメータ | 意味 |
-|:--|:--|
-| image | 入力画像|
-| labels | ラベリング結果画像 |
-| stats | ラベル毎の属性値（詳細は[cv::ConnectedComponentsTypes](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac7099124c0390051c6970a987e7dc5c5)）を参照 |
-| centroids | 重心の座標値 |
-| connectivity | 4 or 8を指定 |
-| ltype| ラベリング結果画像の型（CV_32SとCV_16Uがサポートされる） |
+| パラメータ | Input/Output | 意味 |
+|:--|:--|:--|
+| image | Input | 入力画像|
+| labels | Output | ラベリング結果画像 |
+| stats | Output | ラベル毎の属性値（詳細は[cv::ConnectedComponentsTypes](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac7099124c0390051c6970a987e7dc5c5)）を参照 |
+| centroids | Output | 重心の座標値 |
+| connectivity | Input | 4 or 8を指定 |
+| ltype | Input | ラベリング結果画像の型<br>（CV_32SとCV_16Uがサポートされる） |
 
 詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gae57b028a2b2ca327227c2399a9d53241)を参照ください．
 
