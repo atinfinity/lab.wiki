@@ -32,7 +32,7 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 |:--|:--|:--|
 | image | Input | 入力画像|
 | labels | Output | ラベリング結果画像 |
-| stats | Output | ラベル毎の属性値（詳細は[cv::ConnectedComponentsTypes](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac7099124c0390051c6970a987e7dc5c5)）を参照 |
+| stats | Output | ラベル毎の属性値<br>（詳細は[cv::ConnectedComponentsTypes](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac7099124c0390051c6970a987e7dc5c5)）を参照 |
 | centroids | Output | 重心の座標値 |
 | connectivity | Input | 4 or 8を指定 |
 | ltype | Input | ラベリング結果画像の型<br>（CV_32SとCV_16Uがサポートされる） |
