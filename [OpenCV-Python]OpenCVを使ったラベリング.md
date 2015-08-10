@@ -49,3 +49,8 @@ if __name__ == "__main__":
 | ![出力画像](http://atinfinity.info/opencv/sample/labeling_sample/dst.png "出力画像") |
 |:--:|
 | 出力画像 |
+
+## 備考
+筆者は以下の環境で動作確認しました．
+- [OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)
+- Python 3.4.3 64bit
