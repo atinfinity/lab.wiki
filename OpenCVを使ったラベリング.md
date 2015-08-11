@@ -55,6 +55,13 @@ int main( int argc, const char** argv )
     // グレースケールで画像読み込み
     cv::Mat src = cv::imread("input.bmp", cv::IMREAD_GRAYSCALE);
 
+    // 画像の読み込みに失敗したらエラー終了する
+    if(src.empty())
+    {
+        std::cerr << "Failed to open image file." << std::endl;
+        return -1; 
+    }
+
     // 二値化
     cv::Mat bin;
     cv::threshold(src, bin, 0, 255, cv::THRESH_BINARY | cv::THRESH_OTSU);
