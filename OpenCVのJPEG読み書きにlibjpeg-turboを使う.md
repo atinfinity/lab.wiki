@@ -22,7 +22,7 @@ OpenCVのJPEG読み書きにlibjpeg turboを使う
 - turbojpeg.lib（DLLインポートライブラリ/libjpeg API+TurboJPEG API）
 - turbojpeg-static.lib（スタティックライブラリ/libjpeg API+TurboJPEG API）
 
-現行のOpenCVではTurboJPEG APIが使われていないので，前述の手順では<code>jpeg-static.lib</code>を使用しています．
+現行のOpenCVではTurboJPEG APIを使用していないため，前述の手順では<code>jpeg-static.lib</code>を使用しています．
 TurboJPEG APIについては以下のURLを参照下さい．
 - <http://www.libjpeg-turbo.org/About/TurboJPEG>
 - <https://cdn.rawgit.com/libjpeg-turbo/libjpeg-turbo/1.4.x/doc/html/group___turbo_j_p_e_g.html>
