@@ -2,7 +2,7 @@ OpenCVのJPEG読み書きにlibjpeg turboを使う
 -----
 
 ## はじめに
-[libjpeg turbo](http://libjpeg-turbo.virtualgl.org/)はJPEGの圧縮・展開処理にてSIMD命令を用いることで高速化が図られています．OpenCVではJPEGの圧縮・展開処理は通常[libjpeg](http://www.ijg.org/)が用いられますが，ここでは[libjpeg turbo](http://libjpeg-turbo.virtualgl.org/)を用いる方法を紹介します．
+[libjpeg turbo](http://libjpeg-turbo.virtualgl.org/)はSIMD命令を用いた実装により高速化が図られているJPEG圧縮・展開処ライブラリです．OpenCVではJPEGの圧縮・展開処理は通常[libjpeg](http://www.ijg.org/)が用いられますが，ここでは[libjpeg turbo](http://libjpeg-turbo.virtualgl.org/)を用いる方法を紹介します．
 
 ## 使い方
 1. 2015/8/16時点で最新の[libjpeg-turbo 1.4.1](http://sourceforge.net/projects/libjpeg-turbo/files/1.4.1/)を入手します．<br>Windows 64bitの場合，インストーラは<code>libjpeg-turbo-1.4.1-vc64.exe</code>です<br>（Windows 32bitの場合は<code>libjpeg-turbo-1.4.1-vc.exe</code>）．
