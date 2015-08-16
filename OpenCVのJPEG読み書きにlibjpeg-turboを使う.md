@@ -16,7 +16,7 @@ OpenCVのJPEG読み書きにlibjpeg turboを使う
 9. cmake-guiで<code>Generate</code>ボタンを押下します．
 
 ## 参照するライブラリ
-<code>C:\libjpeg-turbo64\lib</code>には以下の4つのライブラリが含まれています．
+<code>C:/libjpeg-turbo64/lib</code>には以下の4つのライブラリが含まれています．
 - jpeg.lib（DLLインポートライブラリ/libjpeg API）
 - jpeg-static.lib（スタティックライブラリ/libjpeg API）
 - turbojpeg.lib（DLLインポートライブラリ/libjpeg API+TurboJPEG API）
