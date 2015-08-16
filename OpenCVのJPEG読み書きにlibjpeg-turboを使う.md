@@ -6,7 +6,7 @@ OpenCVのJPEG読み書きにlibjpeg turboを使う
 
 ## 使い方
 1. 2015/8/16時点で最新の[libjpeg-turbo 1.4.1](http://sourceforge.net/projects/libjpeg-turbo/files/1.4.1/)を入手します．<br>Windows 64bitの場合，インストーラは<code>libjpeg-turbo-1.4.1-vc64.exe</code>です<br>（Windows 32bitの場合は<code>libjpeg-turbo-1.4.1-vc.exe</code>）．
-2. <code>libjpeg-turbo-1.4.1-vc64.exe</code>を実行してインストールします．<br>この例ではデフォルトのインストール先である<code>C:\libjpeg-turbo64</code>にインストールします．
+2. <code>libjpeg-turbo-1.4.1-vc64.exe</code>を実行してインストールします．<br>この例ではデフォルトのインストール先である<code>C:/libjpeg-turbo64</code>にインストールします．
 3. OpenCVをビルドするためにcmake-guiを起動します．
 4. cmake-guiで<code>WITH_JPEG</code>をONにします．
 5. cmake-guiで<code>BUILD_JPEG</code>をOFFにします．
