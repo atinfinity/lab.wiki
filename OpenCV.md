@@ -25,6 +25,7 @@ OpenCV
 - [[[OpenCV/Python]OpenCVを使ったラベリング]]
 
 ## 小ネタ
+- [[OpenCVのJPEG読み書きにlibjpeg-turboを使う]]
 - [[OpenCVメモリ使用量計測]]
 - [[OpenCVを使ったラベリング]]
 - [[OpenCVビルド情報、CUDA情報取得]]
