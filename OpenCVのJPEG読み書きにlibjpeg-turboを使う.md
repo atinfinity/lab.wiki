@@ -10,8 +10,8 @@ OpenCVのJPEG読み書きにlibjpeg turboを使う
 3. OpenCVをビルドするためにcmake-guiを起動します．
 4. cmake-guiで<code>WITH_JPEG</code>をONにします．
 5. cmake-guiで<code>BUILD_JPEG</code>をOFFにします．
-6. <code>JPEG_INCLUDE_DIR</code>エントリをPATHとして追加します．<br>Valueはインストール先のインクルードディレクトリ<code>C:/libjpeg-turbo64/include</code>．
-7. <code>JPEG_LIBRARY</code>エントリをFILEPATHとして追加します．<br>Valueはインストールしたライブラリ<code>C:/libjpeg-turbo64/lib/jpeg-static.lib</code>
+6. <code>JPEG_INCLUDE_DIR</code>エントリをPATHとして追加します．<br>Valueはインストール先のインクルードディレクトリ<code>C:/libjpeg-turbo64/include</code>とします．
+7. <code>JPEG_LIBRARY</code>エントリをFILEPATHとして追加します．<br>Valueはインストールしたライブラリ<code>C:/libjpeg-turbo64/lib/jpeg-static.lib</code>とします．
 8. cmake-guiで<code>Configure</code>ボタンを押下します．
 9. cmake-guiで<code>Generate</code>ボタンを押下します．
 
