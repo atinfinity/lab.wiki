@@ -15,6 +15,16 @@ OpenCVのJPEG読み書きにlibjpeg turboを使う
 8. cmake-guiで<code>Configure</code>ボタンを押下します．
 9. cmake-guiで<code>Generate</code>ボタンを押下し，OpenCV.slnを生成します．
 
+## 使い方（コマンドライン）
+コマンドラインでCMakeを実行する場合は以下のようなオプションを付与することで同様のことが行えます．
+
+```
+-D BUILD_JPEG=ON ^
+-D WITH_JPEG=ON ^
+-D JPEG_INCLUDE_DIR="C:/libjpeg-turbo64/include" ^
+-D JPEG_LIBRARY="C:/libjpeg-turbo64/lib/jpeg-static.lib" ^
+```
+
 ## 参照するライブラリ
 <code>C:/libjpeg-turbo64/lib</code>には以下の4つのライブラリが含まれています．
 - jpeg.lib（DLLインポートライブラリ/libjpeg API）
