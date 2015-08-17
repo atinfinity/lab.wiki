@@ -19,8 +19,8 @@ OpenCVのJPEG読み書きにlibjpeg turboを使う
 コマンドラインでCMakeを実行する場合は以下のようなオプションを付与することで同様のことが行えます．
 
 ```
--D BUILD_JPEG=ON ^
 -D WITH_JPEG=ON ^
+-D BUILD_JPEG=OFF ^
 -D JPEG_INCLUDE_DIR="C:/libjpeg-turbo64/include" ^
 -D JPEG_LIBRARY="C:/libjpeg-turbo64/lib/jpeg-static.lib" ^
 ```
