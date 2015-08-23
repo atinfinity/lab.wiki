@@ -1,4 +1,4 @@
-opencv_contribを有効にしたopencv2.framework(iOS)生成方法
+opencv_contribを有効にしたopencv2.framework生成方法
 -----
 ## framework生成方法
 1. <https://github.com/Itseez/opencv/releases/tag/3.0.0>からOpenCV 3.0のコードを取得して展開する．
