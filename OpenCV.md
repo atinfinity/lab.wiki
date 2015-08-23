@@ -15,6 +15,9 @@ OpenCV
 ### Mac OS
 - [[opencv2.framework(for Mac OS X)生成方法]]
 
+### iOS
+- [[opencv_contribを有効にしたopencv2.framework(iOS)生成方法]]
+
 ## binding関連
 - [[OpenCV bindingまとめ]]
 
