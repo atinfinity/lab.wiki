@@ -12,5 +12,10 @@ opencv_contribを有効にしたopencv2.framework(for iOS)生成方法
 ## 使い方
 1. 生成したopencv2.frameworkをプロジェクトにインポートする．
 
+## 注意点
+<https://github.com/Itseez/opencv/pull/5237>にて公式の開発者と対応を議論中です．<br>
+[開発者のコメント](https://github.com/Itseez/opencv/pull/5237#issuecomment-134919390)にもありますが，上記方法を用いた場合はSIFT等のモジュールもopencv2.frameworkに含まれるためご注意ください．<br>
+※<code>build_framework.py</code>のbuild_opencvメソッドにあるcmakeargsを編集すれば除外すること可能．
+
 ## 備考
 筆者は[OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)で動作確認しました．
