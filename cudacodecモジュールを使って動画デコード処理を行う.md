@@ -30,7 +30,20 @@ if(HAVE_NVCUVID)
 endif()
 ```
 
+[opencv-3.0.0\modules\cudacodec\src\precomp.hpp]<br>
+```C++
+#include "opencv2/cudacodec.hpp"
 
+#include "opencv2/core/private.cuda.hpp"
+
+#ifdef HAVE_NVCUVID
+    #include <nvcuvid.h>
+
+    #ifdef WIN32
+        #define NOMINMAX
+        #include <windows.h>
+        #include <NVEncoderAPI.h> ★
+```
 
 ### CMakeオプション
 OpenCVをビルドするCMakeオプションにて<code>WITH_NVCUVID</code>と<code>BUILD_opencv_cudacodec</code>をONにしてOpenCVライブラリを生成します．
