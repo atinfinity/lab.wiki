@@ -31,6 +31,8 @@ endif()
 ```
 
 #### opencv-3.0.0\modules\cudacodec\src\precomp.hpp
+★の行を削除する。
+
 ```C++
 #include "opencv2/cudacodec.hpp"
 
