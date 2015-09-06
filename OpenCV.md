@@ -34,6 +34,7 @@ OpenCV
 - [[OpenCVビルド情報、CUDA情報取得]]
 - [[cv::parallel_for_を使ってみる]]
 - [[OpenCV 3.0でTickMeterを使う]]
+- [[cudacodecモジュールを使って動画デコード処理を行う]]
 
 ## その他
 - [[OpenCV Change Logs（意訳）]]
