@@ -7,7 +7,7 @@ OpenCVの[cudacodec</code>モジュール](http://docs.opencv.org/3.0.0/d0/d61/g
 最近の[NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)では[NVCUVENC](https://developer.nvidia.com/nvidia-video-codec-sdk)が同梱されていないようで，<code>cudacodec</code>モジュールのエンコード処理を使うことができなくなっているようです．そのため，以降の手順に沿ってOpenCVソースコードを修正してエンコード処理を無効化します．
 
 #### opencv-3.0.0\cmake\OpenCVDetectCUDA.cmake
-★の行を削除する。
+★の行を削除する．
 ```
   if(WITH_NVCUVID)
     find_cuda_helper_libs(nvcuvid)
@@ -19,7 +19,7 @@ OpenCVの[cudacodec</code>モジュール](http://docs.opencv.org/3.0.0/d0/d61/g
 ```
 
 #### opencv-3.0.0\modules\cudacodec\CMakeLists.txt
-★の行を削除する。
+★の行を削除する．
 ```
 if(HAVE_NVCUVID)
   list(APPEND extra_libs ${CUDA_CUDA_LIBRARY} ${CUDA_nvcuvid_LIBRARY})
@@ -31,7 +31,7 @@ endif()
 ```
 
 #### opencv-3.0.0\modules\cudacodec\src\precomp.hpp
-★の行を削除する。
+★の行を削除する．
 
 ```C++
 #include "opencv2/cudacodec.hpp"
