@@ -3,7 +3,7 @@ cudacodecモジュールを使って動画デコード処理を行う
 
 ## はじめに
 OpenCVの[cudacodec</code>モジュール](http://docs.opencv.org/3.0.0/d0/d61/group__cudacodec.html)は，CUDAを用いた動画のエンコード/デコード機能を提供しています．ここでは<code>cudacodec</code>モジュールの動画デコード機能を使うための手順をまとめています．
-
+-----
 ## 使い方
 ### OpenCVソースコード修正
 最近の[NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)では[NVCUVENC](https://developer.nvidia.com/nvidia-video-codec-sdk)が同梱されていないようで，<code>cudacodec</code>モジュールのエンコード処理を使うことができなくなっているようです．そのため，以降の手順に沿ってOpenCVソースコードを修正してエンコード処理を無効化します．
@@ -138,7 +138,7 @@ int main(int argc, const char* argv[])
     return 0;
 }
 ```
-
+-----
 ## 備考
 筆者は以下の環境で動作確認しました．
 - [OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)
