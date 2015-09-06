@@ -6,7 +6,7 @@ cudacodecモジュールを使って動画デコード処理を行う
 ## 使い方
 ### OpenCVソース修正
 
-#### [opencv-3.0.0\cmake\OpenCVDetectCUDA.cmake]<br>
+#### opencv-3.0.0\cmake\OpenCVDetectCUDA.cmake
 ★の行を削除する。
 ```
   if(WITH_NVCUVID)
@@ -18,7 +18,7 @@ cudacodecモジュールを使って動画デコード処理を行う
   endif()
 ```
 
-[opencv-3.0.0\modules\cudacodec\CMakeLists.txt]<br>
+#### opencv-3.0.0\modules\cudacodec\CMakeLists.txt
 ★の行を削除する。
 ```
 if(HAVE_NVCUVID)
@@ -30,7 +30,7 @@ if(HAVE_NVCUVID)
 endif()
 ```
 
-[opencv-3.0.0\modules\cudacodec\src\precomp.hpp]<br>
+#### opencv-3.0.0\modules\cudacodec\src\precomp.hpp
 ```C++
 #include "opencv2/cudacodec.hpp"
 
