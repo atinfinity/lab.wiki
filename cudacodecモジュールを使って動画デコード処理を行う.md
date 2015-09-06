@@ -1,0 +1,67 @@
+cudacodecモジュールを使って動画デコード処理を行う
+-----
+
+## はじめに
+
+## 使い方
+### CMakeオプション
+OpenCVをビルドするCMakeオプションにて<code>WITH_NVCUVID</code>と<code>BUILD_opencv_cudacodec</code>をONにします．
+
+### ソース修正
+
+## サンプルコード
+```C++
+#include <opencv2/core.hpp>
+#include <opencv2/core/opengl.hpp>
+#include <opencv2/cudacodec.hpp>
+#include <opencv2/highgui.hpp>
+
+#include <iostream>
+#include <string>
+#include <vector>
+#include <numeric>
+
+int main(int argc, const char* argv[])
+{
+    if (argc != 2) return -1;
+
+    const std::string fname(argv[1]);
+    cv::namedWindow("GPU", cv::WINDOW_OPENGL);
+    cv::cuda::setGlDevice();
+
+    cv::cuda::GpuMat d_frame;
+    cv::Ptr<cv::cudacodec::VideoReader> d_reader = cv::cudacodec::createVideoReader(fname);
+
+    std::vector<double> gpu_times;
+    double f = 1000.0f / cv::getTickFrequency();
+    int64 start = 0;
+    int64 end   = 0;
+
+    for (;;)
+    {
+        start = cv::getTickCount();
+        if (!d_reader->nextFrame(d_frame))
+            break;
+        end = cv::getTickCount();
+        gpu_times.push_back((end - start) * f);
+        cv::imshow("GPU", d_frame);
+        if (cv::waitKey(1) > 0)
+            break;
+    }
+
+    if (!gpu_times.empty())
+    {
+        std::cout << std::endl << "Results:" << std::endl;
+        std::sort(gpu_times.begin(), gpu_times.end());
+        double gpu_avg = std::accumulate(gpu_times.begin(), gpu_times.end(), 0.0) / gpu_times.size();
+        std::cout << "  GPU : Avg : " << gpu_avg << "[ms], FPS : " << 1000.0 / gpu_avg << std::endl;
+    }
+
+    return 0;
+}
+```
+
+## 備考
+筆者は以下の環境で動作確認しました．
+- [OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)
+- NVIDIA CUDA Toolkit v7.0
