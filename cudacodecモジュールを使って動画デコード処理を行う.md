@@ -6,7 +6,7 @@ OpenCVの[cudacodec</code>モジュール](http://docs.opencv.org/3.0.0/d0/d61/g
 
 ## 使い方
 ### OpenCVソースコード修正
-最近のNVIDIA CUDA Toolkitでは[NVCUVENC](https://developer.nvidia.com/nvidia-video-codec-sdk)が同梱されていないようなので，<code>cudacodec</code>モジュールのエンコード処理を使うことができないようです．そのため，以降の手順に沿ってOpenCVソースコードを修正してエンコード処理を無効化します．
+最近の[NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)では[NVCUVENC](https://developer.nvidia.com/nvidia-video-codec-sdk)が同梱されていないようなので，<code>cudacodec</code>モジュールのエンコード処理を使うことができないようです．そのため，以降の手順に沿ってOpenCVソースコードを修正してエンコード処理を無効化します．
 
 #### opencv-3.0.0\cmake\OpenCVDetectCUDA.cmake
 ★の行を削除する。
