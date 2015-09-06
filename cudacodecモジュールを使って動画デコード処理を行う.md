@@ -82,7 +82,6 @@ using namespace cv::cudacodec;
 
 また，ヘッダファイルは<code>opencv2/cudacodec.hpp</code>をインクルードします．
 
------
 ## サンプルコード
 <code>cudacodec</code>モジュールを使って動画デコード処理を行うサンプルコードです．
 
