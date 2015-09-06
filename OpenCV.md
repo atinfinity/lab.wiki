@@ -28,13 +28,13 @@ OpenCV
 - [[[OpenCV/Python]OpenCVを使ったラベリング]]
 
 ## 小ネタ
+- [[cudacodecモジュールを使って動画デコード処理を行う]]
 - [[OpenCVのJPEG読み書きにlibjpeg-turboを使う]]
-- [[OpenCVメモリ使用量計測]]
 - [[OpenCVを使ったラベリング]]
+- [[OpenCVメモリ使用量計測]]
 - [[OpenCVビルド情報、CUDA情報取得]]
 - [[cv::parallel_for_を使ってみる]]
 - [[OpenCV 3.0でTickMeterを使う]]
-- [[cudacodecモジュールを使って動画デコード処理を行う]]
 
 ## その他
 - [[OpenCV Change Logs（意訳）]]
