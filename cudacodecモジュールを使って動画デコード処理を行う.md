@@ -3,8 +3,7 @@ cudacodecモジュールを使って動画デコード処理を行う
 
 ## はじめに
 OpenCVの[cudacodec</code>モジュール](http://docs.opencv.org/3.0.0/d0/d61/group__cudacodec.html)は，CUDAを用いた動画のエンコード/デコード機能を提供しています．ここでは<code>cudacodec</code>モジュールの動画デコード機能を使うための手順をまとめています．
-## 使い方
-### OpenCVソースコード修正
+## OpenCVソースコード修正
 最近の[NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)では[NVCUVENC](https://developer.nvidia.com/nvidia-video-codec-sdk)が同梱されていないようで，<code>cudacodec</code>モジュールのエンコード処理を使うことができなくなっているようです．そのため，以降の手順に沿ってOpenCVソースコードを修正してエンコード処理を無効化します．
 
 #### opencv-3.0.0\cmake\OpenCVDetectCUDA.cmake
@@ -61,7 +60,7 @@ using namespace cv::cudacodec;
 #if !defined(HAVE_NVCUVID) || !defined(WIN32) ★
 ```
 
-### CMakeオプション
+## CMakeオプション
 以下のCMakeオプションをONにしてOpenCVライブラリを生成します．
 - <code>BUILD_opencv_cudacodec</code>
 - <code>BUILD_opencv_cudev</code>
@@ -77,7 +76,7 @@ using namespace cv::cudacodec;
 -D WITH_NVCUVID=ON ^
 ```
 
-### 使用するライブラリ，ヘッダ
+## 使用するライブラリ，ヘッダ
 ライブラリは<code>opencv_cudev300.lib</code>，<code>opencv_cudacodec300.lib</code>をリンクします．<br>
 （デバッグ版の場合は<code>opencv_cudev300d.lib</code>，<code>opencv_cudacodec300d.lib</code>）
 
