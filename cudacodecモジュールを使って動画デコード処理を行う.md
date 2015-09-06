@@ -4,7 +4,8 @@ cudacodecモジュールを使って動画デコード処理を行う
 ## はじめに
 
 ## 使い方
-### OpenCVソース修正
+### OpenCVソースコード修正
+最近のNVIDIA CUDA Toolkitでは[NVCUVENC](https://developer.nvidia.com/nvidia-video-codec-sdk)が同梱されていないようなので，<code>cudacodec</code>モジュールのエンコード処理を使うことができないようです．そのため，以降の手順に沿ってOpenCVソースコードを修正してエンコード処理を無効化します．
 
 #### opencv-3.0.0\cmake\OpenCVDetectCUDA.cmake
 ★の行を削除する。
