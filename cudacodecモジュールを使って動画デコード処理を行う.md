@@ -6,6 +6,18 @@ cudacodecモジュールを使って動画デコード処理を行う
 ## 使い方
 ### OpenCVソース修正
 
+[opencv-3.0.0\cmake\OpenCVDetectCUDA.cmake]<br>
+★の箇所を削除する。
+```
+  if(WITH_NVCUVID)
+    find_cuda_helper_libs(nvcuvid)
+    if(WIN32)　★
+      find_cuda_helper_libs(nvcuvenc)　★
+    endif()　★
+    set(HAVE_NVCUVID 1)
+  endif()
+```
+
 [opencv-3.0.0\modules\cudacodec\CMakeLists.txt]<br>
 ★の箇所を削除する。
 ```
@@ -17,6 +29,8 @@ if(HAVE_NVCUVID)
   endif()　★
 endif()
 ```
+
+
 
 ### CMakeオプション
 OpenCVをビルドするCMakeオプションにて<code>WITH_NVCUVID</code>と<code>BUILD_opencv_cudacodec</code>をONにしてOpenCVライブラリを生成します．
