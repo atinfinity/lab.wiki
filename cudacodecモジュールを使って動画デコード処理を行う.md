@@ -61,7 +61,16 @@ using namespace cv::cudacodec;
 ```
 
 ### CMakeオプション
-OpenCVをビルドするCMakeオプションにて<code>WITH_NVCUVID</code>と<code>BUILD_opencv_cudacodec</code>をONにしてOpenCVライブラリを生成します．
+OpenCVをビルドするCMakeオプションにて<code>BUILD_opencv_cudacodec</code>，<code>BUILD_opencv_cudev</code>，<code>WITH_CUDA</code>，<code>WITH_NVCUVID</code>をONにしてOpenCVライブラリを生成します．
+
+コマンドラインでCMakeを実行する場合は以下のようなオプションを付与することで同様のことが行えます．
+
+```
+-D BUILD_opencv_cudacodec=ON ^
+-D BUILD_opencv_cudev=ON ^
+-D WITH_CUDA=ON ^
+-D WITH_NVCUVID=ON ^
+```
 
 ### 
 
