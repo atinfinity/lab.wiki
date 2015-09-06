@@ -4,10 +4,24 @@ cudacodecモジュールを使って動画デコード処理を行う
 ## はじめに
 
 ## 使い方
-### CMakeオプション
-OpenCVをビルドするCMakeオプションにて<code>WITH_NVCUVID</code>と<code>BUILD_opencv_cudacodec</code>をONにします．
+### OpenCVソース修正
 
-### ソース修正
+[opencv-3.0.0\modules\cudacodec\CMakeLists.txt]
+★の箇所を削除する。
+```
+if(HAVE_NVCUVID)
+  list(APPEND extra_libs ${CUDA_CUDA_LIBRARY} ${CUDA_nvcuvid_LIBRARY})
+
+  if(WIN32)　★
+    list(APPEND extra_libs ${CUDA_nvcuvenc_LIBRARY})　★
+  endif()　★
+endif()
+```
+
+### CMakeオプション
+OpenCVをビルドするCMakeオプションにて<code>WITH_NVCUVID</code>と<code>BUILD_opencv_cudacodec</code>をONにしてOpenCVライブラリを生成します．
+
+### 
 
 ## サンプルコード
 ```C++
