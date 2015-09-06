@@ -77,7 +77,7 @@ using namespace cv::cudacodec;
 ```
 
 ### 
-
+-----
 ## サンプルコード
 ```C++
 #include <opencv2/core.hpp>
