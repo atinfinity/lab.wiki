@@ -78,7 +78,7 @@ using namespace cv::cudacodec;
 -D WITH_NVCUVID=ON ^
 ```
 
-### ライブラリ，ヘッダ
+### 使用するライブラリ，ヘッダ
 ライブラリは<code>opencv_cudev300.lib</code>，<code>opencv_cudacodec300.lib</code>をリンクします．<br>
 （デバッグ版の場合は<code>opencv_cudev300d.lib</code>，<code>opencv_cudacodec300d.lib</code>）
 
@@ -86,6 +86,8 @@ using namespace cv::cudacodec;
 
 -----
 ## サンプルコード
+<code>cudacodec</code>モジュールを使って動画デコード処理を行うサンプルコードです．
+
 ```C++
 #include <opencv2/core.hpp>
 #include <opencv2/core/opengl.hpp>
