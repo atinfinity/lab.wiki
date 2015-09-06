@@ -143,4 +143,4 @@ int main(int argc, const char* argv[])
 ## 備考
 筆者は以下の環境で動作確認しました．
 - [OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)
-- NVIDIA CUDA Toolkit v7.0
+- [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.0
