@@ -6,7 +6,7 @@ cudacodecモジュールを使って動画デコード処理を行う
 ## 使い方
 ### OpenCVソース修正
 
-[opencv-3.0.0\modules\cudacodec\CMakeLists.txt]
+[opencv-3.0.0\modules\cudacodec\CMakeLists.txt]<br>
 ★の箇所を削除する。
 ```
 if(HAVE_NVCUVID)
