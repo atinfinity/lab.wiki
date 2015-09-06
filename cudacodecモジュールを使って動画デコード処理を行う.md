@@ -135,7 +135,11 @@ int main(int argc, const char* argv[])
     return 0;
 }
 ```
------
+
+## 注意点
+- <code>cudacodec</code>モジュールのエンコード処理を利用できる動画フォーマット，コーデックには制限があるようです．
+- そのため，サポート外の動画フォーマット，コーデックとなる動画ファイルは扱うことができません．
+
 ## 備考
 筆者は以下の環境で動作確認しました．
 - [OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)
