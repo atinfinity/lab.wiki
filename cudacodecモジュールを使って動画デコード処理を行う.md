@@ -47,6 +47,19 @@ endif()
         #include <NVEncoderAPI.h> ★
 ```
 
+#### opencv-3.0.0\modules\cudacodec\src\video_writer.cpp
+★の行の条件を<code>#if defined(HAVE_NVCUVID) || !defined(WIN32)</code>に変更する．
+
+```C++
+#include "precomp.hpp"
+
+using namespace cv;
+using namespace cv::cuda;
+using namespace cv::cudacodec;
+
+#if !defined(HAVE_NVCUVID) || !defined(WIN32) ★
+```
+
 ### CMakeオプション
 OpenCVをビルドするCMakeオプションにて<code>WITH_NVCUVID</code>と<code>BUILD_opencv_cudacodec</code>をONにしてOpenCVライブラリを生成します．
 
