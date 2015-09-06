@@ -144,7 +144,7 @@ int main(int argc, const char* argv[])
 ](https://github.com/Itseez/opencv_extra)にあるテストデータを用いたデコード成否結果は以下の通りです．
 
 | ファイル名 | コーデック | FourCC | デコード成否 |
-|:--|:--|:--|-:-|
+|:--|:--|:--|:--|
 | big_buck_bunny.avi | XviD | XVID | ○ |
 | big_buck_bunny.mov | MPEG4 Visual | mp4v | ○ |
 | big_buck_bunny.mp4 | MPEG4 Visual | mp4v | ○ |
