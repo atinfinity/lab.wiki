@@ -76,7 +76,9 @@ using namespace cv::cudacodec;
 -D WITH_NVCUVID=ON ^
 ```
 
-### 
+### ライブラリ
+<code>opencv_cudev300.lib</code>，<code>opencv_cudacodec300.lib</code>をリンクします（デバッグ版の場合は<code>opencv_cudev300d.lib</code>，<code>opencv_cudacodec300d.lib</code>）．
+
 -----
 ## サンプルコード
 ```C++
