@@ -140,6 +140,17 @@ int main(int argc, const char* argv[])
 - <code>cudacodec</code>モジュールのエンコード処理がサポートする動画フォーマット，コーデックには制限があるようです．
 - そのため，サポート外の動画フォーマット，コーデックとなる動画ファイルは扱うことができません．
 
+筆者の環境（Windows 8.1 Pro with Media Center）にて[opencv_extra
+](https://github.com/Itseez/opencv_extra)にあるテストデータを用いたデコード成否結果は以下の通りです．
+
+| ファイル名 | コーデック | FourCC | デコード成否 |
+|:--|:--|:--|:--|
+| big_buck_bunny.avi | XviD | XVID | ○ |
+| big_buck_bunny.mov | MPEG4 Visual | mp4v | ○ |
+| big_buck_bunny.mp4 | MPEG4 Visual | mp4v | ○ |
+| big_buck_bunny.mpg | MPEG1 | MPEG1 | × |
+| big_buck_bunny.wmv | Microsoft MPEG-4 Video Codec V3 | MP43 | × |
+
 ## 備考
 筆者は以下の環境で動作確認しました．
 - [OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)
