@@ -2,8 +2,7 @@ cudacodecモジュールを使って動画デコード処理を行う
 -----
 
 ## はじめに
-OpenCVの<code>cudacodec</code>モジュールはCUDAを用いた動画のエンコード/デコード機能を提供しています．<br>
-ここでは<code>cudacodec</code>モジュールの動画デコード機能を使うための手順をまとめています．
+OpenCVの[cudacodec</code>モジュール](http://docs.opencv.org/3.0.0/d0/d61/group__cudacodec.html)は，CUDAを用いた動画のエンコード/デコード機能を提供しています．ここでは<code>cudacodec</code>モジュールの動画デコード機能を使うための手順をまとめています．
 
 ## 使い方
 ### OpenCVソースコード修正
