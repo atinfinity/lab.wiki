@@ -10,5 +10,8 @@ Androidアプリ開発参考リンク
 ## ARM関連
 - [ARMアーキテクチャの開発経緯 | APS ACADEMY -ARM初心者向け連載講座- Cortex-A入門編](http://www.aps-web.jp/academy/cortex-a/01/a.html)
 
+## チューニング関連
+- [x86 上で Android* アプリを最適化するためのヒントとコツ](http://www.isus.jp/article/idz/android/tips-and-tricks-to-optimize-android-apps-on-x86/)
+
 ## ライブラリ
 - [Yeppp!](http://www.yeppp.info/)
