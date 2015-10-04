@@ -2,6 +2,7 @@ Androidアプリ開発参考リンク
 -----
 
 - [Android API関連](#AndroidAPI)
+ - [PdfRendererクラス関連](#PdfRenderer)
 - [NDK関連](#NDK)
 - [ARM関連](#ARM)
 - [チューニング関連](#Turning)
@@ -12,6 +13,7 @@ Androidアプリ開発参考リンク
 
 <a name="AndroidAPI"></a>
 ## Android API関連
+<a name="PdfRenderer"></a>
 ### PdfRendererクラス関連
 - [PdfRenderer | Android Developers](https://developer.android.com/reference/android/graphics/pdf/PdfRenderer.html)
 - [Android 5.0でPDFビューアを作る](http://qiita.com/okey01/items/f7bcd16a0dab36e7734a)
