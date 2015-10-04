@@ -1,6 +1,11 @@
 Androidアプリ開発参考リンク
 -----
 
+- [Android API関連](#AndroidAPI)
+
+---
+
+<a name="AndroidAPI"></a>
 ## Android API関連
 ### PdfRendererクラス関連
 - [PdfRenderer | Android Developers](https://developer.android.com/reference/android/graphics/pdf/PdfRenderer.html)
