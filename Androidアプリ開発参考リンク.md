@@ -33,3 +33,4 @@ Androidアプリ開発参考リンク
 - [Androidアプリ開発参考サイトまとめ](http://matome.naver.jp/odai/2138720469140356501)
 - [Androidアプリ開発を独学で学ぶ人への効果的な勉強法](http://qiita.com/Reyurnible/items/5e57e44baeddd2149833)
 - [初めてAndroid開発した際に参考にしたサイト集](http://qiita.com/ogawatachi/items/963edd47bf62ee067fd0)
+- [新米Androiderが開発する上できっと役立つであろう10のサイト](http://ameblo.jp/principia-ca/entry-12008351556.html)
