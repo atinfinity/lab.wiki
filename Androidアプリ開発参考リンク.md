@@ -17,6 +17,7 @@ Androidアプリ開発参考リンク
 - [ARMアーキテクチャの開発経緯 | APS ACADEMY -ARM初心者向け連載講座- Cortex-A入門編](http://www.aps-web.jp/academy/cortex-a/01/a.html)
 
 ## チューニング関連
+- [Performance Tips | Android Developers](http://developer.android.com/training/articles/perf-tips.html)
 - [x86 上で Android* アプリを最適化するためのヒントとコツ](http://www.isus.jp/article/idz/android/tips-and-tricks-to-optimize-android-apps-on-x86/)
 - [From ARM NEON to Intel SSE- the automatic porting solution, tips and tricks](https://software.intel.com/en-us/blogs/2012/12/12/from-arm-neon-to-intel-mmxsse-automatic-porting-solution-tips-and-tricks)
 - [ランタイムから迫るAndroidアプリのパフォーマンスチューニング ～ Dalvik/ART/NDKでの性能計測・比較・改善](http://codezine.jp/article/detail/8333)
