@@ -26,4 +26,10 @@ Androidアプリ開発参考リンク
 ## ライブラリ関連
 - [wasabeef/awesome-android-libraries](https://github.com/wasabeef/awesome-android-libraries)
 - [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui)
+- [絶対必要になるAndroidの生きたライブラリ一覧(2014)](http://qiita.com/wasabeef_jp/items/430bb711b71aece33ba7)
 - [Yeppp!](http://www.yeppp.info/)
+
+## 参考サイトまとめ
+- [Androidアプリ開発参考サイトまとめ](http://matome.naver.jp/odai/2138720469140356501)
+- [Androidアプリ開発を独学で学ぶ人への効果的な勉強法](http://qiita.com/Reyurnible/items/5e57e44baeddd2149833)
+- [初めてAndroid開発した際に参考にしたサイト集](http://qiita.com/ogawatachi/items/963edd47bf62ee067fd0)
