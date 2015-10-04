@@ -17,6 +17,7 @@ Androidアプリ開発参考リンク
 
 ## チューニング関連
 - [x86 上で Android* アプリを最適化するためのヒントとコツ](http://www.isus.jp/article/idz/android/tips-and-tricks-to-optimize-android-apps-on-x86/)
+- [From ARM NEON to Intel SSE- the automatic porting solution, tips and tricks](https://software.intel.com/en-us/blogs/2012/12/12/from-arm-neon-to-intel-mmxsse-automatic-porting-solution-tips-and-tricks)
 
 ## ライブラリ
 - [Yeppp!](http://www.yeppp.info/)
