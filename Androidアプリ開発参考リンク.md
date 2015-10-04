@@ -18,6 +18,7 @@ Androidアプリ開発参考リンク
 ## チューニング関連
 - [x86 上で Android* アプリを最適化するためのヒントとコツ](http://www.isus.jp/article/idz/android/tips-and-tricks-to-optimize-android-apps-on-x86/)
 - [From ARM NEON to Intel SSE- the automatic porting solution, tips and tricks](https://software.intel.com/en-us/blogs/2012/12/12/from-arm-neon-to-intel-mmxsse-automatic-porting-solution-tips-and-tricks)
+- [ランタイムから迫るAndroidアプリのパフォーマンスチューニング ～ Dalvik/ART/NDKでの性能計測・比較・改善](http://codezine.jp/article/detail/8333)
 
 ## ライブラリ関連
 - [wasabeef/awesome-android-libraries](https://github.com/wasabeef/awesome-android-libraries)
