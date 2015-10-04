@@ -1,6 +1,10 @@
 Androidアプリ開発参考リンク
 -----
 
+## PdfRendererクラス関連
+- [PdfRenderer | Android Developers](https://developer.android.com/reference/android/graphics/pdf/PdfRenderer.html)
+- [Android 5.0でPDFビューアを作る](http://qiita.com/okey01/items/f7bcd16a0dab36e7734a)
+
 ## NDK関連
 - [Android.mk | Android Developers](https://developer.android.com/ndk/guides/android_mk.html)
 - [ndk-build | Android Developers](https://developer.android.com/ndk/guides/ndk-build.html)
