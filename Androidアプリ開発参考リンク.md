@@ -19,5 +19,7 @@ Androidアプリ開発参考リンク
 - [x86 上で Android* アプリを最適化するためのヒントとコツ](http://www.isus.jp/article/idz/android/tips-and-tricks-to-optimize-android-apps-on-x86/)
 - [From ARM NEON to Intel SSE- the automatic porting solution, tips and tricks](https://software.intel.com/en-us/blogs/2012/12/12/from-arm-neon-to-intel-mmxsse-automatic-porting-solution-tips-and-tricks)
 
-## ライブラリ
+## ライブラリ関連
+- [wasabeef/awesome-android-libraries](https://github.com/wasabeef/awesome-android-libraries)
+- [wasabeef/awesome-android-ui](https://github.com/wasabeef/awesome-android-ui)
 - [Yeppp!](http://www.yeppp.info/)
