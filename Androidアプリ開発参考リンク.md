@@ -13,6 +13,7 @@ Androidアプリ開発参考リンク
 - [C++ Library Support | Android Developers](https://developer.android.com/ndk/guides/cpp-support.html)
 
 ## ARM関連
+- [ARM Information Center](http://infocenter.arm.com/help/index.jsp)
 - [ARMアーキテクチャの開発経緯 | APS ACADEMY -ARM初心者向け連載講座- Cortex-A入門編](http://www.aps-web.jp/academy/cortex-a/01/a.html)
 
 ## チューニング関連
