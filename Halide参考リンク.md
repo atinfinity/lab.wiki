@@ -4,6 +4,8 @@ Halide参考リンク
 ### 公式Webサイト
 - [Halide公式Webサイト](http://halide-lang.org/)
 - [Halide@GitHub](https://github.com/halide/Halide)
+- [Halide Wiki](https://github.com/halide/Halide/wiki)
+- [Halide Documentation](http://halide-lang.org/docs/)
 
 ### 紹介記事
 - [Halide事始め - プログラミングの実験場](http://nebuta.hatenablog.com/entry/2013/08/04/135932)
