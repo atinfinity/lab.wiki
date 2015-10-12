@@ -4,6 +4,7 @@ dandelion's laboratory
 
 ## Menu 
 - [[OpenCV]]
+- [[Halide]]
 - [[ArUco]]
 - [[Android]]
 - [[開発ツール]]
