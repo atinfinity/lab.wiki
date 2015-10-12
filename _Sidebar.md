@@ -3,6 +3,7 @@
 
 ### Menu
 - [[OpenCV]]
+- [[Halide]]
 - [[ArUco]]
 - [[Android]]
 - [[開発ツール]]
