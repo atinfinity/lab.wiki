@@ -1,6 +1,9 @@
 Linux環境でのHalideビルド
 -----
 
+## はじめに
+本ページではUbuntu 15.04で[Halide](http://halide-lang.org/)をビルドして実行するまでの手順をまとめる．
+
 ## Clang、LLVMのインストール
 HalideをビルドするにはClang、LLVMが必要であるため<code>apt-get</code>を使ってインストールする．
 
