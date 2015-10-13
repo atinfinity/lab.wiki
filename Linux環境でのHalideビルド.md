@@ -21,7 +21,8 @@ sudo apt-get install libedit-dev
 ```
 
 ## Halideのビルド
-<https://github.com/halide/Halide/releases/tag/release_2015_09_11>からHalideのソース（Halide-release_2015_09_11.tar.gz）を入手する．
+<https://github.com/halide/Halide/releases/tag/release_2015_09_11>からHalideのソース（Halide-release_2015_09_11.tar.gz）を入手する．<br>
+その後，以下のコマンドでHalideをビルドする．
 
 ```
 tar xfvz Halide-release_2015_09_11.tar.gz
