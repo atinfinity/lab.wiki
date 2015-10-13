@@ -2,6 +2,8 @@ Linux環境でのHalideビルド
 -----
 
 ## Clang、LLVMのインストール
+HalideをビルドするにはClang、LLVMが必要であるため<code>apt-get</code>を使ってインストールする．
+
 ```
 sudo apt-get install clang-3.6
 sudo apt-get install clang
@@ -9,6 +11,8 @@ sudo apt-get install llvm
 ```
 
 ## 依存ライブラリのインストール
+依存ライブラリ（libedit）を<code>apt-get</code>を使ってインストールする．
+
 ```
 sudo apt-get install libedit-dev
 ```
