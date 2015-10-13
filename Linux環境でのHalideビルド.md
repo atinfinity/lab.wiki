@@ -29,7 +29,7 @@ make -f ../Makefile
 ```
 
 ## 動作確認
-公式サンプルコードである[lesson_01_basics.cpp](https://raw.githubusercontent.com/halide/Halide/master/tutorial/lesson_01_basics.cpp)を実行する．ライブラリパス，インクルードパスは各々の環境に応じて設定のこと．
+公式サンプルコードである[lesson_01_basics.cpp](https://raw.githubusercontent.com/halide/Halide/master/tutorial/lesson_01_basics.cpp)を実行する．<br>ライブラリパス，インクルードパスは各々の環境に応じて設定のこと．
 
 ```
 g++ lesson_01_basics.cpp -g -I ../Halide-release_2015_09_11/build/include -L ../Halide-release_2015_09_11/build/bin -lHalide -lpthread -ldl -o lesson_01 -std=c++11
