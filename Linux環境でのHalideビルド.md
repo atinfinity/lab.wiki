@@ -34,7 +34,7 @@ make -f ../Makefile
 
 ## 動作確認
 ### ライブラリのパスを通す
-/etc/ld.so.conf.d/にHalideのライブラリパスを記述した<code>halide.conf</code>を作成する．<br>
+<code>/etc/ld.so.conf.d/</code>にHalideのライブラリパスを記述した<code>halide.conf</code>を作成する．<br>
 ※ライブラリパスは各々の環境に応じて設定のこと．
 
 **/etc/ld.so.conf.d/halide.conf**
