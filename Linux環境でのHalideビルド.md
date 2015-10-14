@@ -60,5 +60,5 @@ g++ lesson_01_basics.cpp -g -I ../Halide-release_2015_09_11/build/include -L ../
 以下のコマンドでサンプルプログラム（lesson_01_basics）を実行する．
 
 ```
-./lesson_01
+./lesson_01_basics
 ```
