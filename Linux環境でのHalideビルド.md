@@ -33,11 +33,22 @@ make -f ../Makefile
 ```
 
 ## 動作確認
-### パスを通す
-動作確認のために下記コマンドを実行してライブラリへのパスを通す．
+### ライブラリのパスを通す
+/etc/ld.so.conf.d/にHalideのライブラリパスを記述した<code>halide.conf</code>を作成する．<br>
+※ライブラリパスは各々の環境に応じて設定のこと．
+
+**/etc/ld.so.conf.d/halide.conf**
+
 ```
-export LD_LIBRARY_PATH=/home/hoge/dev/Halide-release_2015_09_11/build/bin:$LD_LIBRARY_PATH
+/home/hoge/dev/Halide-release_2015_09_11/build/bin
 ```
+
+その後，以下のコマンドを実行してライブラリパスを反映させる．
+
+```
+sudo ldconfig
+```
+
 ### サンプルコードのビルド
 公式サンプルコードである[lesson_01_basics.cpp](https://raw.githubusercontent.com/halide/Halide/master/tutorial/lesson_01_basics.cpp)を実行する．<br>ライブラリパス，インクルードパスは各々の環境に応じて設定のこと．
 
