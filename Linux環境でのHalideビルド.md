@@ -55,3 +55,10 @@ sudo ldconfig
 ```
 g++ lesson_01_basics.cpp -g -I ../Halide-release_2015_09_11/build/include -L ../Halide-release_2015_09_11/build/bin -lHalide -lpthread -ldl -o lesson_01 -std=c++11
 ```
+
+### サンプルプログラムの実行
+以下のコマンドでサンプルプログラム（lesson_01）を実行する．
+
+```
+./lesson_01
+```
