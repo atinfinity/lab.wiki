@@ -64,3 +64,5 @@ g++ lesson_01_basics.cpp -g -I ../Halide-release_2015_09_11/build/include -L ../
 ```
 ./lesson_01_basics
 ```
+
+実行後，<code>Success!</code>という文字列が表示されていれば正常に実行できている．
