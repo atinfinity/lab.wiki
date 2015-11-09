@@ -13,7 +13,7 @@ OpenCVビルド用スクリプト
 | OpenCV<br>バージョン | Visual<br>Studio | その他 | ビルド用スクリプト |
 |:--|:--|:--|:--|
 | 3.0-alpha | VS2012 | CUDA有効 | [opencv3.0-alpha_build_vs2012_x64.bat](https://gist.github.com/atinfinity/89d50a69f60b2a94aef3) |
-| 3.0-beta | VS2012 | | [opencv3.0-beta_build_vs2012_x64.bat](https://gist.github.com/atinfinity/4e329a8a821c61f3a956) |
+| 3.0-beta | VS2012 | CUDA有効 | [opencv3.0-beta_build_vs2012_x64.bat](https://gist.github.com/atinfinity/4e329a8a821c61f3a956) |
 | 3.0-rc1 | VS2012 | CUDA有効 | [opencv3.0-rc1_build_vs2012_x64.bat](https://gist.github.com/atinfinity/73ef649afbf2b8b44d0f) |
 | 3.0 | VS2013 | CUDA有効 | [opencv3.0_build_vs2013_x64.bat](https://gist.github.com/atinfinity/89f39a270273ec5125de) |
 | 3.0 | VS2013 | Qt5有効<br>CUDA有効 | [opencv3.0_build_vs2013_x64-with-qt5.bat](https://gist.github.com/atinfinity/de6863d1c482cc307725) |
