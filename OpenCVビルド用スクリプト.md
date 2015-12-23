@@ -9,7 +9,7 @@ OpenCVビルド用スクリプト
 | 2.4.9 | VS2012 | CUDA有効 | [opencv2.4.9_build_vs2012_x64.bat](https://gist.github.com/atinfinity/4e2f831cd078294cd541) |
 | 2.4.10.1 | VS2012 | CUDA有効 | [opencv2.4.10.1_build_vs2012_x64.bat](https://gist.github.com/atinfinity/2ce87cbc5d651b58bee5) |
 
-## 3.0.x
+## 3.x
 | OpenCV<br>バージョン | Visual<br>Studio | その他 | ビルド用スクリプト |
 |:--|:--|:--|:--|
 | 3.0-alpha | VS2012 | CUDA有効 | [opencv3.0-alpha_build_vs2012_x64.bat](https://gist.github.com/atinfinity/89d50a69f60b2a94aef3) |
@@ -18,7 +18,7 @@ OpenCVビルド用スクリプト
 | 3.0 | VS2013 | CUDA有効 | [opencv3.0_build_vs2013_x64.bat](https://gist.github.com/atinfinity/89f39a270273ec5125de) |
 | 3.0 | VS2013 | Qt5有効 | [opencv3.0_build_vs2013_x64-with-qt-without-cuda.bat](https://gist.github.com/atinfinity/93c933418e6e1966f697) |
 | 3.0 | VS2013 | Qt5有効<br>CUDA有効 | [opencv3.0_build_vs2013_x64-with-qt5.bat](https://gist.github.com/atinfinity/de6863d1c482cc307725) |
-
+| 3.1 | VS2015 | | [opencv3.1_build_vs2015_x64.bat](https://gist.github.com/atinfinity/cf30cefc56b54476d76b) |
 
 # Linux
 ## 2.4.x
@@ -27,7 +27,7 @@ OpenCVビルド用スクリプト
 | 2.4.9 | CentOS 6.5 | [opencv2.4.9_build-centos6.5.sh](https://gist.github.com/atinfinity/0b828222291992dd5873) |
 | 2.4.9 | Ubuntu14.10 | [opencv2.4.9_build-ubuntu14.10.sh](https://gist.github.com/atinfinity/259249a2ef787e358e72) |
 
-## 3.0.x
+## 3.x
 | OpenCV<br>バージョン | ディストリビューション | ビルド用スクリプト |
 |:--|:--|:--|
 | 3.0-rc1 | Ubuntu14.10 | [opencv3.0-rc1_build-ubuntu14.10.sh](https://gist.github.com/atinfinity/65dcb0e6da4f3c5d6156) |
