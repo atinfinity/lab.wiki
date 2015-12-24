@@ -37,3 +37,7 @@ OpenCVビルド用スクリプト
 |:--|:--|:--|
 | 3.0-rc1 | Ubuntu14.10 | [opencv3.0-rc1_build-ubuntu14.10.sh](https://gist.github.com/atinfinity/65dcb0e6da4f3c5d6156) |
 | 3.0 | Ubuntu15.04 | [opencv3.0_build-ubuntu15.04.sh](https://gist.github.com/atinfinity/aa0d4efb98837abd39bb) |
+
+| OpenCV<br>バージョン | ディストリビューション | ビルド用スクリプト |
+|:--|:--|:--|
+| 3.1 | Ubuntu15.04 | [opencv3.1_build-ubuntu15.04.sh](https://gist.github.com/atinfinity/8d6a27b6a018e927ed0d) |
