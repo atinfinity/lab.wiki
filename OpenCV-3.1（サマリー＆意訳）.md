@@ -45,7 +45,7 @@ Vladislav Vinogradov, Alexander Alekhin, Alexander Smorkalov, Maksim Shabunin, I
 
 Vladimir, Kurnianggoro, Wangyida, Muresan Mircea Paul, lluis, baisheng lai, Maksim Shabunin, Anh Nguyen, Lluis Gomez-Bigorda, nunombmoutinho@gmail.com, Seon-Wook Park, Vlad Shakhuro, nmoutinho, Oded Green, Patrick Snape, Zhou Chao, berak, xolodilnik, Baisheng Lai, Marc-Stefan Cassola, Pavel Rojtberg, felix, sbokov, Alexander Alekhin, Alexander Stohr, StevenPuttemans, edgarriba, Balint Cristian, Francisco Facioni, Maximilien Cuony, jiaolong_x220, Aakash Chopra, Jan S. (Milania1), RobertaRavanelli, S. Garrido, Samyak Datta, Vadim Pisarevsky, Yang Fan, 103yiran, Alex Tomala, Clint Pells, Dikay900, DirtyMaster, Hyunjun Kim, Jesus Briales, Jesús Briales, MMp131316, Pat O’Keefe, Philipp Hasper, Rok Mandeljc, Suleyman TURKMEN, Sunglok Choi, SvetlanaFilicheva, Vitaliy Lyudvichenko, Yan Wang, baudenri, comdiv, grundman, howtobeahacker, lar-lab-unibo, m4nh, manuele, previ, tucna
 
-## Download
+## ダウンロード
 最新バージョンは[SourceForge](http://sourceforge.net/projects/opencvlibrary/)と[GitHub](https://github.com/Itseez/opencv/releases/tag/3.1.0)から入手できます．
 
 - Windows self-extracting archive: [sourceforge](http://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.1.0/)
