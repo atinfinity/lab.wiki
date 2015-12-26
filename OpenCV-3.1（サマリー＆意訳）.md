@@ -51,4 +51,4 @@ Vladimir, Kurnianggoro, Wangyida, Muresan Mircea Paul, lluis, baisheng lai, Maks
 - Windows 自己展開アーカイブ: [sourceforge](http://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.1.0/)
 - iOS framework: [sourceforge](http://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.1.0/)
 - Android SDK: [sourceforge](http://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.1.0/)
-- 全プラットフォームのソースコードはGitHubからダウンロードできます．: [zip](https://github.com/Itseez/opencv/archive/3.1.0.zip) and [tar.gz](https://github.com/Itseez/opencv/archive/3.1.0.tar.gzd)
+- 全プラットフォームのソースコードはGitHubからダウンロードできます．: [zip](https://github.com/Itseez/opencv/archive/3.1.0.zip)形式，[tar.gz](https://github.com/Itseez/opencv/archive/3.1.0.tar.gzd)形式
