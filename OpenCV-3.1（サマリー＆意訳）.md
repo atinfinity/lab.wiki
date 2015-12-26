@@ -22,8 +22,8 @@ OpenCV 3.1リリースはクリスマス休暇前に準備できています．�
 	* “Multi-target TLD tracking” – opencv_contrib/tracking module (Vladimir Tyan, Antonella Cascitelli)
 	* “3D pose estimation using CNNs” – opencv_contrib/cnn_3dobj (Yida Wang, Manuele Tamburrano, Stefano Fabri)<br><br>
 * コミュニティによって作られた多くの素晴らしいコントリビュートは以下のものがあります．
-	* Support for HDF5 format
-	* New/Improved optical flow algorithms
+	* HDF5フォーマットのサポート
+	* オプティカルフローアルゴリズムの新規実装追加および改善
 	* Multiple new image processing algorithms for filtering, segmentation and feature detection
 	* Superpixel segmentation
 	* and much more<br><br>
