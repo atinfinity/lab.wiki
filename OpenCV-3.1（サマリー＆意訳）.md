@@ -24,9 +24,9 @@ OpenCV 3.1リリースはクリスマス休暇前に準備できています．�
 * コミュニティによって作られた多くの素晴らしいコントリビュートは以下のものがあります．
 	* HDF5フォーマットのサポート
 	* オプティカルフローアルゴリズムの新規実装追加および改善
-	* Multiple new image processing algorithms for filtering, segmentation and feature detection
-	* Superpixel segmentation
-	* and much more<br><br>
+	* フィルタリング，セグメンテーション，特徴検出のための新しい画像処理アルゴリズム
+	* スーパーピクセルセグメンテーション
+	* その他多数<br><br>
 * IPPICVはIPP 9.0.1をベースにしており，最新のIntelチップ上でOpenCVがさらに高速に動作します．
 * <code>opencv_contrib</code>モジュールはiOS向けのopencv2.frameworkに含めることができます．
 * 最新のオペレーティングシステムをサポートします：Windows 10， OSX 10.11 (Visual Studio 2015，XCode 7.1.1)
