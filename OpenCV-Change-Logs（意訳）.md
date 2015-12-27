@@ -94,8 +94,7 @@ I	- nteroperability with Video Acceleration API on Linux. This feature requires 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/github2.png)
 
-- Over 420 pull requests to opencv and over 100 pull requests to opencv_contrib have been merged in since 3.0.0. Big thanks to all the people who submitted bug fixes, new functionality and other small and big improvements!
-Special thanks goes to all the GSoC 2015 students and mentors, who created a lot of great functionality!
+- 3.0.0からのopencvへの420を超えるプルリクエスト，opencv_contribへの100を超えるプルリクエストがマージされました．バグフィックスや新しい機能追加や改善をサブミットしてくれた全ての人に感謝します！また，多くの素晴らしい機能を生み出したGSoC 2015に参加した学生およびメンターにも心から感謝します！
 
 ### Contributors
 
