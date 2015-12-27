@@ -53,7 +53,7 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/100px-Apple_iOS_icon.png)
 
-- iOS向けフレームワーク (opencv2.framework)はopencvとopencv_contribの機能を両方を含むように構成することができます．以前（OpenCV 3.0）は2つのフレームワークに分割されていました．しかし，opencv_contribの機能は使用できませんでした．
+- iOS向けフレームワーク (opencv2.framework)はopencvとopencv_contribの機能を両方を含むように構成することができます．以前（OpenCV 3.0）は2つのフレームワークに分割されていましたが，opencv_contribの機能は使用できませんでした．
 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/android_ocv_small.png)
