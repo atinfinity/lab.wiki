@@ -87,7 +87,7 @@ I	- nteroperability with Video Acceleration API on Linux. This feature requires 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/hal.jpg)
 
-- HAL (Hardware Acceleration Layer), as a separate OpenCV module, opencv_hal, lived a short yet a bright life; we decided to split it by parts and move the parts into the respective regular OpenCV modules (core, imgproc etc.). It will help us to keep the dependency graph clean and sane.
+- HAL (Hardware Acceleration Layer)は，opencv_halという分離されたOpenCVモジュールでした．我々はパーツによってそれらを分割しOpenCVの基本的なモジュール（core, imgproc等）に移動することを決めました．それはクリーンで健全な依存グラフを保つのに役立つでしょう．
 - HAL関数の外部バージョンを提供するための2つのexample(see opencv/samples/hal)が追加されました; 外部実装はHALの全てを実装する必要が無いことに注意してください．付属のREADMEにはカスタムHALアクセラレータのビルド方法やカスタムHALのリプレイスメントしたOpenCVのビルド方法について説明があります：<https://github.com/Itseez/opencv/tree/master/samples/hal>
 - いくつかの関数がHAL（arithmetic operations, split, merge）に追加されました; OpenCV 3.2でさらに追加される予定です．
 
