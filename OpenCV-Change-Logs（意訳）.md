@@ -69,7 +69,7 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/Intel_IPP_logo.png)
 
-- IPPICV (a specially-for-opencv free-of-charge subset of IPP (https://software.intel.com/en-us/intel-ipp) that has been kindly provided by Intel Corporation) is now based on IPP 9.0.1, which should make OpenCV even faster on modern Intel chips.
+- IPPICV(Intel社から提供されるOpenCVのための特別なIPPの無償サブセット(<https://software.intel.com/en-us/intel-ipp>))は現在，IPP 9.0.1をベースにしており，最新のIntelチップ上でOpenCVがさらに高速に動作します．
 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/OpenCL.jpg)
