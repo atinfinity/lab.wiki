@@ -64,7 +64,7 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/win10.png) ![](https://github.com/Itseez/opencv/wiki/images/elcapitan.png)
 
-- OpenCV 3.1はMicrosoftとAppleの最新OSだけでなく最新の開発ツール（VS2015，Xcode7）をサポートしています．
+- OpenCV 3.1はMicrosoftとAppleの最新OSだけでなく最新の開発ツール（VS2015，Xcode7）もサポートしています．
 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/Intel_IPP_logo.png)
