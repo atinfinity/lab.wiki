@@ -53,14 +53,13 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/100px-Apple_iOS_icon.png)
 
-- The iOS framework (opencv2.framework) can now be configured to include both opencv and opencv_contrib functionality. Previously, there were 2 separate frameworks, but because of the include directory names (“opencv2/…”, regardless of whether some module is from opencv or from opencv_contrib), the produced opencv_contrib was unusable.
+- iOS向けフレームワーク (opencv2.framework)はopencvとopencv_contribの機能を両方を含むように構成することができます．以前（OpenCV 3.0）は2つのフレームワークに分割されていました．しかし，opencv_contribの機能は使用できませんでした．
 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/android_ocv_small.png)
 
-
-- more efficient camera support on Android 5+
-- faster round() on ARM (it’s also applicable to iOS); big thanks to Manuele Tamburano and Stefano Fabri for this!
+- Android 5+上のよりよいカメラサポート
+- ARM上でより高速に動作するround関数（これはiOS上にも適用可能です）；Manuele TamburanoとStefano Fabriにとても感謝します！
 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/win10.png) ![](https://github.com/Itseez/opencv/wiki/images/elcapitan.png)
