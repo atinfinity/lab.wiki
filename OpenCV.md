@@ -37,6 +37,7 @@ OpenCV
 - [[OpenCV 3.0でTickMeterを使う]]
 
 ## その他
+- [[OpenCV Advent Calendar 2015投稿記事]]
 - [[OpenCV Change Logs（意訳）]]
 - [[OpenCV 3.0（サマリー＆意訳）]]
 - [[OpenCV 3.1（サマリー＆意訳）]]
