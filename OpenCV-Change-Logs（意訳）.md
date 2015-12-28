@@ -78,7 +78,7 @@ December, 2015
 	- Improved/extended interoperability with DirectX 9, 10, 11. That includes conversions between DX Surface and UMat, with number of copying operations reduced where possible. See opencv/samples/directx.
 I	- nteroperability with Video Acceleration API on Linux. This feature requires Intel Media Server Studio (https://software.intel.com/en-us/intel-media-server-studio/try-buy) and uses Intel’s cl_intel_va_api_media_sharing extension to OpenCL. See opencv/samples/va_intel
 	- OpenCL<=>OpenGL interoperability via cl_khr_gl_sharing extension. It’s possible now to convert OpenGL textures and OpenGL buffers to/from UMat. See opencv/samples/opengl.
-	- OpenCL<=>OpenCL interoperability. It means, people can now use OpenCL-accelerated OpenCV together with their custom OpenCL code and/or other OpenCL libraries. See opencv/samples/opencl for details.
+	- OpenCL<=>OpenCLの相互運用性を向上しました．これは人々が独自のカスタムOpenCLコードや他のOpenCLライブラリを用いることができることを意味しています．詳しくはopencv/samples/openclを参照ください．
 	- Android 5+におけるCamera2 APIをサポートしました．opencv/samples/android/tutorial-4-openclを参考ください．このサンプルはカメラからのデータ処理について3つの手法のデモンストレーションをするチュートリアルとなっています．：
 		- 単純なCPUパイプライン（我々のテスト端末上で3～4[fps]）
 		- UMatとtransparent APIを使用（同じ端末上で10～13[fps]）
