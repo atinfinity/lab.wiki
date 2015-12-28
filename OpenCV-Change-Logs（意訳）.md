@@ -79,10 +79,10 @@ December, 2015
 I	- nteroperability with Video Acceleration API on Linux. This feature requires Intel Media Server Studio (https://software.intel.com/en-us/intel-media-server-studio/try-buy) and uses Intel’s cl_intel_va_api_media_sharing extension to OpenCL. See opencv/samples/va_intel
 	- OpenCL<=>OpenGL interoperability via cl_khr_gl_sharing extension. It’s possible now to convert OpenGL textures and OpenGL buffers to/from UMat. See opencv/samples/opengl.
 	- OpenCL<=>OpenCL interoperability. It means, people can now use OpenCL-accelerated OpenCV together with their custom OpenCL code and/or other OpenCL libraries. See opencv/samples/opencl for details.
-	- Support for Camera2 API in Android 5+. See opencv/samples/android/tutorial-4-opencl, the tutorial that demonstrates 3 ways of processing data from camera:
-		- purely CPU pipeline (3-4 fps on our test device)
-		- OpenCV-based using UMat and transparent API (10-13 fps on the same device)
-		- direct use of OpenCL (28-30fps). This is the fastest method, as you can see, because it uses OpenCL images, whereas more universal T-API has to use OpenCL buffers.
+	- Android 5+におけるCamera2 APIをサポートしました．opencv/samples/android/tutorial-4-openclを参考ください．このサンプルはカメラからのデータ処理について3つの手法のデモンストレーションをするチュートリアルとなっています．：
+		- 単純なCPUパイプライン（我々のテスト端末上で3～4[fps]）
+		- UMatとtransparent APIを使用（同じ端末上で10～13[fps]）
+		- OpenCLを直接使用（28～30[fps]）．これはこれらの3つのうち最も高速な方法です．なぜならOpenCL imageを使用するからです（一方でT-APIはOpenCLバッファーを用います）
 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/hal.jpg)
