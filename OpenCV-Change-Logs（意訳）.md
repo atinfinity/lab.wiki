@@ -58,7 +58,7 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/android_ocv_small.png)
 
-- Android 5+上のよりよいカメラサポート
+- Android 5+上におけるカメラサポート改善
 - ARM上でより高速に動作するround関数（これはiOS上にも適用可能です）；Manuele TamburanoとStefano Fabriにとても感謝します！
 
 -----
