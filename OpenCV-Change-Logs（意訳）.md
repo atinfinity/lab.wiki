@@ -74,7 +74,7 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/OpenCL.jpg)
 
-- There are multiple new features in the OpenCL layer, resulted from our collaboration with Intel Corporation
+- OpenCLレイヤーに多くの新機能追加があります．これらの成果はIntel社とのコラボレーションから生まれました．
 	- Improved/extended interoperability with DirectX 9, 10, 11. That includes conversions between DX Surface and UMat, with number of copying operations reduced where possible. See opencv/samples/directx.
 I	- nteroperability with Video Acceleration API on Linux. This feature requires Intel Media Server Studio (https://software.intel.com/en-us/intel-media-server-studio/try-buy) and uses Intel’s cl_intel_va_api_media_sharing extension to OpenCL. See opencv/samples/va_intel
 	- OpenCL<=>OpenGL interoperability via cl_khr_gl_sharing extension. It’s possible now to convert OpenGL textures and OpenGL buffers to/from UMat. See opencv/samples/opengl.
