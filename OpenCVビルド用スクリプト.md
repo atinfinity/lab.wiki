@@ -2,6 +2,12 @@ OpenCVビルド用スクリプト
 -----
 過去に公開した「OpenCVビルド用スクリプト」をプラットフォーム，OpenCVバージョン毎にまとめました．
 
+- [Windows](#windows)
+- [Linux](#linux)
+
+-----
+
+<a name="windows"></a>
 # Windows
 ## 2.4.x
 | OpenCV<br>バージョン | Visual<br>Studio | その他 | ビルド用スクリプト |
@@ -25,6 +31,7 @@ OpenCVビルド用スクリプト
 | 3.1 | VS2013 | Qt5有効<br>CUDA有効 | [opencv3.1_build_vs2013_x64-with-qt5.bat](https://gist.github.com/atinfinity/69b76a5cab148fd1e2aa) |
 | 3.1 | VS2015 | | [opencv3.1_build_vs2015_x64.bat](https://gist.github.com/atinfinity/cf30cefc56b54476d76b) |
 
+<a name="linux"></a>
 # Linux
 ## 2.4.x
 | OpenCV<br>バージョン | ディストリビューション | ビルド用スクリプト |
