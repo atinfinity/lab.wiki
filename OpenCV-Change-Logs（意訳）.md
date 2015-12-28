@@ -83,7 +83,7 @@ December, 2015
 	- Android 5+におけるCamera2 APIをサポートしました．opencv/samples/android/tutorial-4-openclを参考ください．このサンプルはカメラからのデータ処理について3つの手法のデモンストレーションをするチュートリアルとなっています．：
 		- 単純なCPUパイプライン（我々のテスト端末上で3～4[fps]）
 		- UMatとtransparent APIを使用（同じ端末上で10～13[fps]）
-		- OpenCLを直接使用（28～30[fps]）．これはこれらの3つのうち最も高速な方法です．なぜならOpenCL imageを使用するからです（一方でT-APIはOpenCLバッファーを用います）
+		- OpenCLを直接使用（28～30[fps]）．この方法はこれらの3つのうち最も高速な方法です．なぜならこの方法はOpenCL imageを使用するからです．一方でT-APIはOpenCLバッファーを用います．
 
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/hal.jpg)
