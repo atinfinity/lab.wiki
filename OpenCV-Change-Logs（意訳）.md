@@ -32,7 +32,7 @@ December, 2015
 
 ![](https://github.com/Itseez/opencv/wiki/images/thank_you.jpg)
 
-- Besides GSoC, we have multiple contributions from the community; below is the partial list of contributed functionality:
+- GSoCに加えてコミュニティからたくさんのコントリビュートがありました．コントリビュートされた機能の一部を以下に示します．：
 	- plot module – Nuno Moutinho
 	- ni-black thresholding algorithm – ximgproc, Samyak Datta
 	- Superpixel segmentation using Linear Spectral Clustering, SLIC superpixels – ximgproc, Balint Cristian
