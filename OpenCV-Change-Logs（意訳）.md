@@ -88,7 +88,7 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/hal.jpg)
 
-- HAL(Hardware Acceleration Layer)は，opencv_halという分離されたOpenCVモジュールでした．我々はパーツによってそれらを分割しOpenCVの基本的なモジュール（core, imgproc等）に移動することを決めました．それはクリーンで健全な依存グラフを保つのに役立つでしょう．
+- OpenCV 3.0まではHAL(Hardware Acceleration Layer)は，opencv_halという分離されたOpenCVモジュールでしたが，我々はパーツによってそれらを分割しOpenCVの基本的なモジュール（core, imgproc等）に移動することを決めました．この変更はクリーンで健全な依存グラフを保つのに役立つでしょう．
 - HAL関数の外部バージョンを提供するための2つのexample(see opencv/samples/hal)が追加されました; 外部実装はHALの全てを実装する必要が無いことに注意してください．付属のREADMEにはカスタムHALアクセラレータのビルド方法やカスタムHALのリプレイスメントしたOpenCVのビルド方法について説明があります：<https://github.com/Itseez/opencv/tree/master/samples/hal>
 - いくつかの関数がHAL（arithmetic operations, split, merge）に追加されました; OpenCV 3.2でさらに追加される予定です．
 
