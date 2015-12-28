@@ -13,7 +13,7 @@ December, 2015
 -----
 ![](https://github.com/Itseez/opencv/wiki/images/gsoc2015.jpg)
 
-- There have been many successful projects this year (student and mentor(s) are listed after the project name), and the results are available as a part of OpenCV 3.1 (partially in the main repository, but mostly opencv_contrib):
+- 今年多くのプロジェクトが成功しました（学生とメンターの名前はプロジェクト名の後にリストアップされています）．そして，それらの成果はOpenCV 3.1で利用可能になっています（一部の機能はメインリポジトリに，その他の多くはopencv_contribにあります）：
 
 	- **Omnidirectional Cameras Calibration and Stereo 3D Reconstruction** – opencv_contrib/ccalib module (Baisheng Lai, Bo Li)
 	- **Structure From Motion** – opencv_contrib/sfm module (Edgar Riba, Vincent Rabaud)
