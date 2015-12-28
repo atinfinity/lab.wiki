@@ -77,7 +77,7 @@ December, 2015
 - OpenCLレイヤーに多くの新機能追加があります．これらの成果はIntel社とのコラボレーションから生まれました．
 	- DirectX 9,10,11との相互運用性を向上，改善しました．
 これによりDX SurfaceとUMatの相互変換が可能になります．詳細はopencv/samples/directxを参照ください．
-	- Interoperability with Video Acceleration API on Linux. This feature requires Intel Media Server Studio (https://software.intel.com/en-us/intel-media-server-studio/try-buy) and uses Intel’s cl_intel_va_api_media_sharing extension to OpenCL. See opencv/samples/va_intel
+	- Linux上においてVideo Acceleration APIとの相互運用性を向上しました．この機能はIntel Media Server Studio (<https://software.intel.com/en-us/intel-media-server-studio/try-buy>)を必要とします．また，Intelのcl_intel_va_api_media_sharing拡張を用います．詳細はopencv/samples/va_intelを参照ください．
 	- cl_khr_gl_sharingのエクステンションを用いることでOpenCL<=>OpenGLの相互運用性を向上しました．これによりUMat<=>OpenGLのテクスチャ/バッファーの相互変換が可能になります．詳細はopencv/samples/openglを参照ください．
 	- OpenCL<=>OpenCLの相互運用性を向上しました．これは人々が独自のカスタムOpenCLコードや他のOpenCLライブラリを用いることができることを意味しています．詳しくはopencv/samples/openclを参照ください．
 	- Android 5+におけるCamera2 APIをサポートしました．opencv/samples/android/tutorial-4-openclを参考ください．このサンプルはカメラからのデータ処理について3つの手法のデモンストレーションをするチュートリアルとなっています．：
