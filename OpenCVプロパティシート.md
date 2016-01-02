@@ -24,5 +24,5 @@ OpenCVプロパティシート
 ## OpenCV 3.1
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
 |:--|:--|:--|
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv310.props]() |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv310.props](https://gist.github.com/atinfinity/530f525482272c2ab2f6) |
 | VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv310_with_cuda.props]() |
