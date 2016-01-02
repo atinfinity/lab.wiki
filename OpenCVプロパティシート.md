@@ -3,6 +3,7 @@ OpenCVプロパティシート
 
 - [OpenCV 2.4.9](#2.4.9)
 - [OpenCV 3.0](#3.0)
+- [OpenCV 3.1](#3.1)
 
 -----
 <a name="2.4.9"></a>
@@ -13,8 +14,15 @@ OpenCVプロパティシート
 | VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv249_with_cuda.props](https://gist.github.com/atinfinity/1e9f2f631bcb6bece474) |
 
 <a name="3.0"></a>
-## OpenCV 3.0.0
+## OpenCV 3.0
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
 |:--|:--|:--|
 | VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv300.props](https://gist.github.com/atinfinity/ec2fc0f36741193d5d0b) |
 | VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv300_with_cuda.props](https://gist.github.com/atinfinity/d05ad87dbe66c0fb6682) |
+
+<a name="3.1"></a>
+## OpenCV 3.1
+| Visual Studioバージョン | WITH_CUDA | プロパティシート |
+|:--|:--|:--|
+| VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv310.props]() |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv310_with_cuda.props]() |
