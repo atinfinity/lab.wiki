@@ -1,14 +1,37 @@
-[OpenVX Tutorial]Sobelフィルタ
+[OpenVX Tutorial]OpenVXを使った簡単なプログラム（Sobelフィルタ）
 -----
 
 ## はじめに
+2016/3/13現在，[OpenVX](https://www.khronos.org/openvx/)の実装として
+
+- [NVIDIA VisionWorks](https://developer.nvidia.com/embedded/visionworks)
+- [AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)
+
+などがリリースされています．<br>
+ここではNVIDIA VisionWorksに入っているOpenVXを使った簡単なプログラム（Sobelフィルタ）の実装について紹介します．
+
+ちなみに2016/3/13現在で配布されているNVIDIA VisionWorks v1.0.25には以下の記載があり，<br>
+OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張命令もある）．
+
+> Features:
+> 
+> - CUDA accelerated OpenVX 1.0.1 conformant API and NVIDIA extension primitives
 
 ## OpenVXのインストール
+NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしました．<br>
+※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br>
+
+また，DLLをロードするために環境変数「Path」に以下のパスを追加します．<br>
+<code>C:\Program Files\NVIDIA VisionWorks\bin</code>
 
 ## プロジェクト設定
 ### インクルードパス
+<code>C:\Program Files\NVIDIA VisionWorks\include</code>
 
 ### ライブラリパス
+<code>C:\Program Files\NVIDIA VisionWorks\lib</code>
+
+
 
 ## サンプルコード
 ```c++:
@@ -118,3 +141,7 @@ vx_status createMatFromImage(vx_image& image, cv::Mat& mat)
 ```
 
 ## 参考URL
+- [The OpenVX Specification: Introduction](https://www.khronos.org/registry/vx/specs/1.0.1/html/index.html)
+- [The OpenVX Quick Start](http://machineswithvision.com/openvx-quick-start)
+- [hakanardo/openvx_sample: Official Khronos OpenVX Implementation](https://github.com/hakanardo/openvx_sample)
+- [image copy using OpenCV and Visionworks nvxuCopyImage function - NVIDIA Developer Forums](https://devtalk.nvidia.com/default/topic/906396/jetson-tk1/image-copy-using-opencv-and-visionworks-nvxucopyimage-function/)
