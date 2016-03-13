@@ -4,6 +4,7 @@ dandelion's laboratory
 
 ## Menu 
 - [[OpenCV]]
+- [[OpenVX]]
 - [[Python]]
 - [[Halide]]
 - [[ArUco]]
