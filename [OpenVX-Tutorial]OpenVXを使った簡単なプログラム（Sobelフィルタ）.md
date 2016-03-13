@@ -27,18 +27,16 @@ NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/vis
 ## プロジェクト設定
 Visual Studioでプロジェクトを作成し，以下のパスを設定します．
 
-### インクルードパス
-<code>C:\Program Files\NVIDIA VisionWorks\include</code>
-
-### ライブラリパス
-<code>C:\Program Files\NVIDIA VisionWorks\lib</code>
-
-### ライブラリ
-<code>visionworks.lib</code>
+インクルードパス：<code>C:\Program Files\NVIDIA VisionWorks\include</code><br>
+ライブラリパス：<code>C:\Program Files\NVIDIA VisionWorks\lib</code><br>
+ライブラリ：<code>visionworks.lib</code><br>
 
 また，後述のサンプルコードでは画像ファイルの入出力にOpenCVを用いているため，OpenCVのパスも設定しています．
 
 ## サンプルコード
+読み込んだ画像に対してSobelフィルタを適用して，その結果を保存するサンプルコードです．<br>
+今回のサンプルではシンプルにするためにgraphやnodeは使用していません．
+
 ```c++:
 // OpenVXのヘッダ
 #include <VX/vx.h>
