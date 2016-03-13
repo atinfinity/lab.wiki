@@ -24,7 +24,7 @@ NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/vis
 <code>C:\Program Files\NVIDIA VisionWorks\bin</code>
 
 ## プロジェクト設定
-Visual Studioでプロジェクトを作成し，以下のパスを設定します．<br><br>
+Visual Studioでプロジェクトを作成し，以下のパス，ライブラリを設定します．<br><br>
 インクルードパス：<code>C:\Program Files\NVIDIA VisionWorks\include</code><br>
 ライブラリパス：<code>C:\Program Files\NVIDIA VisionWorks\lib</code><br>
 ライブラリ：<code>visionworks.lib</code><br>
