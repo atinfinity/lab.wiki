@@ -35,7 +35,7 @@ Visual Studioでプロジェクトを作成し，以下のパスを設定しま�
 読み込んだ画像に対してSobelフィルタを適用して，その結果を保存するサンプルコードです．<br>
 今回のサンプルではシンプルにするためにgraphやnodeは使用していません．
 
-```c++:
+```C++
 // OpenVXのヘッダ
 #include <VX/vx.h>
 #include <VX/vxu.h>
