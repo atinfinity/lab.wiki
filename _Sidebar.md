@@ -3,6 +3,7 @@
 
 ### Menu
 - [[OpenCV]]
+- [[OpenVX]]
 - [[Python]]
 - [[Halide]]
 - [[ArUco]]
