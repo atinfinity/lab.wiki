@@ -8,7 +8,7 @@
 - [AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)
 
 などがリリースされています．<br><br>
-ここではNVIDIA VisionWorksに入っているOpenVXを使った簡単なプログラム（Sobelフィルタ）の実装について紹介します．
+ここではNVIDIA VisionWorksに入っているOpenVXを使った簡単なプログラム（Sobelフィルタ）の実装手順について紹介します．
 
 ちなみに2016/3/13現在で配布されているNVIDIA VisionWorks v1.0.25には以下の記載があり，<br>
 OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張もある）．
