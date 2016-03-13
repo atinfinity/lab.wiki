@@ -2,7 +2,7 @@
 -----
 
 ## はじめに
-2016/3/13現在，[OpenVX](https://www.khronos.org/openvx/)の実装として
+2016/3/13現在，[OpenVX](https://www.khronos.org/openvx/) Implementationとして
 
 - [NVIDIA VisionWorks](https://developer.nvidia.com/embedded/visionworks)
 - [AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)
