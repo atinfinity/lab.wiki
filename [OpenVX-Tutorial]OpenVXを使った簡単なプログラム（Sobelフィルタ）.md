@@ -89,7 +89,7 @@ int main(int argc, char* argv[])
     // depth変換（VX_DF_IMAGE_S16→VX_DF_IMAGE_U8）
     if(vxuConvertDepth(context, mag, dst, VX_CONVERT_POLICY_WRAP, 0) != VX_SUCCESS)
     {
-        fprintf(stderr, [error]failed to do depth convert!\n");
+        fprintf(stderr, "[error]failed to do depth convert!\n");
         goto error;
     }
 
