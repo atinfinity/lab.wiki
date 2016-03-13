@@ -21,7 +21,7 @@ OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張命令も�
 NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしました．<br>
 ※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br>
 
-また，DLLをロードするために環境変数「Path」に以下のパスを追加します．<br>
+また，DLLをロードするために環境変数「Path」に以下のパス，ライブラリを追加します．<br>
 <code>C:\Program Files\NVIDIA VisionWorks\bin</code>
 
 ## プロジェクト設定
@@ -35,6 +35,8 @@ Visual Studioでプロジェクトを作成し，以下のパスを設定しま�
 
 ### ライブラリ
 <code>visionworks.lib</code>
+
+また，後述のサンプルコードでは画像ファイルの入出力にOpenCVを用いているため，OpenCVのパスも設定しています．
 
 ## サンプルコード
 ```c++:
