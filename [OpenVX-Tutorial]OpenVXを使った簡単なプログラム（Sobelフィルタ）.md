@@ -76,20 +76,20 @@ int main(int argc, char* argv[])
     // Sobelフィルタの適用
     if(vxuSobel3x3(context, src, dx, dy) != VX_SUCCESS)
     {
-        fprintf(stderr, "ERROR: failed to do sobel!\n");
+        fprintf(stderr, "[error]failed to do sobel!\n");
         goto error;
     }
 
     if(vxuMagnitude(context, dx, dy, mag) != VX_SUCCESS)
     {
-        fprintf(stderr, "ERROR: failed to do magnitude!\n");
+        fprintf(stderr, "[error]failed to do magnitude!\n");
         goto error;
     }
 
     // depth変換（VX_DF_IMAGE_S16→VX_DF_IMAGE_U8）
     if(vxuConvertDepth(context, mag, dst, VX_CONVERT_POLICY_WRAP, 0) != VX_SUCCESS)
     {
-        fprintf(stderr, "ERROR: failed to do color convert!\n");
+        fprintf(stderr, [error]failed to do depth convert!\n");
         goto error;
     }
 
