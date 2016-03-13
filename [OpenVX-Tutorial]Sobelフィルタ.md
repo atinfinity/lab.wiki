@@ -22,35 +22,6 @@
 
 #include <stdio.h>
 
-// Mat型データからvx_image型データを生成するヘルパー関数（自作）
-vx_image createImageFromMat(vx_context& context, cv::Mat& mat)
-{
-    vx_imagepatch_addressing_t src_addr = {
-        mat.cols, mat.rows, sizeof(vx_uint8), mat.cols * sizeof(vx_uint8), VX_SCALE_UNITY, VX_SCALE_UNITY, 1, 1 };
-    void* src_ptr = mat.data;
-
-    vx_image image = vxCreateImageFromHandle(context, VX_DF_IMAGE_U8, &src_addr, &src_ptr, VX_IMPORT_TYPE_HOST);
-
-    return image;
-}
-
-// vx_image型データからMat型データを生成するヘルパー関数（自作）
-vx_status createMatFromImage(vx_image& image, cv::Mat& mat)
-{
-    vx_status status = VX_SUCCESS;
-    vx_uint8 *ptr = NULL;
-
-    vx_rectangle_t rect;
-    vxGetValidRegionImage(image, &rect);
-    vx_imagepatch_addressing_t addr = {
-        mat.cols, mat.rows, sizeof(vx_uint8), mat.cols * sizeof(vx_uint8), VX_SCALE_UNITY, VX_SCALE_UNITY, 1, 1 };
-
-    status = vxAccessImagePatch(image, &rect, 0, &addr, (void **)&ptr, VX_READ_ONLY);
-    mat.data = ptr;
-
-    return status;
-}
-
 int main(int argc, char* argv[])
 {
     // コンテキスト生成
@@ -108,6 +79,35 @@ error:
 
     // コンテキストの解放
     vxReleaseContext(&context);
+}
+
+// Mat型データからvx_image型データを生成するヘルパー関数（自作）
+vx_image createImageFromMat(vx_context& context, cv::Mat& mat)
+{
+    vx_imagepatch_addressing_t src_addr = {
+        mat.cols, mat.rows, sizeof(vx_uint8), mat.cols * sizeof(vx_uint8), VX_SCALE_UNITY, VX_SCALE_UNITY, 1, 1 };
+    void* src_ptr = mat.data;
+
+    vx_image image = vxCreateImageFromHandle(context, VX_DF_IMAGE_U8, &src_addr, &src_ptr, VX_IMPORT_TYPE_HOST);
+
+    return image;
+}
+
+// vx_image型データからMat型データを生成するヘルパー関数（自作）
+vx_status createMatFromImage(vx_image& image, cv::Mat& mat)
+{
+    vx_status status = VX_SUCCESS;
+    vx_uint8 *ptr = NULL;
+
+    vx_rectangle_t rect;
+    vxGetValidRegionImage(image, &rect);
+    vx_imagepatch_addressing_t addr = {
+        mat.cols, mat.rows, sizeof(vx_uint8), mat.cols * sizeof(vx_uint8), VX_SCALE_UNITY, VX_SCALE_UNITY, 1, 1 };
+
+    status = vxAccessImagePatch(image, &rect, 0, &addr, (void **)&ptr, VX_READ_ONLY);
+    mat.data = ptr;
+
+    return status;
 }
 ```
 
