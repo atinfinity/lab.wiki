@@ -19,19 +19,17 @@ OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張もある�
 
 ## OpenVXのインストール
 NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしました．<br>
-※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br>
-
+※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br><br>
 また，DLLをロードするために環境変数「Path」に以下のパス，ライブラリを追加します．<br>
 <code>C:\Program Files\NVIDIA VisionWorks\bin</code>
 
 ## プロジェクト設定
-Visual Studioでプロジェクトを作成し，以下のパスを設定します．
-
+Visual Studioでプロジェクトを作成し，以下のパスを設定します．<br><br>
 インクルードパス：<code>C:\Program Files\NVIDIA VisionWorks\include</code><br>
 ライブラリパス：<code>C:\Program Files\NVIDIA VisionWorks\lib</code><br>
 ライブラリ：<code>visionworks.lib</code><br>
 
-また，後述のサンプルコードでは画像ファイルの入出力にOpenCVを用いているため，OpenCVのパスも設定しています．
+また，後述のサンプルコードでは画像ファイルの入出力にOpenCVを用いているため，OpenCVのパス，ライブラリも設定しています．
 
 ## サンプルコード
 読み込んだ画像に対してSobelフィルタを適用して，その結果を保存するサンプルコードです．<br>
