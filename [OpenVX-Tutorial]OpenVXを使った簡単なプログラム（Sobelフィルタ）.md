@@ -11,7 +11,7 @@
 ここではNVIDIA VisionWorksに入っているOpenVXを使った簡単なプログラム（Sobelフィルタ）の実装について紹介します．
 
 ちなみに2016/3/13現在で配布されているNVIDIA VisionWorks v1.0.25には以下の記載があり，<br>
-OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張命令もある）．
+OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張もある）．
 
 > Features:
 > 
@@ -142,6 +142,13 @@ vx_status createMatFromImage(vx_image& image, cv::Mat& mat)
     return status;
 }
 ```
+
+## 備考
+筆者は以下の環境で動作確認しました．
+
+- [NVIDIA VisionWorks](https://developer.nvidia.com/embedded/visionworks) v1.0.25
+- [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.5
+- [OpenCV 3.1.0](https://github.com/Itseez/opencv/releases/tag/3.1.0)
 
 ## 参考URL
 - [The OpenVX Specification: Introduction](https://www.khronos.org/registry/vx/specs/1.0.1/html/index.html)
