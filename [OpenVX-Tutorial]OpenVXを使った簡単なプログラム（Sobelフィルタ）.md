@@ -141,6 +141,12 @@ vx_status createMatFromImage(vx_image& image, cv::Mat& mat)
 }
 ```
 
+### 実行例
+
+| ![出力画像](http://atinfinity.info/openvx/tutorial/simple_sobel/lena_sobel.png "出力画像") |
+|:--:|
+| 出力画像 |
+
 ## 備考
 筆者は以下の環境で動作確認しました．
 
