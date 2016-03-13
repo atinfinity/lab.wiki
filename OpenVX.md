@@ -2,4 +2,4 @@ OpenVX
 -----
 
 ## OpenVXチュートリアル
-- [[[[OpenVX Tutorial]OpenVXを使った簡単なプログラム（Sobelフィルタ）]]
+- [[[OpenVX Tutorial]OpenVXを使った簡単なプログラム（Sobelフィルタ）]]
