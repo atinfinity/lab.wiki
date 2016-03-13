@@ -7,7 +7,7 @@
 - [NVIDIA VisionWorks](https://developer.nvidia.com/embedded/visionworks)
 - [AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)
 
-などがリリースされています．<br>
+などがリリースされています．<br><br>
 ここではNVIDIA VisionWorksに入っているOpenVXを使った簡単なプログラム（Sobelフィルタ）の実装について紹介します．
 
 ちなみに2016/3/13現在で配布されているNVIDIA VisionWorks v1.0.25には以下の記載があり，<br>
@@ -25,13 +25,16 @@ NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/vis
 <code>C:\Program Files\NVIDIA VisionWorks\bin</code>
 
 ## プロジェクト設定
+Visual Studioでプロジェクトを作成し，以下のパスを設定します．
+
 ### インクルードパス
 <code>C:\Program Files\NVIDIA VisionWorks\include</code>
 
 ### ライブラリパス
 <code>C:\Program Files\NVIDIA VisionWorks\lib</code>
 
-
+### ライブラリ
+<code>visionworks.lib</code>
 
 ## サンプルコード
 ```c++:
