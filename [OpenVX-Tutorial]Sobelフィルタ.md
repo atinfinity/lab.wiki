@@ -22,6 +22,12 @@
 
 #include <stdio.h>
 
+// Mat型データからvx_image型データを生成するヘルパー関数（自作）
+vx_image createImageFromMat(vx_context& context, cv::Mat& mat);
+
+// vx_image型データからMat型データを生成するヘルパー関数（自作）
+vx_status createMatFromImage(vx_image& image, cv::Mat& mat);
+
 int main(int argc, char* argv[])
 {
     // コンテキスト生成
