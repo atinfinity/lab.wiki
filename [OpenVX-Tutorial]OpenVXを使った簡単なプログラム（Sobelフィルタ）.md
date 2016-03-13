@@ -18,7 +18,7 @@ OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張もある�
 > - CUDA accelerated OpenVX 1.0.1 conformant API and NVIDIA extension primitives
 
 ## OpenVXのインストール
-NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしました．<br>
+NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしてインストールしました．<br>
 ※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br><br>
 また，DLLをロードするために環境変数「Path」に以下のパス，ライブラリを追加します．<br>
 <code>C:\Program Files\NVIDIA VisionWorks\bin</code>
