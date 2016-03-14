@@ -34,6 +34,21 @@ Visual Studioでプロジェクトを作成し，以下のパス，ライブラ�
 
 また，後述のサンプルコードでは画像ファイルの入出力にOpenCVを用いているため，OpenCVのパス，ライブラリも設定しています．
 
+## 基本的な処理の流れ
+OpenVXでSobelフィルタを実現するための基本的な処理の流れは以下の通りです．
+
+1. vxCreateContext関数でコンテキストを生成する
+1. vx_image型の変数を定義する
+1. vxuSobel3x3関数を実行する（x，y方向の微分画像が生成される）
+1. vxuMagnitude関数を実行する
+1. vxuMagnitude関数の結果はVX_DF_IMAGE_S16なのでVX_DF_IMAGE_U8にするためにvxuConvertDepthでdepth変換する
+1. vxReleaseImage関数でvx_image型の変数を解放する
+1. vxReleaseContext関数でコンテキストを解放する
+
+後述のサンプルコードでは以下のヘルパー関数を作成し，OpenCVで画像の読み書きをしています．
+- createImageFromMat
+- createMatFromImage
+
 ## サンプルコード
 読み込んだ画像に対してSobelフィルタを適用して，その結果を保存するサンプルコードです．<br>
 今回のサンプルではシンプルにするためにgraphやnodeは使用していません．
