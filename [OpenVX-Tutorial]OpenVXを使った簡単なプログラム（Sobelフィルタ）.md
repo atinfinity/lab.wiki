@@ -41,7 +41,7 @@ OpenVXでSobelフィルタを実現するための基本的な処理の流れは
 1. vx_image型の変数を定義する
 1. vxuSobel3x3関数を実行する（x，y方向の微分画像が生成される）
 1. vxuMagnitude関数を実行する
-1. vxuMagnitude関数の結果はVX_DF_IMAGE_S16なのでVX_DF_IMAGE_U8にするためにvxuConvertDepthでdepth変換する
+1. vxuMagnitude関数の結果はVX_DF_IMAGE_S16なのでVX_DF_IMAGE_U8にするためにvxuConvertDepth関数でdepth変換する
 1. vxReleaseImage関数でvx_image型の変数を解放する
 1. vxReleaseContext関数でコンテキストを解放する
 
