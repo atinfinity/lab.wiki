@@ -20,7 +20,7 @@ OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張もある�
 ## NVIDIA CUDA Toolkitのインストール
 NVIDIA VisionWorks v1.0.25は[NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.0に依存しているため，NVIDIA CUDA Toolkitをインストールします．
 
-## OpenVXのインストール
+## NVIDIA VisionWorksのインストール
 NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしてインストールしました．<br>
 ※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br><br>
 また，DLL（<code>visionworks.dll</code>）をロードするために環境変数「Path」に以下のパス，ライブラリを追加します．<br>
