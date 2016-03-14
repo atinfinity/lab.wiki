@@ -17,6 +17,9 @@ OpenVX 1.0.1に対応しているようです（NVIDIA独自の拡張もある�
 > 
 > - CUDA accelerated OpenVX 1.0.1 conformant API and NVIDIA extension primitives
 
+## NVIDIA CUDA Toolkitのインストール
+NVIDIA VisionWorks v1.0.25は[NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.0に依存しているため，NVIDIA CUDA Toolkitをインストールします．
+
 ## OpenVXのインストール
 NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしてインストールしました．<br>
 ※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br><br>
@@ -151,7 +154,7 @@ vx_status createMatFromImage(vx_image& image, cv::Mat& mat)
 筆者は以下の環境で動作確認しました．
 
 - [NVIDIA VisionWorks](https://developer.nvidia.com/embedded/visionworks) v1.0.25
-- [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.5
+- [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.0
 - [OpenCV 3.1.0](https://github.com/Itseez/opencv/releases/tag/3.1.0)
 
 ## 参考URL
