@@ -13,7 +13,8 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 
 ## 環境構築
 ### ソースの入手
-[GitHub](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases)から**amdovx-core**のソースを取得します．<br>ここでは2016/3/27時点で最新の0.9.1を用いることとします．
+[GitHub](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases)から**amdovx-core**のソースを取得します．<br>ここでは2016/3/27時点で最新の[0.9.1](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases/tag/v0.9-beta1)を用いることとします．<br>
+また，以降の説明ではzip展開し，<code>C:\dev</code>以下に配置したものとします．
 
 ### 前準備
 詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが、私の環境で動作させるために必須だったものについて抜粋します．
