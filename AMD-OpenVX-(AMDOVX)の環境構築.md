@@ -2,7 +2,7 @@ AMD OpenVX (AMDOVX)の環境構築
 -----
 
 ## はじめに
-AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)をリリースしています（2016/3/27時点で最新バージョンは0.9.1です）．
+AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)をリリースしています．<br>（2016/3/27時点で最新バージョンは0.9.1です）
 
 また、AMDは以下のリポジトリで公開しています．
 
@@ -13,7 +13,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 
 ## 環境構築
 ### ソースの入手
-<https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases>から**amdovx-core**のソースを取得します．ここでは2016/3/27時点で最新の0.9.1を用いることとします．
+[GitHub](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases)から**amdovx-core**のソースを取得します．ここでは2016/3/27時点で最新の0.9.1を用いることとします．
 
 ### 前準備
 詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが、私の環境で動作させるために必須だったものについて抜粋します．
@@ -56,13 +56,24 @@ cmake.exe ^
 
 :: Building the OpenVX using Visual Studio
 devenv /build "Release|x64" /project "openvx" amdovx.sln
-<code>
 ```
+
+<code>OpenCV_DIR</code>はOpenCVのインストールディレクトリです．<br>
+また，筆者の環境でOpenCL 2.1を使うことができないため，CMakeオプションにて<code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与しています．
 
 ビルドが成功すると<code>amdovx-core-0.9-beta1\build\openvx\Release</code>ディレクトリ下に以下のライブラリが生成されます．
 
 - openvx.lib
 - openvx.dll
+
+### プロジェクト設定
+Visual Studioでプロジェクトを作成し，以下のパス，ライブラリを設定します．<br><br>
+インクルードパス：<code>C:\dev\amdovx-core-0.9-beta1\openvx\include</code><br>
+ライブラリパス：<code>amdovx-core-0.9-beta1\build\openvx\Release</code><br>
+ライブラリ：<code>openvx.lib</code><br>
+
+### 動作確認
+筆者は[以前作成したサンプルプログラム](https://github.com/atinfinity/lab/wiki/%5BOpenVX-Tutorial%5DOpenVX%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%B0%A1%E5%8D%98%E3%81%AA%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%EF%BC%88Sobel%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%EF%BC%89)をamdovx-coreを使い動作することを確認しました．
 
 ## おわりに
 本記事ではOpenVXのコア実装である**amdovx-core**をVisual Studioで使うための環境構築について紹介しました．
