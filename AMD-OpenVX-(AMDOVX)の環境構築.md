@@ -4,15 +4,19 @@ AMD OpenVX (AMDOVX)の環境構築
 ## はじめに
 AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)をリリースしています（2016/3/27時点で最新バージョンは0.9.1です）．
 
-- https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core
-- https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-modules
+また、AMDは以下のリポジトリで公開しています．
 
-ここではVisual Studioで**amdovx-core**を使うための環境構築について紹介します．
+- [amdovx-core](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core)
+- [amdovx-modules](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-modules)
 
-## ソースの入手
+ここではOpenVXのコア実装である**amdovx-core**をVisual Studioで使うための環境構築について紹介します．
+
+## 環境構築
+### ソースの入手
 <https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases>から**amdovx-core**のソースを取得します．ここでは2016/3/27時点で最新の0.9.1を用いることとします．
 
 ## おわりに
+本記事ではOpenVXのコア実装である**amdovx-core**をVisual Studioで使うための環境構築について紹介しました．
 
 ## 備考
 筆者は以下の環境で動作確認しました．
