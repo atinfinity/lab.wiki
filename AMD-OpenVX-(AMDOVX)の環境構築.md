@@ -15,6 +15,18 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 ### ソースの入手
 <https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases>から**amdovx-core**のソースを取得します．ここでは2016/3/27時点で最新の0.9.1を用いることとします．
 
+### 前準備
+詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが、私の環境で動作させるために必須だったものについて抜粋します．
+
+> - CMake 2.8 or newer download.
+> - OpenCV 3.0 download.
+> - OpenCV_DIR environment variable should point to OpenCV/build folder
+
+<code>OpenCV_DIR</code>については後述します．<br>
+また，OpenCVは2016/3/27時点で最新の3.1を用いました．
+
+### amdovx-coreのビルド
+
 ## おわりに
 本記事ではOpenVXのコア実装である**amdovx-core**をVisual Studioで使うための環境構築について紹介しました．
 
