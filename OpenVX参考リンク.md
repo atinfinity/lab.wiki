@@ -2,7 +2,8 @@ OpenVX参考リンク
 -----
 
 ## 公式Webサイト
-- [The OpenVX Specification: Introduction](https://www.khronos.org/registry/vx/specs/1.0.1/html/index.html)
+- [Khronos OpenVX Registry](https://www.khronos.org/registry/vx/)
+- [OpenVX 1.0.1 Specification (HTML)](https://www.khronos.org/registry/vx/specs/1.0.1/html/index.html)
 
 ## OpenVX Implementation
 - [hakanardo/openvx_sample: Official Khronos OpenVX Implementation](https://github.com/hakanardo/openvx_sample)
