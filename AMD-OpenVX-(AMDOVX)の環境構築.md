@@ -82,5 +82,5 @@ Visual Studioでプロジェクトを作成し，以下のパス，ライブラ�
 
 - [amdovx-core](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases/tag/v0.9-beta1) v0.9.1
 - [OpenCV 3.1.0](https://github.com/Itseez/opencv/releases/tag/3.1.0)
-- Visual Studio 2013 Update5
+- Visual Studio Professional 2013 Update5
 - Windows 10 Pro(64bit)
