@@ -13,7 +13,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 
 ## 環境構築
 ### ソースの入手
-[GitHub](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases)から**amdovx-core**のソースを取得します．ここでは2016/3/27時点で最新の0.9.1を用いることとします．
+[GitHub](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/releases)から**amdovx-core**のソースを取得します．<br>ここでは2016/3/27時点で最新の0.9.1を用いることとします．
 
 ### 前準備
 詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが、私の環境で動作させるために必須だったものについて抜粋します．
@@ -26,9 +26,9 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 また，OpenCVは2016/3/27時点で最新の3.1を用いました．
 
 ### amdovx-coreのビルド
-- Visual Studioコマンドプロンプトを開く
-- Visual Studioコマンドプロンプトでamdovx-coreのディレクトリ（ここでは<code>amdovx-core-0.9-beta1</code>）に移動する
-- amdovx-coreのディレクトリに以下のバッチファイルを作成して実行する（<code>VC_VERSION_NUM</code>や<code>OpenCV_DIR</code>は適宜ご自身の環境に合わせて書き換えてください）<br>
+1. Visual Studioコマンドプロンプトを開く
+2. Visual Studioコマンドプロンプトでamdovx-coreのディレクトリ（ここでは<code>amdovx-core-0.9-beta1</code>）に移動する
+3. amdovx-coreのディレクトリに以下のバッチファイルを作成して実行する（<code>VC_VERSION_NUM</code>や<code>OpenCV_DIR</code>は適宜ご自身の環境に合わせて書き換えてください）<br>
 ```
 :: setting of the environment variables
 set SOURCE_DIR=%~dp0
@@ -58,10 +58,9 @@ cmake.exe ^
 devenv /build "Release|x64" /project "openvx" amdovx.sln
 ```
 
-<code>OpenCV_DIR</code>はOpenCVのインストールディレクトリです．<br>
-また，筆者の環境でOpenCL 2.1を使うことができないため，CMakeオプションにて<code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与しています．
+<code>OpenCV_DIR</code>はOpenCVのインストールディレクトリです．また，筆者の環境でOpenCL 2.0を使うことができないため，CMakeオプションにて<code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与しています（公式のREADME.mdにもその旨が[記載されています](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md#build-using-cmake)）．
 
-ビルドが成功すると<code>amdovx-core-0.9-beta1\build\openvx\Release</code>ディレクトリ下に以下のライブラリが生成されます．
+ビルドが成功すると<code>C:\dev\amdovx-core-0.9-beta1\build\openvx\Release</code>ディレクトリ下に以下のライブラリが生成されます．
 
 - openvx.lib
 - openvx.dll
@@ -69,7 +68,7 @@ devenv /build "Release|x64" /project "openvx" amdovx.sln
 ### プロジェクト設定
 Visual Studioでプロジェクトを作成し，以下のパス，ライブラリを設定します．<br><br>
 インクルードパス：<code>C:\dev\amdovx-core-0.9-beta1\openvx\include</code><br>
-ライブラリパス：<code>amdovx-core-0.9-beta1\build\openvx\Release</code><br>
+ライブラリパス：<code>C:\dev\amdovx-core-0.9-beta1\build\openvx\Release</code><br>
 ライブラリ：<code>openvx.lib</code><br>
 
 ### 動作確認
