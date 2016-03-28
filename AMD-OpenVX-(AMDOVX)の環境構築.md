@@ -31,7 +31,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 2. Visual Studioコマンドプロンプトでamdovx-coreのディレクトリ（ここでは<code>amdovx-core-0.9-beta1</code>）に移動する
 3. amdovx-coreのディレクトリに以下のバッチファイルを作成して実行する（<code>VC_VERSION_NUM</code>や<code>OpenCV_DIR</code>は適宜ご自身の環境に合わせて書き換えてください）<br>
 ```
-:: setting of the environment variables
+:: 環境変数の設定
 set SOURCE_DIR=%~dp0
 set BUILD_DIR=%SOURCE_DIR%\build
 set VC_VERSION_NUM=12
@@ -44,7 +44,7 @@ call %VCVARSALL_BAT% %ARCH%
 mkdir build
 cd build
 
-:: runnig CMake
+:: CMakeの実行
 cmake.exe ^
 -G "%GENERATOR_NAME%" ^
 --build "%BUILD_DIR%" ^
@@ -53,11 +53,12 @@ cmake.exe ^
 -D OpenCV_DIR="C:/dev/opencv-3.1.0/build/install" ^
 %SOURCE_DIR%
 
-:: Building the OpenVX using Visual Studio
+:: amdovxのビルド
 devenv /build "Release|x64" /project "openvx" amdovx.sln
 ```
 
-<code>OpenCV_DIR</code>はOpenCVのインストールディレクトリです．また，筆者の環境でOpenCL 2.0を使うことができないため，CMakeオプションにて<code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与することでOpenCL利用を無効化しています（公式のREADME.mdにもその旨が[記載されています](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md#build-using-cmake)）．
+<code>OpenCV_DIR</code>はOpenCVのインストールディレクトリです．<br>
+また，amdovx-coreはOpenCL 2.0の機能を用いた実装を有効にすることも出来るのですが，筆者の環境でOpenCL 2.0を使うことができないため，CMakeオプションにて<code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与することでOpenCL利用を無効化しています（公式のREADME.mdにもその旨が[記載されています](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md#build-using-cmake)）．
 
 ビルドが成功すると<code>C:\dev\amdovx-core-0.9-beta1\build\openvx\Release</code>ディレクトリ下に以下のライブラリが生成されます．
 
