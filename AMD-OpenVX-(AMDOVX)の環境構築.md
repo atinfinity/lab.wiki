@@ -23,6 +23,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 > - OpenCV 3.0 download.
 > - OpenCV_DIR environment variable should point to OpenCV/build folder
 
+具体的にはCMakeとOpenCVを事前にインストールしておきます．<br>
 環境変数<code>OpenCV_DIR</code>については後述します．<br>
 また，OpenCVは2016/3/27時点で最新の3.1を用いました．
 
