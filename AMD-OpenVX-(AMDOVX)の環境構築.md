@@ -29,7 +29,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 ### amdovx-coreのビルド
 1. Visual Studioコマンドプロンプトを開く
 2. Visual Studioコマンドプロンプトでamdovx-coreのディレクトリ（ここでは<code>amdovx-core-0.9-beta1</code>）に移動する
-3. amdovx-coreのディレクトリに以下のバッチファイルを作成して実行する（<code>VC_VERSION_NUM</code>や<code>OpenCV_DIR</code>は適宜ご自身の環境に合わせて書き換えてください）<br>
+3. **amdovx-core**のディレクトリに以下のバッチファイルを作成して実行する（<code>VC_VERSION_NUM</code>や<code>OpenCV_DIR</code>は適宜ご自身の環境に合わせて書き換えてください）<br>
 ```
 :: 環境変数の設定
 set SOURCE_DIR=%~dp0
@@ -58,7 +58,7 @@ devenv /build "Release|x64" /project "openvx" amdovx.sln
 ```
 
 環境変数<code>OpenCV_DIR</code>にはOpenCVのインストールディレクトリを指定します．<br><br>
-また，amdovx-coreはOpenCL 2.0の機能を用いた実装を有効にすることも出来るのですが，<br>筆者の環境でOpenCL 2.0を使うことができないため，CMakeオプションにて<br><code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与することでOpenCL利用を無効化しています<br>（公式のREADME.mdにもその旨が[記載されています](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md#build-using-cmake)）．
+また，**amdovx-core**はOpenCL 2.0の機能を用いた実装を有効にすることも出来るのですが，<br>筆者の環境ではOpenCL 2.0を使うことができないため，CMakeオプションにて<br><code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与することでOpenCL利用を無効化しています<br>（公式のREADME.mdにもその旨が[記載されています](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md#build-using-cmake)）．
 
 ビルドが成功すると<code>C:\dev\amdovx-core-0.9-beta1\build\openvx\Release</code>ディレクトリ下に以下のライブラリが生成されます．
 
