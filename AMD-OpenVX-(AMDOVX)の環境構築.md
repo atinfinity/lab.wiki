@@ -57,7 +57,7 @@ cmake.exe ^
 devenv /build "Release|x64" /project "openvx" amdovx.sln
 ```
 
-<code>OpenCV_DIR</code>はOpenCVのインストールディレクトリです．<br>
+環境変数<code>OpenCV_DIR</code>にはOpenCVのインストールディレクトリを指定します．<br>
 また，amdovx-coreはOpenCL 2.0の機能を用いた実装を有効にすることも出来るのですが，筆者の環境でOpenCL 2.0を使うことができないため，CMakeオプションにて<code>-D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE</code>を付与することでOpenCL利用を無効化しています（公式のREADME.mdにもその旨が[記載されています](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md#build-using-cmake)）．
 
 ビルドが成功すると<code>C:\dev\amdovx-core-0.9-beta1\build\openvx\Release</code>ディレクトリ下に以下のライブラリが生成されます．
