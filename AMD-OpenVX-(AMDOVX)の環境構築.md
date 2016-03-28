@@ -4,7 +4,7 @@ AMD OpenVX (AMDOVX)の環境構築
 ## はじめに
 AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/compute-product/amd-openvx/)をリリースしています．<br>（2016/3/27時点で最新バージョンは0.9.1です）
 
-また、AMDは以下のリポジトリで公開しています．
+また，AMDは以下のリポジトリで公開しています．
 
 - [amdovx-core](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core)
 - [amdovx-modules](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-modules)
@@ -17,7 +17,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 また，以降の説明ではzip展開し，<code>C:\dev</code>以下に配置したものとします．
 
 ### 前準備
-詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが、私の環境で動作させるために必須だったものについて抜粋します．
+詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが，私の環境で動作させるために必須だったものについて抜粋します．
 
 > - CMake 2.8 or newer download.
 > - OpenCV 3.0 download.
