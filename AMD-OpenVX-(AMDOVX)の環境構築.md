@@ -17,7 +17,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 また，以降の説明では<code>amdovx-core-0.9-beta1.zip</code>を展開し，<code>C:\dev</code>以下に配置したものとします．
 
 ### 前準備
-詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが，私の環境で動作させるために必須だったものについて抜粋します．
+詳細は公式の[README.md](https://github.com/GPUOpen-ProfessionalCompute-Libraries/amdovx-core/blob/master/README.md)の「Pre-requisites」に記載がありますが，筆者の環境で動作させるために必須だったものについて抜粋します．
 
 > - CMake 2.8 or newer download.
 > - OpenCV 3.0 download.
