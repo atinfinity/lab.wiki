@@ -65,6 +65,9 @@ devenv /build "Release|x64" /project "openvx" amdovx.sln
 - openvx.lib
 - openvx.dll
 
+### 環境変数の設定
+環境変数<code>PATH</code>にopenvx.dllがあるディレクトリ（この例では<code>C:\dev\amdovx-core-0.9-beta1\build\openvx\Release</code>）を追加しておきます．
+
 ### プロジェクト設定
 Visual Studioでプロジェクトを作成し，以下のパス，ライブラリを設定します．<br><br>
 インクルードパス：<code>C:\dev\amdovx-core-0.9-beta1\openvx\include</code><br>
