@@ -23,7 +23,7 @@ NVIDIA VisionWorks v1.0.25は[NVIDIA CUDA Toolkit](https://developer.nvidia.com/
 ## NVIDIA VisionWorksのインストール
 NVIDIAの[NVIDIA VisionWorksサイト](https://developer.nvidia.com/embedded/visionworks)からインストーラをダウンロードしてインストールします．<br>筆者の環境はWindowsのため，Windows用インストーラ（VisionWorks-1.0.25-win64.exe）をダウンロードしてインストールしました．<br>
 ※デフォルトでは<code>C:\Program Files\NVIDIA VisionWorks</code>にインストールされます．<br><br>
-また，DLL（<code>visionworks.dll</code>）をロードするために環境変数「Path」に以下のパス，ライブラリを追加します．<br>
+また，DLL（<code>visionworks.dll</code>）をロードするために環境変数<code>Path</code>に以下のパスを追加します．<br>
 <code>C:\Program Files\NVIDIA VisionWorks\bin</code>
 
 ## プロジェクト設定
