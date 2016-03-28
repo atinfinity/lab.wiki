@@ -29,7 +29,7 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 
 ### amdovx-coreのビルド
 1. Visual Studioコマンドプロンプトを開く
-2. Visual Studioコマンドプロンプトで**amdovx-core**のディレクトリ（ここでは<code>amdovx-core-0.9-beta1</code>）に移動する
+2. Visual Studioコマンドプロンプトで**amdovx-core**のディレクトリ（ここでは<code>C:\dev\amdovx-core-0.9-beta1</code>）に移動する
 3. **amdovx-core**のディレクトリに以下のバッチファイルを作成して実行する（<code>VC_VERSION_NUM</code>や<code>OpenCV_DIR</code>は適宜ご自身の環境に合わせて書き換えてください）<br>
 ```
 :: 環境変数の設定
