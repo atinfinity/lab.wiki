@@ -53,7 +53,7 @@ cmake.exe ^
 -D OpenCV_DIR="C:/dev/opencv-3.1.0/build/install" ^
 %SOURCE_DIR%
 
-:: amdovxのビルド
+:: amdovx-coreのビルド
 devenv /build "Release|x64" /project "openvx" amdovx.sln
 ```
 
