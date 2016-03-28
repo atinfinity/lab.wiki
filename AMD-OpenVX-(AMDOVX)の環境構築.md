@@ -34,7 +34,6 @@ AMDはOpenVX Implementationとして[AMD OpenVX (AMDOVX)](http://gpuopen.com/com
 :: setting of the environment variables
 set SOURCE_DIR=%~dp0
 set BUILD_DIR=%SOURCE_DIR%\build
-set INSTALL_DIR=%BUILD_DIR%\install
 set VC_VERSION_NUM=12
 set VCVARSALL_BAT="C:\Program Files (x86)\Microsoft Visual Studio %VC_VERSION_NUM%.0\VC\vcvarsall.bat"
 set ARCH=amd64
@@ -50,7 +49,6 @@ cmake.exe ^
 -G "%GENERATOR_NAME%" ^
 --build "%BUILD_DIR%" ^
 -D CMAKE_CONFIGURATION_TYPES="Debug;Release" ^
--D CMAKE_INSTALL_PREFIX="%INSTALL_DIR%" ^
 -D CMAKE_DISABLE_FIND_PACKAGE_OpenCL=TRUE ^
 -D OpenCV_DIR="C:/dev/opencv-3.1.0/build/install" ^
 %SOURCE_DIR%
