@@ -10,19 +10,19 @@ opencv2.framework(for Mac OS X)生成方法
 
 ## 使い方
 1. Xcodeのプロジェクト作成画面で「Command Line Tool」を選択する<br>
-![img](http://atinfinity.info/img/opencv/osx_framework/fig1.png "img")<br><br>
+![img](http://atinfinity.info/img/opencv/osx_framework/fig01.png "img")<br><br>
 1. 「C++」を選択する<br>
-![img](http://atinfinity.info/img/opencv/osx_framework/fig2.png "img")<br><br>
+![img](http://atinfinity.info/img/opencv/osx_framework/fig02.png "img")<br><br>
 1. 生成した「opencv2.framework」を選択してドラッグアンドドロップする<br>
-![img](http://atinfinity.info/img/opencv/osx_framework/fig3.png "img")<br><br>
+![img](http://atinfinity.info/img/opencv/osx_framework/fig03.png "img")<br><br>
 1. 「Copy items if needed」にチェックを入れる<br>
 ![img](http://atinfinity.info/img/opencv/osx_framework/fig04.png "img")<br><br>
 1. Build Phasesを選択し，「+」を押下する<br>
-![img](http://atinfinity.info/img/opencv/osx_framework/fig5.png "img")<br><br>
+![img](http://atinfinity.info/img/opencv/osx_framework/fig05.png "img")<br><br>
 1. OpenCL.frameworkを選択する<br>
-![img](http://atinfinity.info/img/opencv/osx_framework/fig6.png "img")<br><br>
+![img](http://atinfinity.info/img/opencv/osx_framework/fig06.png "img")<br><br>
 1. （highguiモジュールを使う場合は）Cocoa.frameworkを選択する<br>
-![img](http://atinfinity.info/img/opencv/osx_framework/fig7.png "img")
+![img](http://atinfinity.info/img/opencv/osx_framework/fig07.png "img")
 
 ## 補足
 - CMake（2.8.8以降）をインストールする必要があります．
