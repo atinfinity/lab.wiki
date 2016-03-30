@@ -29,6 +29,15 @@ opencv2.framework(for Mac OS X)生成方法
 - OpenCV 3.0以降からopencv2.framework(for Mac OS X)を生成することができます．  
 - build_framework.pyを編集する（OpenCVのCMakeオプションを変更する）ことでOpenCVで有効にする機能をカスタマイズできます．
 
+## 補足（その2）
+[sazameki](https://twitter.com/sazameki)さんから以下のコメントを頂きました．<br>
+
+
+<blockquote class="twitter-tweet" data-conversation="none" data-lang="ja"><p lang="ja" dir="ltr"><a href="https://twitter.com/dandelion1124">@dandelion1124</a> あ、でも「Embedded Binaries」には自動的には入らないので、バンドルにフレームワークを同梱することが前提の場合には、やはりEmbedded Binariesへのドラッグ＆ドロップが必要そうです。</p>&mdash; 風のさざめき (@sazameki) <a href="https://twitter.com/sazameki/status/715191024604164096">2016年3月30日</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+バンドルにフレームワークを同梱する場合はEmbedded Binariesへ追加する必要があるようです．<br>Embedded Binariesへの追加についてはsazamekiさんの記事，[OpenCV 3.1をOS Xで使う](https://note.mu/sazameki/n/n3cfde60ad8db)を参照ください．
+
 ## 備考
 筆者は以下の環境で動作確認しました．
 
