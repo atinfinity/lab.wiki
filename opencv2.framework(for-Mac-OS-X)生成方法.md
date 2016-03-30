@@ -16,7 +16,7 @@ opencv2.framework(for Mac OS X)生成方法
 1. 生成した「opencv2.framework」を選択してドラッグアンドドロップする<br>
 ![img](http://atinfinity.info/img/opencv/osx_framework/fig3.png "img")<br><br>
 1. 「Copy items if needed」にチェックを入れる<br>
-![img](http://atinfinity.info/img/opencv/osx_framework/fig4.png "img")<br><br>
+![img](http://atinfinity.info/img/opencv/osx_framework/fig5.png "img")<br><br>
 1. Build Phasesを選択し，「+」を押下する<br>
 ![img](http://atinfinity.info/img/opencv/osx_framework/fig5.png "img")<br><br>
 1. OpenCL.frameworkを選択する<br>
