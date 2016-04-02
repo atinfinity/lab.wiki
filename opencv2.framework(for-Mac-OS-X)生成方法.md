@@ -28,6 +28,7 @@ opencv2.framework(for Mac OS X)生成方法
 - CMake（2.8.8以降）をインストールする必要があります．
 - OpenCV 3.0以降からopencv2.framework(for Mac OS X)を生成することができます．  
 - build_framework.pyを編集する（OpenCVのCMakeオプションを変更する）ことでOpenCVで有効にする機能をカスタマイズできます．
+- 「MacPorts等で既にlibwebpをインストールしている」，かつ「framework生成で<code>WITH_WEBP</code>がON」になっている場合，imgcodecsモジュールを使うためにはlibwebpもリンクするように設定する必要があります．
 
 ## 補足（その2）
 [sazameki](https://twitter.com/sazameki)さんから以下のコメントを頂きました．<br>
