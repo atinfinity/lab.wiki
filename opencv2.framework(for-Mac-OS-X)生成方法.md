@@ -41,7 +41,7 @@ opencv2.framework(for Mac OS X)生成方法
 ## 補足（その3）
 「MacPorts等で既にlibwebpをインストールしている」，かつ「framework生成で<code>WITH_WEBP</code>がON」になっている場合，imgcodecsモジュールを使う際にlibwebpもリンクするように設定する必要があります．
 
-framework生成で<code>WITH_WEBP</code>がONになっているかはプログラム中で<code>cv::getBuildInformation()</code>を呼び，そのメッセージを確認することでわかります．以下に筆者の環境でのメッセージを抜粋します．このメッセージには「/opt/local/lib/libwebp.dylib」となっており，<code>WITH_WEBP</code>がONとなっており，MacPortsでインストールしたlibwebpが参照されていることがわかります．
+framework生成で<code>WITH_WEBP</code>がONになっているかはプログラム中で<code>cv::getBuildInformation()</code>を呼び，そのメッセージを確認することでわかります．以下に筆者の環境でのメッセージを抜粋します．このメッセージには「/opt/local/lib/libwebp.dylib」と表示されていることから<code>WITH_WEBP</code>がONとなっており，MacPortsでインストールしたlibwebpが参照されていることがわかります．
 
 <pre>
   Media I/O: 
