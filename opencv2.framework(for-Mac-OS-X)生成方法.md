@@ -28,7 +28,6 @@ opencv2.framework(for Mac OS X)生成方法
 - CMake（2.8.8以降）をインストールする必要があります．
 - OpenCV 3.0以降からopencv2.framework(for Mac OS X)を生成することができます．  
 - build_framework.pyを編集する（OpenCVのCMakeオプションを変更する）ことでOpenCVで有効にする機能をカスタマイズできます．
-- 「MacPorts等で既にlibwebpをインストールしている」，かつ「framework生成で<code>WITH_WEBP</code>がON」になっている場合，imgcodecsモジュールを使うためにはlibwebpもリンクするように設定する必要があります．
 
 ## 補足（その2）
 [sazameki](https://twitter.com/sazameki)さんから以下のコメントを頂きました．<br>
@@ -38,6 +37,18 @@ opencv2.framework(for Mac OS X)生成方法
 <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 バンドルにフレームワークを同梱する場合はEmbedded Binariesへ追加する必要があるようです．<br>Embedded Binariesへの追加についてはsazamekiさんの記事，[OpenCV 3.1をOS Xで使う](https://note.mu/sazameki/n/n3cfde60ad8db)を参照ください．
+
+## 補足（その3）
+「MacPorts等で既にlibwebpをインストールしている」，かつ「framework生成で<code>WITH_WEBP</code>がON」になっている場合，imgcodecsモジュールを使うためにはlibwebpもリンクするように設定する必要があります．
+
+framework生成で<code>WITH_WEBP</code>がONになっているかはプログラム中で<code>cv::getBuildInformation()</code>を呼び，そのメッセージを確認することでわかります．以下に筆者の環境でのメッセージを抜粋します．このメッセージには「/opt/local/lib/libwebp.dylib」となっており，<code>WITH_WEBP</code>がONとなっており，MacPortsでインストールしたlibwebpが参照されていることがわかります．
+
+<pre>
+  Media I/O: 
+    ZLib:                        build (ver 1.2.8)
+    JPEG:                        build (ver 90)
+    WEBP:                        /opt/local/lib/libwebp.dylib (ver encoder: 0x0209)
+</pre>
 
 ## 備考
 筆者は以下の環境で動作確認しました．
