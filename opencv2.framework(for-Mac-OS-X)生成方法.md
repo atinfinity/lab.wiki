@@ -54,5 +54,5 @@ framework生成で<code>WITH_WEBP</code>がONになっているかはプログ�
 筆者は以下の環境で動作確認しました．
 
 - [OpenCV 3.1.0](https://github.com/Itseez/opencv/releases/tag/3.1.0)
-- Xcode 7
-- Mac OS X El Capitan
+- Xcode 7.3
+- Mac OS X El Capitan(10.11.4)
