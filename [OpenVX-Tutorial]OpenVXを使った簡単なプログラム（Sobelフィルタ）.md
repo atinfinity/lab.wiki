@@ -64,11 +64,13 @@ OpenVXでSobelフィルタを実現するための基本的な処理の流れは
 
 #include <stdio.h>
 
+vx_df_image convertMatTypeToImageFormat(int mat_type);
+
 // Mat型データからvx_image型データを生成するヘルパー関数（自作）
-vx_image createImageFromMat(vx_context& context, cv::Mat& mat);
+vx_image createImageFromMat(vx_context context, const cv::Mat & mat);
 
 // vx_image型データからMat型データを生成するヘルパー関数（自作）
-vx_status createMatFromImage(vx_image& image, cv::Mat& mat);
+vx_status createMatFromImage(cv::Mat &mat, vx_image image);
 
 int main(int argc, char* argv[])
 {
@@ -94,28 +96,28 @@ int main(int argc, char* argv[])
     // Sobelフィルタの適用
     if(vxuSobel3x3(context, src, dx, dy) != VX_SUCCESS)
     {
-        fprintf(stderr, "[error]failed to do sobel!\n");
+        fprintf(stderr, "ERROR: failed to do sobel!\n");
         goto error;
     }
 
     if(vxuMagnitude(context, dx, dy, mag) != VX_SUCCESS)
     {
-        fprintf(stderr, "[error]failed to do magnitude!\n");
+        fprintf(stderr, "ERROR: failed to do magnitude!\n");
         goto error;
     }
 
     // depth変換（VX_DF_IMAGE_S16→VX_DF_IMAGE_U8）
     if(vxuConvertDepth(context, mag, dst, VX_CONVERT_POLICY_WRAP, 0) != VX_SUCCESS)
     {
-        fprintf(stderr, "[error]failed to do depth convert!\n");
+        fprintf(stderr, "ERROR: failed to do color convert!\n");
         goto error;
     }
 
     // vx_image型データからMat型データを生成するヘルパー関数（自作）
-    createMatFromImage(dst, dstMat);
+    createMatFromImage(dstMat, dst);
 
     // 結果の保存
-    cv::imwrite("lena_sobel.png", dstMat);
+    cv::imwrite("dst_lena.png", dstMat);
 
 error:
     // vx_image型変数の解放
@@ -129,31 +131,87 @@ error:
     vxReleaseContext(&context);
 }
 
-// Mat型データからvx_image型データを生成するヘルパー関数（自作）
-vx_image createImageFromMat(vx_context& context, cv::Mat& mat)
+vx_df_image convertMatTypeToImageFormat(int mat_type)
 {
-    vx_imagepatch_addressing_t src_addr = {
-        mat.cols, mat.rows, sizeof(vx_uint8), mat.cols * sizeof(vx_uint8), VX_SCALE_UNITY, VX_SCALE_UNITY, 1, 1 };
-    void* src_ptr = mat.data;
+    switch (mat_type)
+    {
+    case CV_8UC1:
+        return VX_DF_IMAGE_U8;
+    case CV_16SC1:
+        return VX_DF_IMAGE_S16;
+    case CV_8UC3:
+        return VX_DF_IMAGE_RGB;
+    case CV_8UC4:
+        return VX_DF_IMAGE_RGBX;
+    }
+    CV_Error(CV_StsUnsupportedFormat, "Unsupported format");
+    return 0;
+}
 
-    vx_image image = vxCreateImageFromHandle(context, VX_DF_IMAGE_U8, &src_addr, &src_ptr, VX_IMPORT_TYPE_HOST);
-
-    return image;
+// Mat型データからvx_image型データを生成するヘルパー関数（自作）
+vx_image createImageFromMat(vx_context context, const cv::Mat & mat)
+{
+    vx_imagepatch_addressing_t patch = { (vx_uint32)mat.cols, (vx_uint32)mat.rows,
+        (vx_int32)mat.elemSize(), (vx_int32)mat.step,
+        VX_SCALE_UNITY, VX_SCALE_UNITY,
+        1u, 1u };
+    void *ptr = (void*)mat.ptr();
+    vx_df_image format = convertMatTypeToImageFormat(mat.type());
+    return vxCreateImageFromHandle(context, format, &patch, (void **)&ptr, VX_IMPORT_TYPE_HOST);
 }
 
 // vx_image型データからMat型データを生成するヘルパー関数（自作）
-vx_status createMatFromImage(vx_image& image, cv::Mat& mat)
+vx_status createMatFromImage(cv::Mat &mat, vx_image image)
 {
     vx_status status = VX_SUCCESS;
-    vx_uint8 *ptr = NULL;
+    vx_uint32 width = 0;
+    vx_uint32 height = 0;
+    vx_df_image format = VX_DF_IMAGE_VIRT;
+    int cv_format = CV_8U;
+    vx_size planes = 0;
 
-    vx_rectangle_t rect;
-    vxGetValidRegionImage(image, &rect);
-    vx_imagepatch_addressing_t addr = {
-        mat.cols, mat.rows, sizeof(vx_uint8), mat.cols * sizeof(vx_uint8), VX_SCALE_UNITY, VX_SCALE_UNITY, 1, 1 };
+    vxQueryImage(image, VX_IMAGE_ATTRIBUTE_WIDTH, &width, sizeof(width));
+    vxQueryImage(image, VX_IMAGE_ATTRIBUTE_HEIGHT, &height, sizeof(height));
+    vxQueryImage(image, VX_IMAGE_ATTRIBUTE_FORMAT, &format, sizeof(format));
+    vxQueryImage(image, VX_IMAGE_ATTRIBUTE_PLANES, &planes, sizeof(planes));
 
-    status = vxAccessImagePatch(image, &rect, 0, &addr, (void **)&ptr, VX_READ_ONLY);
-    mat.data = ptr;
+    switch (format)
+    {
+    case VX_DF_IMAGE_U8:
+        cv_format = CV_8U;
+        break;
+    case VX_DF_IMAGE_S16:
+        cv_format = CV_16S;
+        break;
+    case VX_DF_IMAGE_RGB:
+        cv_format = CV_8UC3;
+        break;
+    default:
+        return VX_ERROR_INVALID_FORMAT;
+    }
+
+    vx_rectangle_t rect{ 0, 0, width, height };
+    vx_uint8 *src[4] = { NULL, NULL, NULL, NULL };
+    vx_uint32 p;
+    void *ptr = NULL;
+    vx_imagepatch_addressing_t addr[4] = { 0, 0, 0, 0 };
+    vx_uint32 y = 0u;
+
+    for (p = 0u; (p < (int)planes); p++)
+    {
+        vxAccessImagePatch(image, &rect, p, &addr[p], (void **)&src[p], VX_READ_ONLY);
+        size_t len = addr[p].stride_x * (addr[p].dim_x * addr[p].scale_x) / VX_SCALE_UNITY;
+        for (y = 0; y < height; y += addr[p].step_y)
+        {
+            ptr = vxFormatImagePatchAddress2d(src[p], 0, y - rect.start_y, &addr[p]);
+            memcpy(mat.data + y * mat.step, ptr, len);
+        }
+    }
+
+    for (p = 0u; p < (int)planes; p++)
+    {
+        vxCommitImagePatch(image, &rect, p, &addr[p], src[p]);
+    }
 
     return status;
 }
