@@ -8,7 +8,6 @@ Linux環境でのHalideビルド
 HalideをビルドするにはClang，LLVMが必要であるため<code>apt-get</code>を使ってインストールする．
 
 ```
-sudo apt-get install clang-3.6
 sudo apt-get install clang
 sudo apt-get install llvm
 ```
