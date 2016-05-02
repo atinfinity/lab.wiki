@@ -31,7 +31,7 @@ OpenCV 3.1リリースはクリスマス休暇前に準備できています．�
 * <code>opencv_contrib</code>モジュールはiOS向けのopencv2.frameworkに含めることができます．
 * 最新のオペレーティングシステムをサポートします：Windows 10， OSX 10.11 (Visual Studio 2015，XCode 7.1.1)
 * Android 5カメラはもちろんのこと，*T-API*，*OpenCL*，*OpenGL*, *DirectX*, *Video Acceleration API* on Linuxの相互運用性
-* HAL（Hardware Acceleration Layer）モジュールの機能はbasicモジュールに移動した；HALのリプレイスメント機構はexamplesに実装されています．
+* HAL（Hardware Acceleration Layer）モジュールの機能はbasicモジュールに移動しました；HALのリプレイスメント機構はexamplesに実装されています．
 
 ## Contributors
 
