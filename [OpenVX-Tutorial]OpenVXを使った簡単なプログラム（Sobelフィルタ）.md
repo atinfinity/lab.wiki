@@ -228,7 +228,7 @@ vx_status createMatFromImage(cv::Mat &mat, vx_image image)
 
 - [NVIDIA VisionWorks](https://developer.nvidia.com/embedded/visionworks) v1.0.25
 - [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.0
-- [OpenCV 3.1.0](https://github.com/Itseez/opencv/releases/tag/3.1.0)
+- [OpenCV 3.1.0](https://github.com/opencv/opencv/releases/tag/3.1.0)
 
 ## 参考URL
 - [OpenVX 1.0.1 Specification (HTML)](https://www.khronos.org/registry/vx/specs/1.0.1/html/index.html)
