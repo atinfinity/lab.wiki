@@ -75,4 +75,4 @@ int main(int argc, const char* argv[])
 	- tick_meter.hppの先頭に<code>#include \<opencv2/core.hpp></code>を追加すればこの制限はなくすことができます．
 
 ## 備考
-筆者は[OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)で動作確認しました．
+筆者は[OpenCV 3.0.0](https://github.com/opencv/opencv/releases/tag/3.0.0)で動作確認しました．
