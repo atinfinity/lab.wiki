@@ -1,7 +1,7 @@
 opencv2.framework(for Mac OS X)生成方法
 -----
 ## framework生成方法
-1. [github](https://github.com/Itseez/opencv)から[OpenCV 3.1](https://github.com/Itseez/opencv/releases/tag/3.1.0)のソースを入手する．
+1. [github](https://github.com/opencv/opencv)から[OpenCV 3.1](https://github.com/opencv/opencv/releases/tag/3.1.0)のソースを入手する．
 1. OpenCVのソースを展開する．
 1. ターミナルで以下のコマンドを実行する．※ビルドが完了するとosxディレクトリにopencv2.frameworkが生成される．<br>
 <code>cd ~/\<my_working_directory></code>  
