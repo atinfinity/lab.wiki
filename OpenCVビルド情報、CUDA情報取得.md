@@ -201,4 +201,4 @@ deviceQuery, CUDA Driver = CUDART, CUDA Driver Version  = 6.50, CUDA Runtime Ver
 ```
 
 ## 備考
-筆者は[OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)で動作確認しました．
+筆者は[OpenCV 3.0.0](https://github.com/opencv/opencv/releases/tag/3.0.0)で動作確認しました．
