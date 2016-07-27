@@ -38,4 +38,4 @@ TurboJPEG APIについては以下のURLを参照下さい．
 - <https://cdn.rawgit.com/libjpeg-turbo/libjpeg-turbo/1.4.x/doc/html/group___turbo_j_p_e_g.html>
 
 ## 備考
-筆者は[OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)で動作確認しました．
+筆者は[OpenCV 3.0.0](https://github.com/opencv/opencv/releases/tag/3.0.0)で動作確認しました．
