@@ -141,7 +141,7 @@ int main(int argc, const char* argv[])
 - そのため，サポート外の動画フォーマット，コーデックとなる動画ファイルは扱うことができません．
 
 筆者の環境（Windows 8.1 Pro with Media Center）にて[opencv_extra
-](https://github.com/Itseez/opencv_extra)にあるテストデータを用いたデコード成否結果を参考までに下記の表にまとめました．
+](https://github.com/opencv/opencv_extra)にあるテストデータを用いたデコード成否結果を参考までに下記の表にまとめました．
 
 | ファイル名 | コーデック | FourCC | デコード成否 |
 |:--|:--|:--|:-:|
@@ -153,5 +153,5 @@ int main(int argc, const char* argv[])
 
 ## 備考
 筆者は以下の環境で動作確認しました．
-- [OpenCV 3.0.0](https://github.com/Itseez/opencv/releases/tag/3.0.0)
+- [OpenCV 3.0.0](https://github.com/opencv/opencv/releases/tag/3.0.0)
 - [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) v7.0
