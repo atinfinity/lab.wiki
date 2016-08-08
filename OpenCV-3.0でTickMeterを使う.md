@@ -4,6 +4,10 @@ OpenCV 3.0でTickMeterを使う
 ## はじめに
 OpenCV 2.4.xでは処理時間を計測するための<code>cv::TickMeter</code>クラスが用意されていたのですが，OpenCV 3.0からこの機能がなくなってしまいました．ここではOpenCV 3.0でTickMeterを使う方法について紹介します．
 
+### 注意点
+[cv::TickMeter class addition #6821](https://github.com/opencv/opencv/pull/6821)でcv::TickMeterが復活したようです。<br>
+そのため、OpenCV 3.2以降では普通にcv::TickMeterが使えると思われます。
+
 ## 使い方
 OpenCV 3.0でTickMeterを使う方法は以下の通りです．
 - <code>opencv-3.0.0\samples\gpu</code>にあるtick_meter.hppを自身のプロジェクトにコピーする
