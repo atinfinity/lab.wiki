@@ -14,8 +14,10 @@ dandelion's laboratory
 ### プログラミング言語
 - [[Python]]
 
-### 開発環境
+### ARM
 - [[ARMプログラミング]]
+
+### 開発環境
 - [[Android]]
 - [[開発ツール]]
 
