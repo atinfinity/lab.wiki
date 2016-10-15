@@ -3,13 +3,24 @@ dandelion's laboratory
 ここはdandelionの備忘録をまとめたページです．
 
 ## Menu 
+### Computer Vision
 - [[OpenCV]]
 - [[OpenVX]]
-- [[Python]]
 - [[Halide]]
+
+### AR
 - [[ArUco]]
+
+### プログラミング言語
+- [[Python]]
+
+### Android
 - [[Android]]
+
+### 開発ツール
 - [[開発ツール]]
+
+### 勉強会
 - [[勉強会発表資料]]
 
 ## Contact
