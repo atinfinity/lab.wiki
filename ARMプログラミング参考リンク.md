@@ -12,3 +12,6 @@ ARMプログラミング参考リンク
 - [ARM: Efficient C for ARM: Optimising | DaveSpace](http://www.davespace.co.uk/arm/efficient-c-for-arm/optimising.html)
 - [Cortex-A57 Software
 Optimization Guide](http://infocenter.arm.com/help/topic/com.arm.doc.uan0015b/Cortex_A57_Software_Optimization_Guide_external.pdf)
+- [Technologies | NEON – ARM Developer](https://developer.arm.com/technologies/neon)
+- [ARM NEONの使い方 予告編](http://atkg.hatenablog.com/entry/2016/09/25/170031)
+- [ARM NEON intrinsic を書く](http://qiita.com/PowerPC7450/items/4b0e0104b57b42ecd882)
