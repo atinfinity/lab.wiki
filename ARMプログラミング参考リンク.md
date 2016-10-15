@@ -1,5 +1,9 @@
 ARMプログラミング参考リンク
 -----
 
+## アーキテクチャ
+- [ARMプロセッサの概要 | APS](http://www.aps-web.jp/academy/ca/)
+
 ## 最適化
+- [ARM Compiler optimizations](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.faqs/ka3742.html)
 - [ARM: Efficient C for ARM: Optimising | DaveSpace](http://www.davespace.co.uk/arm/efficient-c-for-arm/optimising.html)
