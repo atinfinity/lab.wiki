@@ -15,7 +15,7 @@ dandelion's laboratory
 - [[Python]]
 
 ### 開発環境
-- [[ARM]]
+- [[ARMプログラミング]]
 - [[Android]]
 - [[開発ツール]]
 
