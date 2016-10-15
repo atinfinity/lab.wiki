@@ -14,10 +14,9 @@ dandelion's laboratory
 ### プログラミング言語
 - [[Python]]
 
-### Android
+### 開発環境
+- [[ARM]]
 - [[Android]]
-
-### 開発ツール
 - [[開発ツール]]
 
 ### 勉強会
