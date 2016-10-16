@@ -3,13 +3,14 @@ ARMプログラミング参考リンク
 
 ## アーキテクチャ
 - [ARMプロセッサの概要 | APS](http://www.aps-web.jp/academy/ca/)
+- [ARM: Introduction to ARM](http://www.davespace.co.uk/arm/introduction-to-arm/index.html)
 
 ## プログラミング
 - [ARM Options - Using the GNU Compiler Collection (GCC)](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html)
 
 ## 最適化
 - [ARM Compiler optimizations](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.faqs/ka3742.html)
-- [ARM: Efficient C for ARM](http://www.davespace.co.uk/arm/efficient-c-for-arm/)
+- [ARM: Efficient C for ARM](http://www.davespace.co.uk/arm/efficient-c-for-arm/index.html)
 - [Cortex-A57 Software
 Optimization Guide](http://infocenter.arm.com/help/topic/com.arm.doc.uan0015b/Cortex_A57_Software_Optimization_Guide_external.pdf)
 - [Technologies | NEON – ARM Developer](https://developer.arm.com/technologies/neon)
