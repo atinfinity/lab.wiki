@@ -44,4 +44,4 @@ OpenCV
 - [[OpenCV Change Logs（意訳）]]
 - [[OpenCV 3.0（サマリー＆意訳）]]
 - [[OpenCV 3.1（サマリー＆意訳）]]
-
+- [[OpenCV 3.2（サマリー＆意訳）]]
