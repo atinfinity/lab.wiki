@@ -30,6 +30,10 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
 -----
 ![](https://github.com/opencv/opencv/wiki/images/nvidia.png)
 
+* NVIDIA社はOpenCVのためのARM最適化であるCaroteneライブラリを寄贈しました(<https://github.com/opencv/opencv/tree/master/3rdparty/carotene>)
+* CUDA 8をサポートしました
+* Tegraプラットフォーム上のOpenCVインストールに関する新しいチュートリアルがRandy J. Rayによって追加されました
+
 -----
 ![](https://github.com/opencv/opencv/wiki/images/hal.jpg)
 
