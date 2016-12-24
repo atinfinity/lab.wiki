@@ -27,6 +27,11 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
 -----
 ![](https://github.com/opencv/opencv/wiki/images/intel.png)
 
+* SVD，LU，カメラキャリブレーション，DNNモジュールの高速化のためにIntel MKLを使用できるようになりました．
+* Intel Compilerの初期サポートが追加されました（Intel Compiler 2017 WindowsおよびLinuxでテスト済みです）．
+* K-Shinotsuka，Tomoaki Teshima，mschoeneckらその他大勢の協力により多くのSSE最適化実装が追加されました．
+* Peng Liやその他の方の協力によりIntel GPU向けのOpenCL最適化実装が追加されました．
+
 -----
 ![](https://github.com/opencv/opencv/wiki/images/nvidia.png)
 
