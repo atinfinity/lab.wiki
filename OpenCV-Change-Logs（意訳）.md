@@ -37,6 +37,11 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
 -----
 ![](https://github.com/opencv/opencv/wiki/images/hal.jpg)
 
+* OpenVX 1.x実装が主にHALメカニズムを介してOpenCVを高速化するために使用できるようになりました．**WITH OPENVX**フラグをオンにし，OpenVXを見つける場所を指定してからOpenCVをビルドしてください（詳細は<https://github.com/opencv/opencv/blob/master/cmake/FindOpenVX.cmake>を参照のこと）．
+* OpenCVとOpenVXを繋げるための便利なC++ラッパーがAndrey Pavlenkoによって作られました．サンプルの<https://github.com/opencv/opencv/tree/master/samples/openvx>を参照ください．また．ラッパーはivx.hppに実装されています．
+* SVD decomposition, LU decompositionを高速化するために外部のBLAS，Lapack実装（MKL, OpenBLAS, Atlas, AppleのAccelerate frameworkなど）を使うことができるようになりました．
+* HALはimage warping，色変換，フィルタリング操作などの多くの機能をサポートするように拡張されています．
+
 -----
 ![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
