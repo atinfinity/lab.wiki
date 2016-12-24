@@ -23,17 +23,17 @@ GSoC 2016の11プロジェクトの成果が提出されています．
 すべての参加者に感謝します！
 また，GSoC以外にも多くのコントリビューションがあります．
 
-* Greatly improved and accelerated dnn module in opencv_contrib:
+* opencv_contrib dnnモジュールの改善および高速化:
   * Many new layers, including deconvolution, LSTM etc.
   * Support for semantic segmentation and SSD networks with samples.
   * TensorFlow importer + sample that runs Inception net by Google.
-* More image formats and camera backends supported
-* Interactive camera calibration app
-* Multiple algorithms implemented in opencv_contrib
-* Supported latest OSes, including Ubuntu 16.04 LTS and OSX 10.12
-* Lot’s of optimizations for IA and ARM archs using parallelism, vector instructions and new OpenCL kernels.
+* 画像フォーマットとカメラバックエンドのサポート追加
+* インタラクティブなカメラキャリブレーションアプリ追加
+* opencv_contribへの複数アルゴリズムの実装
+* Ubuntu 16.04 LTS and OSX 10.12含む最新OSサポート
+* IAやARM向けの並列処理，ベクトル命令，OpenCLを用いた最適化実装の追加
 
-OpenCV now can use vendor-provided OpenVX and LAPACK/BLAS (including Intel MKL, Apple’s Accelerate, OpenBLAS and Atlas) for acceleration
+OpenCVは高速化のためにベンダー提供のOpenVXとLAPACK/BLAS（Intel MKL, Apple’s Accelerate, OpenBLAS, Atlas含む）を利用できます．
 
 ## コントリビューター
 パッチの作成，バグレポートの提出，学生のメンター，OpenCV.orgに寄付した人，開発資金を提供した企業，我々を助けてくださった皆様に心から感謝します．コントリビューターのリストはgitのログをベースにしています．
@@ -46,8 +46,8 @@ Vitaliy Lyudvichenko, Alexander Alekhin, Anna Petrovicheva, Vladislav Samsonov, 
 
 Special thanks goes to:
 
-* Intel corp, our alma mater and our new home. Now we’ve got more resources to work on the project and it shows!
-* Alexander Bokov, Pavel Rojtberg, K-Shinotsuka and Tomoaki Teshima for excellent new functionality and optimizations they brought to the library!
+* Intel社，私たちの母親，新しい家. プロジェクトに取り組むためのリソースが増えました. 
+* Alexander Bokov，Pavel Rojtberg，K-Shinotsuka，Tomoaki Teshima. 彼らはOpenCVに優れた新機能と最適化をもたらしてくれました．
 
 ## ダウンロード
 最新バージョンは[SourceForge](http://sourceforge.net/projects/opencvlibrary/)と[GitHub](https://github.com/Itseez/opencv/releases/tag/3.2.0)から入手できます
