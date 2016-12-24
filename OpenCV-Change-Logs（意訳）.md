@@ -15,8 +15,45 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
 -----
 ![](https://github.com/opencv/opencv/wiki/images/gsoc2016.jpg)
 
+* Results from 11 GSoC 2016 projects have been submitted to the library, 9 of them have been integrated already, 2 still pending (the numbers below are the id’s of the Pull Requests in opencv or opencv_contrib repository):
+  * Ambroise Moreau (Delia Passalacqua) – sinusoidal patterns for structured light and phase unwrapping module (711)
+  * Alexander Bokov (Maksim Shabunin) – DIS optical flow (excellent dense optical flow algorithm that is both significantly better and significantly faster than Farneback’s algorithm – our baseline), and learning-based color constancy algorithms implementation (689, 708, 722, 736, 745, 747)
+  * Tyan Vladimir (Antonella Cascitelli) – CNN based tracking algorithm (GOTURN) (718, 899)
+  * Vladislav Samsonov (Ethan Rublee) – PCAFlow and Global Patch Collider algorithms implementation (710, 752)
+  * João Cartucho (Vincent Rabaud) – Multi-language OpenCV Tutorials in Python, C++ and Java (7041)
+  * Jiri Horner (Bo Li) – New camera model and parallel processing for stitching pipeline (6933)
+  * Vitaliy Lyudvichenko (Anatoly Baksheev) – Optimizations and improvements of dnn module (707, 750)
+  * Iric Wu (Vadim Pisarevsky) – Base64 and JSON support for file storage (6697, 6949, 7088). Use names like \`“myfilestorage.xml?base64”\` when writing file storage to store big chunks of numerical data in base64-encoded form.
+  * Edgar Riba (Manuele Tamburrano, Stefano Fabri) – tiny_dnn improvements and integration (720: pending)
+  * Yida Wang (Manuele Tamburrano, Stefano Fabri) – Quantization and semantic saliency detection with tiny_dnn
+  * Anguelos Nicolaou (Lluis Gomez) – Word-spotting CNN based algorithm (761: pending)
+
+big thanks to all the participants!
+
 -----
 ![](https://github.com/opencv/opencv/wiki/images/thank_you.jpg)
+
+* There have been many contributions besides GSoC (big thanks to the authors, which names/nicknames are enclosed in parentheses):
+
+  * DICOM support via GDCM library (look4pritam), PAM format support (DmtKats)
+  * Support GigE cameras via Aravis SDK (thanks to ArkadiuszRaj)
+  * Interactive camera calibration app, see https://github.com/opencv/opencv/tree/master/apps/interactive-calibration, and QR matrix decomposition (Vlad Sovrasov)
+  * OpenCL accelerations exposed to Python (Nikolay Polyarniy)
+  * Instrumentation framework for performance testing (Pavel Vlasov)
+  * Many improvements in tests (Maksim Shabunin, Alexander Alekhin and many other people)
+  * Weighted median filter (Zhou Chao)
+  * VGG descriptor, BoostDesc descriptor (Balint Cristian)
+  * Selective search segmentation (Maximilien Cuony)
+  * Paillou and Deriche Filter (Laurent Berger)
+  * Bilateral texture filter (jhlee525)
+  * BIF descriptor (Alexey Spizhevoy)
+  * BM3D noise reduction (Bartek Pawlik)
+  * Fine Grained Saliency (Sebastian Montabone)
+  * Position-Color-Texture signatures extractor (Gregor Kovalčík)
+  * Thinning algorithms (Steven Puttemans)
+  * Fast Line Detector (Jin Han Lee)
+  * Freetype2 support (@Kumataro)
+  * etc.
 
 -----
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
