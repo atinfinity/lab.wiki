@@ -10,13 +10,13 @@ GSoC 2016の11プロジェクトの成果が提出されています．
 
 * Ambroise Moreau (Delia Passalacqua) – sinusoidal patterns for structured light and phase unwrapping module
 * Alexander Bokov (Maksim Shabunin) – DIS optical flow (excellent dense optical flow algorithm that is both significantly better and significantly faster than Farneback’s algorithm – our baseline), and learning-based color constancy algorithms implementation
-* Tyan Vladimir (Antonella Cascitelli) – CNN based tracking algorithm (GOTURN)
+* Tyan Vladimir (Antonella Cascitelli) – CNNベースのトラッキングアルゴリズム(GOTURN)
 * Vladislav Samsonov (Ethan Rublee) – PCAFlow and Global Patch Collider algorithms implementation
-* João Cartucho (Vincent Rabaud) – Multi-language OpenCV Tutorials in Python, C++ and Java
-* Jiri Horner (Bo Li) – New camera model and parallel processing for stitching pipeline
-* Vitaliy Lyudvichenko (Anatoly Baksheev) – Optimizations and improvements of dnn module
-* Iric Wu (Vadim Pisarevsky) – Base64 and JSON support for file storage. Use names like “myfilestorage.xml?base64” when writing file storage to store big chunks of numerical data in base64-encoded form.
-* Edgar Riba (Manuele Tamburrano, Stefano Fabri) – tiny_dnn improvements and integration
+* João Cartucho (Vincent Rabaud) – OpenCVチュートリアル（Python，C++，Java）
+* Jiri Horner (Bo Li) – スティッチングパイプラインのための新しいカメラモデルと並列処理
+* Vitaliy Lyudvichenko (Anatoly Baksheev) – dnnモジュールの改善および最適化
+* Iric Wu (Vadim Pisarevsky) – ファイルストレージのためのBase64，JSONサポート．Use names like “myfilestorage.xml?base64” when writing file storage to store big chunks of numerical data in base64-encoded form.
+* Edgar Riba (Manuele Tamburrano, Stefano Fabri) – tiny_dnnの改善と統合
 * Yida Wang (Manuele Tamburrano, Stefano Fabri) – Quantization and semantic saliency detection with tiny_dnn
 * Anguelos Nicolaou (Lluis Gomez) – Word-spotting CNN based algorithm
 
@@ -24,7 +24,7 @@ GSoC 2016の11プロジェクトの成果が提出されています．
 また，GSoC以外にも多くのコントリビューションがあります．
 
 * opencv_contrib dnnモジュールの改善および高速化:
-  * Many new layers, including deconvolution, LSTM etc.
+  * deconvolution, LSTMなどの多くの新しいレイヤーを追加
   * Support for semantic segmentation and SSD networks with samples.
   * TensorFlow importer + sample that runs Inception net by Google.
 * 画像フォーマットとカメラバックエンドのサポート追加
