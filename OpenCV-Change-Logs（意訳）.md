@@ -58,6 +58,14 @@ big thanks to all the participants!
 -----
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
+* A lot of improvements have been done in our dnn module (<https://github.com/opencv/opencv_contrib/tree/master/modules/dnn>):
+
+  * The module has been expanded (in particular, LSTM and many other layers have been added) and refactored to support OpenCL acceleration (which is temporarily disabled) (Vitaly Lyudvichenko)
+External BLAS implementations are detected and used to accelerate convolutions (Vitaly Lyudvichenko)
+  * Added semantic segmentation support + sample, see https://github.com/opencv/opencv_contrib/blob/master/modules/dnn/samples/fcn_semsegm.cpp (Vladimir Bystricky)
+  * Single Shot MultiBox Detector: added missing layers + sample, see https://github.com/opencv/opencv_contrib/blob/master/modules/dnn/samples/ssd_object_detection.cpp (Anna Petrovicheva)
+  * Added importer of TensorFlow models + sample; see https://github.com/opencv/opencv_contrib/blob/master/modules/dnn/samples/tf_inception.cpp (Alexander Rybnikov)
+
 -----
 ![](https://github.com/opencv/opencv/wiki/images/platforms.png)
 
