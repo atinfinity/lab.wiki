@@ -24,6 +24,12 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
 -----
 ![](https://github.com/opencv/opencv/wiki/images/platforms.png)
 
+* 最新のコンパイラ，OSでOpenCVをコンパイルして実行するための多くのアップデートもあります．
+  * Ubuntu 16.04 LTS，GCC 5.×. GCC 6.xもサポートしています
+  * OSX 10.11 – 10.12 with XCode 8.xもサポートしています（特にMatthew Self，Ryan Govostesらの協力により新しいAVFoundationに対応しています）
+  * Visual Studio 2015もサポートしています（VS 2017でも動作するはずです）
+  * Linux，Android上でのAArch64サポートも改善しています
+
 -----
 ![](https://github.com/opencv/opencv/wiki/images/intel.png)
 
