@@ -36,6 +36,11 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
 -----
 ![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
+* このリリースは以下の数のPRとバグ修正が含まれていることを特徴としています:
+  * OpenCV 3.1（opencv，opencv_contrib）から778 + 191 PRがマージされています
+  * 348のバグ修正と69の機能追加がopencvにマージされています
+  * 47のバグ修正と14の機能追加がopencv_contribにマージされています
+
 ### Contributors
 
 #### opencv
