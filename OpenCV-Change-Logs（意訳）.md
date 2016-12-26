@@ -1,4 +1,4 @@
-このページは<http://code.opencv.org/projects/opencv/wiki/ChangeLog>を個人的に意訳したページです．また，原文にある内容が全て含まれていない場合があります．
+このページは<https://github.com/opencv/opencv/wiki/ChangeLog>を個人的に意訳したページです．また，原文にある内容が全て含まれていない場合があります．
 
 - [OpenCV 3.2](#3.2)
 - [OpenCV 3.1](#3.1)
