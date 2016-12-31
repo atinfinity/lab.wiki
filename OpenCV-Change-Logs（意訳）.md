@@ -33,11 +33,11 @@ big thanks to all the participants!
 -----
 ![](https://github.com/opencv/opencv/wiki/images/thank_you.jpg)
 
-* There have been many contributions besides GSoC (big thanks to the authors, which names/nicknames are enclosed in parentheses):
+* GSoC関連で多くのコントリビューションがありました(big thanks to the authors, which names/nicknames are enclosed in parentheses):
 
   * GDCM libraryによるDICOMサポート(look4pritam), PAMフォーマットサポート (DmtKats)
   * Aravis SDKによるGigEカメラサポート(thanks to ArkadiuszRaj)
-  * Interactive camera calibration app, see https://github.com/opencv/opencv/tree/master/apps/interactive-calibration, and QR matrix decomposition (Vlad Sovrasov)
+  * インタラクティブなカメラキャリブレーションアプリケーションとQR分解．詳細は <https://github.com/opencv/opencv/tree/master/apps/interactive-calibration> を参照(Vlad Sovrasov)
   * Python経由のOpenCLアクセラレーション(Nikolay Polyarniy)
   * パフォーマンステストのためのInstrumentationフレームワーク(Pavel Vlasov)
   * テストに関する多くの改善(Maksim Shabunin, Alexander Alekhin and many other people)
@@ -58,7 +58,7 @@ big thanks to all the participants!
 -----
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
-* A lot of improvements have been done in our dnn module (<https://github.com/opencv/opencv_contrib/tree/master/modules/dnn>):
+* dnnモジュールに多くの改善が加えられました (<https://github.com/opencv/opencv_contrib/tree/master/modules/dnn>):
 
   * The module has been expanded (in particular, LSTM and many other layers have been added) and refactored to support OpenCL acceleration (which is temporarily disabled) (Vitaly Lyudvichenko)
 External BLAS implementations are detected and used to accelerate convolutions (Vitaly Lyudvichenko)
