@@ -35,8 +35,8 @@ big thanks to all the participants!
 
 * There have been many contributions besides GSoC (big thanks to the authors, which names/nicknames are enclosed in parentheses):
 
-  * DICOM support via GDCM library (look4pritam), PAM format support (DmtKats)
-  * Support GigE cameras via Aravis SDK (thanks to ArkadiuszRaj)
+  * GDCM libraryによるDICOMサポート(look4pritam), PAMフォーマットサポート (DmtKats)
+  * Aravis SDKによるGigEカメラサポート(thanks to ArkadiuszRaj)
   * Interactive camera calibration app, see https://github.com/opencv/opencv/tree/master/apps/interactive-calibration, and QR matrix decomposition (Vlad Sovrasov)
   * OpenCL accelerations exposed to Python (Nikolay Polyarniy)
   * Instrumentation framework for performance testing (Pavel Vlasov)
@@ -50,9 +50,9 @@ big thanks to all the participants!
   * BM3D noise reduction (Bartek Pawlik)
   * Fine Grained Saliency (Sebastian Montabone)
   * Position-Color-Texture signatures extractor (Gregor Kovalčík)
-  * Thinning algorithms (Steven Puttemans)
+  * 細線化アルゴリズム(Steven Puttemans)
   * Fast Line Detector (Jin Han Lee)
-  * Freetype2 support (@Kumataro)
+  * Freetype2サポート(@Kumataro)
   * etc.
 
 -----
