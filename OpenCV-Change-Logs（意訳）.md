@@ -20,15 +20,15 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
   * Alexander Bokov (Maksim Shabunin) – DIS optical flow (excellent dense optical flow algorithm that is both significantly better and significantly faster than Farneback’s algorithm – our baseline), and learning-based color constancy algorithms implementation (689, 708, 722, 736, 745, 747)
   * Tyan Vladimir (Antonella Cascitelli) – CNN based tracking algorithm (GOTURN) (718, 899)
   * Vladislav Samsonov (Ethan Rublee) – PCAFlow and Global Patch Collider algorithms implementation (710, 752)
-  * João Cartucho (Vincent Rabaud) – Multi-language OpenCV Tutorials in Python, C++ and Java (7041)
-  * Jiri Horner (Bo Li) – New camera model and parallel processing for stitching pipeline (6933)
-  * Vitaliy Lyudvichenko (Anatoly Baksheev) – Optimizations and improvements of dnn module (707, 750)
-  * Iric Wu (Vadim Pisarevsky) – Base64 and JSON support for file storage (6697, 6949, 7088). Use names like \`“myfilestorage.xml?base64”\` when writing file storage to store big chunks of numerical data in base64-encoded form.
-  * Edgar Riba (Manuele Tamburrano, Stefano Fabri) – tiny_dnn improvements and integration (720: pending)
+  * João Cartucho (Vincent Rabaud) – OpenCVチュートリアル（Python，C++，Java）(7041)
+  * Jiri Horner (Bo Li) – スティッチングパイプラインのための新しいカメラモデルと並列処理(6933)
+  * Vitaliy Lyudvichenko (Anatoly Baksheev) – dnnモジュールの改善および最適化(707, 750)
+  * Iric Wu (Vadim Pisarevsky) – ファイルストレージのためのBase64，JSONサポート(6697, 6949, 7088). Use names like \`“myfilestorage.xml?base64”\` when writing file storage to store big chunks of numerical data in base64-encoded form.
+  * Edgar Riba (Manuele Tamburrano, Stefano Fabri) – tiny_dnnの改善と統合(720: pending)
   * Yida Wang (Manuele Tamburrano, Stefano Fabri) – Quantization and semantic saliency detection with tiny_dnn
   * Anguelos Nicolaou (Lluis Gomez) – Word-spotting CNN based algorithm (761: pending)
 
-big thanks to all the participants!
+すべての参加者に感謝します！
 
 -----
 ![](https://github.com/opencv/opencv/wiki/images/thank_you.jpg)
