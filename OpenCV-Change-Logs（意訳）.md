@@ -47,7 +47,7 @@ big thanks to all the participants!
   * Paillou and Deriche Filter (Laurent Berger)
   * Bilateral texture filter (jhlee525)
   * BIF descriptor (Alexey Spizhevoy)
-  * BM3D noise reduction (Bartek Pawlik)
+  * BM3D ノイズ除去(Bartek Pawlik)
   * Fine Grained Saliency (Sebastian Montabone)
   * Position-Color-Texture signatures extractor (Gregor Kovalčík)
   * 細線化アルゴリズム(Steven Puttemans)
