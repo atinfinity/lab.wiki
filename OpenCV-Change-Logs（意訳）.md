@@ -18,7 +18,7 @@ OpenCV 3.xリリースシリーズ待望のアップデートです．今回も�
 * Results from 11 GSoC 2016 projects have been submitted to the library, 9 of them have been integrated already, 2 still pending (the numbers below are the id’s of the Pull Requests in opencv or opencv_contrib repository):
   * Ambroise Moreau (Delia Passalacqua) – sinusoidal patterns for structured light and phase unwrapping module (711)
   * Alexander Bokov (Maksim Shabunin) – DIS optical flow (excellent dense optical flow algorithm that is both significantly better and significantly faster than Farneback’s algorithm – our baseline), and learning-based color constancy algorithms implementation (689, 708, 722, 736, 745, 747)
-  * Tyan Vladimir (Antonella Cascitelli) – CNN based tracking algorithm (GOTURN) (718, 899)
+  * Tyan Vladimir (Antonella Cascitelli) – CNNベースのトラッキングアルゴリズム(GOTURN)(718, 899)
   * Vladislav Samsonov (Ethan Rublee) – PCAFlow and Global Patch Collider algorithms implementation (710, 752)
   * João Cartucho (Vincent Rabaud) – OpenCVチュートリアル（Python，C++，Java）(7041)
   * Jiri Horner (Bo Li) – スティッチングパイプラインのための新しいカメラモデルと並列処理(6933)
