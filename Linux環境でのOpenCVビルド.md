@@ -1,13 +1,13 @@
 Linux環境でのOpenCVビルド
 -----
 
-- [Ubuntu 15.04/OpenCV 3.0](#ubuntu15.04)
-- [Ubuntu 16.04/OpenCV 3.2](#ubuntu16.04)
+- [OpenCV 3.0, Ubuntu 15.04](#ubuntu15.04)
+- [OpenCV 3.2, Ubuntu 16.04](#ubuntu16.04)
 
 ---
 
 <a name="ubuntu15.04"></a>
-## Ubuntu 15.04
+## OpenCV 3.0, Ubuntu 15.04
 - [パッケージのインストール](#pkg_install_ubuntu1504)
 - [OpenCVのインストール](#opencv_install_ubuntu1504)
 - [動作確認](#checking_ubuntu1504)
@@ -116,7 +116,7 @@ int main(int argc, const char* argv[])
 > g++ test.cpp -I/usr/local/include/opencv2 -I/usr/local/include/opencv -L/usr/local/lib -lopencv_core -lopencv_imgcodecs -lopencv_highgui
 
 <a name="ubuntu16.04"></a>
-## Ubuntu 16.04
+## OpenCV 3.2, Ubuntu 16.04
 - [パッケージのインストール](#pkg_install_ubuntu1604)
 - [OpenCVのインストール](#opencv_install_ubuntu1604)
 - [動作確認](#checking_ubuntu1604)
