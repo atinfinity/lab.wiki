@@ -1,8 +1,8 @@
 Linux環境でのOpenCVビルド
 -----
 
-- [Ubuntu 15.04](#ubuntu15.04)
-- [Ubuntu 16.04](#ubuntu16.04)
+- [Ubuntu 15.04/OpenCV 3.0](#ubuntu15.04)
+- [Ubuntu 16.04/OpenCV 3.2](#ubuntu16.04)
 
 ---
 
