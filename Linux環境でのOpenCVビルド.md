@@ -8,11 +8,11 @@ Linux環境でのOpenCVビルド
 
 <a name="ubuntu15.04"></a>
 ## Ubuntu 15.04
-- [パッケージのインストール](#pkg_install)
-- [OpenCVのインストール](#opencv_install)
-- [動作確認](#checking)
+- [パッケージのインストール](#pkg_install_ubuntu1504)
+- [OpenCVのインストール](#opencv_install_ubuntu1504)
+- [動作確認](#checking_ubuntu1504)
 
-<a name="pkg_install"></a>
+<a name="pkg_install_ubuntu1504"></a>
 ### パッケージのインストール
 <code>apt-get</code>コマンドを用いて各種パッケージをインストールする
 
@@ -54,7 +54,7 @@ sudo apt-get -yV install python3-numpy python3-scipy python3-matplotlib
 
 ---
 
-<a name="opencv_install"></a>
+<a name="opencv_install_ubuntu1504"></a>
 ### OpenCVのインストール
 #### ソースの入手
 <https://github.com/opencv/opencv/releases/tag/3.0.0>からopencv-3.0.0.tar.gzを入手して展開する
@@ -82,7 +82,7 @@ sudo ldconfig
 
 ---
 
-<a name="checking"></a>
+<a name="checking_ubuntu1504"></a>
 ### 動作確認
 #### サンプルプログラム
 ```C++
