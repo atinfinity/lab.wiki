@@ -171,7 +171,7 @@ tar xfvz opencv-3.2.0.tar.gz
 ```
 
 #### CMakeの実行
-<https://gist.github.com/atinfinity/aa0d4efb98837abd39bb>を参考にCMakeを実行してMakefileを生成する
+<https://gist.github.com/atinfinity/0aea057af98dcf5a838da23becfdffbe>を参考にCMakeを実行してMakefileを生成する
 
 #### ビルド
 ```
