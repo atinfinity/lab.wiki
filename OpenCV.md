@@ -38,6 +38,7 @@ OpenCV
 - [[OpenCVビルド情報、CUDA情報取得]]
 - [[cv::parallel_for_を使ってみる]]
 - [[OpenCV 3.0でTickMeterを使う]]
+- [[OpenCVのAVX-512対応]]
 
 ## その他
 - [[OpenCV Advent Calendar 2015投稿記事]]
