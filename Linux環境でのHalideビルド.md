@@ -87,7 +87,8 @@ svn co https://llvm.org/svn/llvm-project/llvm/branches/release_39 llvm3.9
 svn co https://llvm.org/svn/llvm-project/cfe/branches/release_39 llvm3.9/tools/clang
 ```
 
-その後，CMakeを使ってビルドする．ただし，[公式のREADME.md](https://github.com/halide/Halide/tree/release_2016_10_25)では<code>-DLLVM_TARGETS_TO_BUILD="X86;ARM;NVPTX;AArch64;Mips;PowerPC"</code>となっているが，筆者の環境で不要なターゲットは除外している．
+その後，CMakeを使ってビルドする．
+ただし，[公式のREADME.md](https://github.com/halide/Halide/tree/release_2016_10_25)では<code>-DLLVM_TARGETS_TO_BUILD="X86;ARM;NVPTX;AArch64;Mips;PowerPC"</code>となっているが，筆者の環境で不要なターゲットは除外している．
 
 ```
 cd llvm3.9
@@ -97,7 +98,7 @@ cmake -DLLVM_ENABLE_TERMINFO=OFF -DLLVM_TARGETS_TO_BUILD="X86;NVPTX" -DLLVM_ENAB
 make -j8
 ```
 
-そして，以下の記述を.bashrcに追加する（<code><path to llvm></code>にはLLVMをインストールしたパスを設定のこと）．
+そして，以下の記述を.bashrcに追加する（<code>&lt;path to llvm&gt;</code>にはLLVMをインストールしたパスを設定のこと）．
 
 ```
 export LLVM_CONFIG=<path to llvm>/build/bin/llvm-config
