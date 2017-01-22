@@ -110,3 +110,22 @@ mkdir build
 cd build
 make -f ../Makefile
 ```
+
+### 動作確認
+#### サンプルコードのビルド
+公式サンプルコードである[lesson_01_basics.cpp](https://github.com/halide/Halide/blob/release_2016_10_25/tutorial/lesson_01_basics.cpp)を実行する．<br>ライブラリパス，インクルードパスは各々の環境に応じて設定のこと．
+
+```
+g++ lesson_01_basics.cpp -g -I ../Halide-release_2016_10_25/build/include -L ../Halide-release_2016_10_25/build/bin -lHalide -lpthread -ldl -o lesson_01_basics -std=c++11
+```
+
+また，CMakeを使ってビルドする場合は[Halideを使ったプログラムのCMakeサンプル](https://github.com/atinfinity/lab/wiki/Halide%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AECMake%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)を参考ください．
+
+#### サンプルプログラムの実行
+以下のコマンドでサンプルプログラム（lesson_01_basics）を実行する．
+
+```
+./lesson_01_basics
+```
+
+実行後，<code>Success!</code>という文字列が表示されていれば正常に実行できている．
