@@ -93,3 +93,20 @@ cd build
 cmake -DLLVM_ENABLE_TERMINFO=OFF -DLLVM_TARGETS_TO_BUILD="X86;NVPTX" -DLLVM_ENABLE_ASSERTIONS=ON -DCMAKE_BUILD_TYPE=Release ..
 make -j8
 ```
+
+```
+export LLVM_CONFIG=<path to llvm>/build/bin/llvm-config
+export CLANG=<path to llvm>/build/bin/clang
+```
+
+### Halideのビルド
+<https://github.com/halide/Halide/releases/tag/release_2016_10_25>からHalideのソース（Halide-release_2016_10_25.tar.gz）を入手する．<br>
+その後，以下のコマンドでHalideをビルドする．
+
+```
+tar xfvz Halide-release_2016_10_25.tar.gz
+cd Halide-release_2016_10_25
+mkdir build
+cd build
+make -f ../Makefile
+```
