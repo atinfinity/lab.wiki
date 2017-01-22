@@ -79,7 +79,7 @@ g++ lesson_01_basics.cpp -g -I ../Halide-release_2015_09_11/build/include -L ../
 ここではUbuntu 16.04で[Halide](http://halide-lang.org/)をビルドしてサンプルコードを実行するまでの手順をまとめる．
 
 ### Clang，LLVMのインストール
-HalideをビルドするにはClang，LLVMが必要であるため、ソースからビルドしてインストールする．
+HalideをビルドするにはClang，LLVMが必要であるため，ソースからビルドしてインストールする．
 そのため，まず公式svnよりLLVM 3.9のソースコードを取得する．
 
 ```
