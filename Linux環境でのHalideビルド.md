@@ -80,11 +80,14 @@ g++ lesson_01_basics.cpp -g -I ../Halide-release_2015_09_11/build/include -L ../
 
 ### Clang，LLVMのインストール
 HalideをビルドするにはClang，LLVMが必要であるため、ソースからビルドしてインストールする．
+そのため，まず公式svnよりLLVM 3.9のソースコードを取得する．
 
 ```
 svn co https://llvm.org/svn/llvm-project/llvm/branches/release_39 llvm3.9
 svn co https://llvm.org/svn/llvm-project/cfe/branches/release_39 llvm3.9/tools/clang
 ```
+
+その後，CMakeを使ってビルドする．ただし，[公式のREADME.md](https://github.com/halide/Halide/tree/release_2016_10_25)では<code>-DLLVM_TARGETS_TO_BUILD="X86;ARM;NVPTX;AArch64;Mips;PowerPC"</code>となっているが，筆者の環境で不要なターゲットは除外している．
 
 ```
 cd llvm3.9
@@ -93,6 +96,8 @@ cd build
 cmake -DLLVM_ENABLE_TERMINFO=OFF -DLLVM_TARGETS_TO_BUILD="X86;NVPTX" -DLLVM_ENABLE_ASSERTIONS=ON -DCMAKE_BUILD_TYPE=Release ..
 make -j8
 ```
+
+そして，以下の記述を.bashrcに追加する（<code><path to llvm></code>にはLLVMをインストールしたパスを設定のこと）．
 
 ```
 export LLVM_CONFIG=<path to llvm>/build/bin/llvm-config
@@ -119,7 +124,7 @@ make -f ../Makefile
 g++ lesson_01_basics.cpp -g -I ../Halide-release_2016_10_25/build/include -L ../Halide-release_2016_10_25/build/bin -lHalide -lpthread -ldl -o lesson_01_basics -std=c++11
 ```
 
-また，CMakeを使ってビルドする場合は[Halideを使ったプログラムのCMakeサンプル](https://github.com/atinfinity/lab/wiki/Halide%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AECMake%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)を参考ください．
+また，CMakeを使ってビルドする場合は[Halideを使ったプログラムのCMakeサンプル](https://github.com/atinfinity/lab/wiki/Halide%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AECMake%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB)を参考のこと．
 
 #### サンプルプログラムの実行
 以下のコマンドでサンプルプログラム（lesson_01_basics）を実行する．
