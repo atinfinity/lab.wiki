@@ -56,7 +56,7 @@ sudo ldconfig
 ```
 
 #### サンプルコードのビルド
-公式サンプルコードである[lesson_01_basics.cpp](https://github.com/halide/Halide/blob/master/tutorial/lesson_01_basics.cpp)を実行する．<br>ライブラリパス，インクルードパスは各々の環境に応じて設定のこと．
+公式サンプルコードである[lesson_01_basics.cpp](https://github.com/halide/Halide/blob/release_2015_09_11/tutorial/lesson_01_basics.cpp)を実行する．<br>ライブラリパス，インクルードパスは各々の環境に応じて設定のこと．
 
 ```
 g++ lesson_01_basics.cpp -g -I ../Halide-release_2015_09_11/build/include -L ../Halide-release_2015_09_11/build/bin -lHalide -lpthread -ldl -o lesson_01_basics -std=c++11
