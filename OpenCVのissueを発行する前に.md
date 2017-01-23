@@ -14,7 +14,7 @@ OpenCVを使っていく上で以下のような問題に直面することが�
   * masterブランチでも再現するか確認する
   * https://github.com/opencv/opencv/issues で同様の問題がないか探す
   * http://answers.opencv.org で同様の問題がないか探す
-1. issueを出すための情報収集<br>開発者が現象を再現させるために以下の情報を整理します
+1. issueを出すための情報収集<br>開発者が現象を再現させるために以下の情報を整理する
   * OpenCVバージョン
   * OS
   * コンパイラ
@@ -29,7 +29,9 @@ OpenCVを使っていく上で以下のような問題に直面することが�
   * masterブランチでも再現するか確認する
   * https://github.com/opencv/opencv/issues で同様の問題がないか探す
   * http://answers.opencv.org で同様の問題がないか探す
-1. issueを出すための情報収集<br>開発者が現象を再現させるために以下の情報を整理します
+1. 仕様通りに実装しているか確認する
+  * http://docs.opencv.org/ を読み，API仕様に則った使い方をしているか確認する
+1. issueを出すための情報収集<br>開発者が現象を再現させるために以下の情報を整理する
   * OpenCVバージョン
   * OS
   * コンパイラ
