@@ -40,4 +40,4 @@ OpenCVを使っていく上で以下のような問題に直面することが�
   * 現象を再現させるための情報（再現手順、再現コード、再現データ）
   * etc...
 1. issue発行
-  * 2. の情報をもとに https://github.com/opencv/opencv/issues にてissueを発行
+  * 3. の情報をもとに https://github.com/opencv/opencv/issues にてissueを発行
