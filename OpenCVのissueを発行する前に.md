@@ -37,6 +37,7 @@ OpenCVを使っていく上で以下のような問題に直面することが�
   * コンパイラ
   * エラーメッセージ
   * CMakeオプション（CMakeで生成された<code>CMakeCache.txt</code>を提出してもよい）
+  * <code>cv::getBuildInformation()</code>で表示されるメッセージ情報
   * 現象を再現させるための情報（再現手順、再現コード、再現データ）
   * etc...
 1. issue発行
