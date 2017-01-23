@@ -8,8 +8,8 @@ OpenCVのissueを出す前に
 ## ビルドできない
 1. 既知の問題かどうかを調べる
   * masterブランチでも再現するか確認する
-  * https://github.com/opencv/opencv/issues で探す
-  * http://answers.opencv.org で探す
+  * https://github.com/opencv/opencv/issues で同様の問題がないか探す
+  * http://answers.opencv.org で同様の問題がないか探す
 1. issueを出すための情報収集
   * OpenCVバージョン
   * OS
@@ -23,8 +23,8 @@ OpenCVのissueを出す前に
 ## 動作がおかしい
 1. 既知の問題かどうかを調べる
   * masterブランチでも再現するか確認する
-  * https://github.com/opencv/opencv/issues で探す
-  * http://answers.opencv.org で探す
+  * https://github.com/opencv/opencv/issues で同様の問題がないか探す
+  * http://answers.opencv.org で同様の問題がないか探す
 1. issueを出すための情報収集
   * OpenCVバージョン
   * OS
