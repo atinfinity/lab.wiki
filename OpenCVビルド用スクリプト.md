@@ -30,6 +30,7 @@ OpenCVビルド用スクリプト
 | 3.1 | VS2013 | Qt5有効 | [opencv3.1_build_vs2013_x64-with-qt5-without-cuda.bat](https://gist.github.com/atinfinity/b2476ff362b16057b94a) |
 | 3.1 | VS2013 | Qt5有効<br>CUDA有効 | [opencv3.1_build_vs2013_x64-with-qt5.bat](https://gist.github.com/atinfinity/69b76a5cab148fd1e2aa) |
 | 3.1 | VS2015 | | [opencv3.1_build_vs2015_x64.bat](https://gist.github.com/atinfinity/cf30cefc56b54476d76b) |
+| 3.2 | VS2015 | CUDA有効 | [opencv3.2_build_vs2015_x64-with-cuda.bat](https://gist.github.com/atinfinity/97f58b63683bac3fcb73da49b65a69ad) |
 
 <a name="linux"></a>
 # Linux
