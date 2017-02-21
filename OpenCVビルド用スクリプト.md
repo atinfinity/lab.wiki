@@ -54,6 +54,7 @@ OpenCVビルド用スクリプト
 |:--|:--|:--|
 | 3.1 | Ubuntu15.04 | [opencv3.1_build-ubuntu15.04.sh](https://gist.github.com/atinfinity/8d6a27b6a018e927ed0d) |
 | 3.1 | Ubuntu16.04 | [opencv3.1_build-ubuntu16.04.sh](https://gist.github.com/atinfinity/28bbaf5b656e7a2b4aecfdc86521fc51) |
+| 3.1 | Ubuntu16.04 | [opencv3.1_build-ubuntu16.04_with_cuda.sh](https://gist.github.com/atinfinity/1c7d9d66caaee6e2b17e7c20afe65ac6) |
 
 | OpenCV<br>バージョン | ディストリビューション | ビルド用スクリプト |
 |:--|:--|:--|
