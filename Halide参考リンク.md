@@ -19,3 +19,8 @@ Halide参考リンク
 ### ムービー
 - [Halide Talk](https://www.youtube.com/watch?v=3uiEyEKji0M)
 - [Halide CVPR tutorial](https://www.youtube.com/watch?v=WvzlaRpmtVk)
+
+### サンプルコード
+- <https://github.com/halide/SIGGRAPH2015>
+- <https://github.com/jrk/halide-gpu-perf>
+- <https://github.com/rokdukic/Halide-Template-Matching>
