@@ -133,14 +133,14 @@ sudo apt-get -yV install libeigen3-dev
 
 #### GUIフレームワーク関連
 ```
-sudo apt-get -yV install libgtk2.0-dev
-sudo apt-get -yV install libgtkglext1-dev
+sudo apt-get -yV install libgtk-3-dev
+sudo apt-get -yV install qt5-default
 sudo apt-get -yV install freeglut3-dev
+sudo apt-get -yV install libvtk6-qt-dev
 ```
 
 #### 並列処理関連
 ```
-sudo apt-get -yV install opencl-headers
 sudo apt-get -yV install libtbb-dev
 ```
 
@@ -153,6 +153,12 @@ sudo apt-get -yV install libtiff-dev
 sudo apt-get -yV install libopenexr-dev
 sudo apt-get -yV install libwebp-dev
 ```
+
+#### その他
+```
+sudo apt-get -yV install libhdf5-dev
+```
+
 #### Python関連
 ```
 sudo apt-get -yV install libpython3.5-dev
@@ -160,7 +166,7 @@ sudo apt-get -yV install python-numpy python-scipy python-matplotlib
 sudo apt-get -yV install python3-numpy python3-scipy python3-matplotlib
 ```
 
-#### その他
+#### 備考
 OpenCV 3.2から追加された<code>WITH_LAPACK</code>を有効し，LAPACK implementationとして[OpenBLAS](http://www.openblas.net/)を使う場合は以下のパッケージをインストールする必要があります（LAPACK implementationとして[Intel MKL](https://software.intel.com/en-us/intel-mkl)や[ATLAS](https://sourceforge.net/projects/math-atlas/)も利用できるようです）．
 
 ```
