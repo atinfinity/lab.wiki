@@ -31,15 +31,25 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
-前述のサンプルコードを実行した結果を以下に示します．
-この結果よりhighguiのバックエンドとしてGTK2、GTK3を使った場合でウィンドウ表示の振る舞いが違っていることがわかります．
+前述のサンプルコードを実行した結果を以下に示します．<br>
+この結果よりhighguiのバックエンドとしてGTK2，GTK3を使った場合でウィンドウ表示の振る舞いが違っていることがわかります．
 
 | ![GTK2](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk2.png "GTK2")| ![GTK3](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk3.png "GTK3")|
 |:--:|:--:|
 | GTK2 | GTK3 |
 
+## 調査
+なぜこのような差異が出るのかわからなかったので[modules/highgui/src/window_gtk.cpp](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L462-L469)の処理を読んだところ，GTK2とGTK3を使う場合でフラグを使ったウィンドウサイズのハンドリングが異なることがわかりました．
 
-## おわりに
+詳細は下記関数の実装を参照ください．
+
+- GTK2：[cvImageWidget_size_request](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L301)関数
+- GTK3: [cvImageWidget_get_preferred_width](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L252)関数，[cvImageWidget_get_preferred_height](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L276)関数 
+
+## OpenCVのバグなのか？
+[公式ドキュメント](http://docs.opencv.org/3.2.0/d7/dfc/group__highgui.html#gabf7d2c5625bc59ac130287f925557ac3)を読むと<code>WINDOW_NORMAL</code>は**「ユーザがリサイズ可能なウィンドウにする」**ということを規定しています．
+
+GTK2，GTK3どちらを使ったケースもウィンドウ表示の振る舞いは違うものの**「ユーザがリサイズ可能なウィンドウ」**となっているため，OpenCVの仕様には反していないように思えます．
 
 ## 備考
 筆者は以下の環境で動作確認しました．
