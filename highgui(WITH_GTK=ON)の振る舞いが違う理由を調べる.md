@@ -55,7 +55,7 @@ int main(int argc, const char* argv[])
 - GTK3版: [cvImageWidget_get_preferred_width](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L252)関数，[cvImageWidget_get_preferred_height](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L276)関数 
 
 ## OpenCVのバグなのか？
-[公式ドキュメント](http://docs.opencv.org/3.2.0/d7/dfc/group__highgui.html#gabf7d2c5625bc59ac130287f925557ac3)を読むと<code>WINDOW_NORMAL</code>フラグは**「ユーザがリサイズ可能なウィンドウにする」**ということを規定しています．GTK2，GTK3どちらを使ったケースもウィンドウ表示の振る舞いは違うものの**「ユーザがリサイズ可能なウィンドウ」**となっているため，OpenCVの仕様には反していないように思えます．
+[公式ドキュメント](http://docs.opencv.org/3.2.0/d7/dfc/group__highgui.html#gabf7d2c5625bc59ac130287f925557ac3)を読むと<code>WINDOW_NORMAL</code>フラグは**「ユーザがリサイズ可能なウィンドウにする」**ことを規定しています．そのため，GTK2，GTK3どちらを使ったケースもウィンドウ表示の振る舞いは違うものの**「ユーザがリサイズ可能なウィンドウ」**となっているため，OpenCVの仕様には反していないように思えます．
 
 とはいえ，フラグを使ったウィンドウサイズのハンドリングをGTK2，GTK3で変える必要性も見当たらないので，個人的には振る舞いを統一してほしい気もします．
 
