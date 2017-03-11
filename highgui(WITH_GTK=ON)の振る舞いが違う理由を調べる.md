@@ -31,5 +31,12 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
+前述のサンプルコードを実行した結果を以下に示します．
+この結果よりhighguiのバックエンドとしてGTK2、GTK3を使った場合でウィンドウ表示の振る舞いが違っていることがわかります．
+
+| ![GTK2](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk2.png "GTK2")| ![GTK3](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk3.png "GTK3")|
+|:--:|:--:|
+| GTK2 | GTK3 |
+
 
 ## おわりに
