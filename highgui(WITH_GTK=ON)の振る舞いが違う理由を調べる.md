@@ -31,8 +31,13 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
-前述のサンプルコードを実行した結果を以下に示します．<br>
-この結果よりhighguiのバックエンドとしてGTK2，GTK3を使った場合でウィンドウ表示の振る舞いが違っていることがわかります．
+前述のサンプルコードを実行した結果を以下に示します．
+
+| ![GTK2](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk2.png "GTK2")| ![GTK3](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk3.png "GTK3")|
+|:--:|:--:|
+| GTK2 | GTK3 |
+
+この結果よりhighguiのバックエンドとしてGTK2，GTK3を使った場合で以下の振る舞いの違いがあることがわかりました．
 
 - GTK2版
   - 320x240のウィンドウに合わせたウィンドウ表示
@@ -41,11 +46,7 @@ int main(int argc, const char* argv[])
   - 画像サイズに合わせたウィンドウ表示
   - ウィンドウはユーザがリサイズ可
 
-| ![GTK2](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk2.png "GTK2")| ![GTK3](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk3.png "GTK3")|
-|:--:|:--:|
-| GTK2 | GTK3 |
-
-## 調査
+## 調査結果
 なぜこのような差異が出るのかわからなかったので[modules/highgui/src/window_gtk.cpp](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L462-L469)の処理を読んだところ，GTK2とGTK3を使う場合でフラグを使ったウィンドウサイズのハンドリングが異なることがわかりました．
 
 詳細は下記関数の実装を参照ください．
