@@ -44,7 +44,7 @@ int main(int argc, const char* argv[])
 詳細は下記関数の実装を参照ください．
 
 - GTK2：[cvImageWidget_size_request](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L301)関数
-- GTK3: [cvImageWidget_get_preferred_width](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L252)関数，[cvImageWidget_get_preferred_height](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L276)関数 
+- GTK3：[cvImageWidget_get_preferred_width](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L252)関数，[cvImageWidget_get_preferred_height](https://github.com/opencv/opencv/blob/3.2.0/modules/highgui/src/window_gtk.cpp#L276)関数 
 
 ## OpenCVのバグなのか？
 [公式ドキュメント](http://docs.opencv.org/3.2.0/d7/dfc/group__highgui.html#gabf7d2c5625bc59ac130287f925557ac3)を読むと<code>WINDOW_NORMAL</code>は**「ユーザがリサイズ可能なウィンドウにする」**ということを規定しています．
