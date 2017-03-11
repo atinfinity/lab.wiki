@@ -40,3 +40,9 @@ int main(int argc, const char* argv[])
 
 
 ## おわりに
+
+## 備考
+筆者は以下の環境で動作確認しました．
+- [OpenCV 3.2.0](https://github.com/opencv/opencv/releases/tag/3.2.0)
+- Ubuntu 16.04 64bit
+- gcc 5.4.0
