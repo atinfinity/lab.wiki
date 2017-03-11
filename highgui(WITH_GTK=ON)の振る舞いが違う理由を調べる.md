@@ -34,8 +34,12 @@ int main(int argc, const char* argv[])
 前述のサンプルコードを実行した結果を以下に示します．<br>
 この結果よりhighguiのバックエンドとしてGTK2，GTK3を使った場合でウィンドウ表示の振る舞いが違っていることがわかります．
 
-- GTK2版: 320x240のウィンドウに合わせたウィンドウ表示 ※ウィンドウはユーザがリサイズ可
-- GTK3版: 画像サイズに合わせたウィンドウ表示 ※ウィンドウはユーザがリサイズ可
+- GTK2版
+  - 320x240のウィンドウに合わせたウィンドウ表示
+  - ウィンドウはユーザがリサイズ可
+- GTK3版
+  - 画像サイズに合わせたウィンドウ表示
+  - ウィンドウはユーザがリサイズ可
 
 | ![GTK2](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk2.png "GTK2")| ![GTK3](http://atinfinity.info/img/opencv/highgui_gtk/highgui_gtk3.png "GTK3")|
 |:--:|:--:|
