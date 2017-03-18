@@ -5,7 +5,7 @@ ARMプログラミング参考リンク
 - [ARM: Introduction to ARM](http://www.davespace.co.uk/arm/introduction-to-arm/index.html)
 - [ARMプロセッサの概要 | APS](http://www.aps-web.jp/academy/ca/)
 
-## プログラミング
+## コンパイラオプション
 - [ARM Options - Using the GNU Compiler Collection (GCC)](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html)
 
 ## 最適化
