@@ -49,6 +49,26 @@ sudo ldconfig
 // あとで書きます
 ```
 
+## CMakeLists.txtサンプル
+MAGMAを使ったプログラムのCMakeLists.txtの雛形は以下の通り．
+
+```cmake
+cmake_minimum_required(VERSION 2.8)
+project(magma_simple)
+
+find_package(CUDA REQUIRED)
+find_library(MAGMA_LIBRARY magma)
+set(MAGMA_INCLUDE_DIR /usr/local/include)
+file(GLOB SOURCES "*.cpp" "*.c" "*.h" "*.hpp")
+
+if(CUDA_FOUND)
+  add_executable(magma_simple ${SOURCES})
+  include_directories(${MAGMA_INCLUDE_DIR} ${CUDA_INCLUDE_DIRS})
+  target_link_libraries(magma_simple ${MAGMA_LIBRARY} ${CUDA_LIBRARIES} ${CUDA_cublas_LIBRARY})
+endif(CUDA_FOUND)
+
+```
+
 ## 備考
 筆者は以下の環境で動作確認した．
 
