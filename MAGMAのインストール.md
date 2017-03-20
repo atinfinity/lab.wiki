@@ -2,7 +2,7 @@ MAGMAのインストール
 -----
 
 ## はじめに
-[MAGMA](http://icl.cs.utk.edu/magma/)(**M**atrix **A**lgebra on **G**PU and **M**ulticore **A**rchitectures)はNVIDIA GPU向けの線形代数ライブラリである．ここではMAGMAのインストール手順について説明する．
+[MAGMA](http://icl.cs.utk.edu/magma/)(**M**atrix **A**lgebra on **G**PU and **M**ulticore **A**rchitectures)はNVIDIA GPU向けの線形代数ライブラリである．ここではMAGMAのインストール手順について説明する（以降の説明はCUDA ToolKitがインストール済であるものとして説明する）．
 
 ## MAGMAのインストール
 ### ソースコード入手
@@ -18,7 +18,7 @@ cd magma-2.2.0
 
 ### CMakeLists.txt変更
 必要に応じて筆者が作成した[パッチファイル](https://gist.github.com/atinfinity/dac779777ca872a9e2abdf1b1009a9a6)を適用する．
-このパッチファイルを適用することで以下の変更が加えられる．
+このパッチファイルを適用することで以下の変更が加えられる．必要に応じて変更のこと．
 
 * Pascalアーキテクチャ向けのビルド設定追加
 * MAGMAライブラリをshared libraryとして生成
@@ -28,7 +28,7 @@ cd magma-2.2.0
 [公式ドキュメント](http://icl.cs.utk.edu/projectsfiles/magma/doxygen/installing.html)にはMakefileを使ったインストール手順が書かれているが，ソースコード内にCMakeLists.txtも提供されているため，ここではCMakeを使ったインストール手順を述べる．
 
 筆者が作成した[ビルドスクリプト](https://gist.github.com/atinfinity/1bb7bad3ed8d5f7940548f1f44967441)を実行する．
-以下の設定となっているため，必要に応じて変更のこと．
+このビルドスクリプトは以下のビルド設定となっている．必要に応じて変更のこと．
 
 * Releaseビルド
 * Fortran無効
