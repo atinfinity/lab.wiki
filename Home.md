@@ -8,6 +8,9 @@ dandelion's laboratory
 - [[OpenVX]]
 - [[Halide]]
 
+### GPGPU
+- [[MAGMA]]
+
 ### AR
 - [[ArUco]]
 
