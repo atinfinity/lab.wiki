@@ -4,8 +4,6 @@ MAGMAのインストール
 ## はじめに
 [MAGMA](http://icl.cs.utk.edu/magma/)(**M**atrix **A**lgebra on **G**PU and **M**ulticore **A**rchitectures)はNVIDIA GPU向けの線形代数ライブラリである．ここではMAGMAのインストール手順について説明する．
 
-# 開発環境
-
 ## MAGMAのインストール
 ### ソースコード入手
 [ダウンロードページ](http://icl.cs.utk.edu/magma/software/view.html?id=251)からMAGMAのソースコード（magma-2.2.0.tar.gz）を入手する．
@@ -20,7 +18,7 @@ cd magma-2.2.0
 
 ### CMakeLists.txt変更
 必要に応じて筆者が作成した[パッチファイル](https://gist.github.com/atinfinity/dac779777ca872a9e2abdf1b1009a9a6)を適用する．
-このパッチファイルを適用することで以下のような変更が加えられる．
+このパッチファイルを適用することで以下の変更が加えられる．
 
 * Pascalアーキテクチャ向けのビルド設定追加
 * MAGMAライブラリをshared libraryとして生成
@@ -44,3 +42,18 @@ sudo ldconfig
 ```
 
 デフォルトだと<code>/usr/local/include</code>にヘッダファイル，<code>/usr/local/lib</code>以下にライブラリファイルがインストールされる．
+
+## サンプルコード
+
+```C++
+// あとで書きます
+```
+
+## 備考
+筆者は以下の環境で動作確認した．
+
+- Ubuntu 16.04 64bit
+- gcc 5.4.0
+- CUDA 8.0
+- [MAGMA 2.2.0](http://icl.cs.utk.edu/magma/software/view.html?id=251)
+- NVIDIA GTX 1060
