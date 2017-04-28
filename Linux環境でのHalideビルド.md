@@ -87,7 +87,7 @@ svn co https://llvm.org/svn/llvm-project/llvm/branches/release_39 llvm3.9
 svn co https://llvm.org/svn/llvm-project/cfe/branches/release_39 llvm3.9/tools/clang
 ```
 
-その後，CMakeを使ってビルドする．ただし，[公式のREADME.md](https://github.com/halide/Halide/tree/release_2016_10_25)では<code>-DLLVM_TARGETS_TO_BUILD="X86;ARM;NVPTX;AArch64;Mips;PowerPC"</code>となっているが，筆者の環境で不要なターゲットは除外している．
+その後，CMakeを使ってビルドする．ただし，[公式のREADME.md](https://github.com/halide/Halide/blob/release_2016_10_25/README.md)では<code>-DLLVM_TARGETS_TO_BUILD="X86;ARM;NVPTX;AArch64;Mips;PowerPC"</code>となっているが，筆者の環境で不要なターゲットは除外している．
 
 ```
 cd llvm3.9
