@@ -35,3 +35,4 @@ OpenCVプロパティシート
 |:--|:--|:--|
 | VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv320.props](https://gist.github.com/atinfinity/d2d880d7779448529960a685ce8ddc7c) |
 | VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv320_with_cuda.props](https://gist.github.com/atinfinity/5902eccb7f1b04ff42b08097f02da016) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv320_with_cuda_with_contrib.props](https://gist.github.com/atinfinity/a429102794f1bd7b1227fcd6bbcb247e) |
