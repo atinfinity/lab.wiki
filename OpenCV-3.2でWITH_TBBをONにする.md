@@ -42,7 +42,7 @@ CMakeでの変数設定例は以下の通りです．
 
 また，バッチファイルで実行する場合は[こちら](https://gist.github.com/atinfinity/ca7c6890bb231124a37a771a8d62fe06)をご参考ください．
 
-## TBB検出変更の背景
+## TBB検出方法変更の背景
 [Updated TBB search #7757](https://github.com/opencv/opencv/pull/7757)の変更内容を見るとわかりますが，以前はプラットフォームやTBBのバージョン毎にチェック処理が入っており複雑になっていました．このPRでは専用の変数を導入することでTBB検出処理の共通化を図ることが目的だと思われます．
 
 ## おわりに
