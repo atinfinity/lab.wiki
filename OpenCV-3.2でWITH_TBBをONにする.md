@@ -20,7 +20,6 @@ zipファイルを展開して適当な場所に置きます．以降は<code>C:
 
 ### 変数の設定（CMake）
 
-
 | 変数              | 意味                     |
 |:------------------|:-------------------------|
 | TBB_ENV_INCLUDE   | TBBのインクルードパス    |
@@ -34,6 +33,8 @@ zipファイルを展開して適当な場所に置きます．以降は<code>C:
 | TBB_ENV_INCLUDE   | C:/dev/tbb2017_20170226oss/include                        |
 | TBB_ENV_LIB       | C:/dev/tbb2017_20170226oss/lib/intel64/vc14/tbb.lib       |
 | TBB_ENV_LIB_DEBUG | C:/dev/tbb2017_20170226oss/lib/intel64/vc14/tbb_debug.lib |
+
+この指定を行い，<code>WITH_TBB</code>をONにしてCMakeを実行し，OpenCVをビルドします．
 
 ## おわりに
 ここではWindow環境かつOpenCV 3.2で<code>WITH_TBB</code>をONにする方法を紹介しました．
