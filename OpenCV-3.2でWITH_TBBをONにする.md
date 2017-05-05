@@ -1,4 +1,4 @@
-OpenCV 3.2でWITH_IPPをONにする
+OpenCV 3.2でWITH_TBBをONにする
 -----
 
 ## はじめに
