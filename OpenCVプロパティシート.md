@@ -11,28 +11,28 @@ OpenCVプロパティシート
 ## OpenCV 2.4.9
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
 |:--|:--|:--|
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv249.props](https://gist.github.com/atinfinity/1ed353ffbbe4f32976e7) |
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv249_with_cuda.props](https://gist.github.com/atinfinity/1e9f2f631bcb6bece474) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | OFF | [opencv249.props](https://gist.github.com/atinfinity/1ed353ffbbe4f32976e7) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | ON | [opencv249_with_cuda.props](https://gist.github.com/atinfinity/1e9f2f631bcb6bece474) |
 
 <a name="3.0"></a>
 ## OpenCV 3.0
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
 |:--|:--|:--|
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv300.props](https://gist.github.com/atinfinity/ec2fc0f36741193d5d0b) |
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv300_with_cuda.props](https://gist.github.com/atinfinity/d05ad87dbe66c0fb6682) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | OFF | [opencv300.props](https://gist.github.com/atinfinity/ec2fc0f36741193d5d0b) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | ON | [opencv300_with_cuda.props](https://gist.github.com/atinfinity/d05ad87dbe66c0fb6682) |
 
 <a name="3.1"></a>
 ## OpenCV 3.1
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
 |:--|:--|:--|
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv310.props](https://gist.github.com/atinfinity/530f525482272c2ab2f6) |
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv310_with_cuda.props](https://gist.github.com/atinfinity/0ecbbe3eaf90745e641f) |
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv310_with_cuda_with_contrib.props](https://gist.github.com/atinfinity/89a864d04c1d371f4fec) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | OFF | [opencv310.props](https://gist.github.com/atinfinity/530f525482272c2ab2f6) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | ON | [opencv310_with_cuda.props](https://gist.github.com/atinfinity/0ecbbe3eaf90745e641f) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | ON | [opencv310_with_cuda_with_contrib.props](https://gist.github.com/atinfinity/89a864d04c1d371f4fec) |
 
 <a name="3.2"></a>
 ## OpenCV 3.2
 | Visual Studioバージョン | WITH_CUDA | プロパティシート |
 |:--|:--|:--|
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 無効 | [opencv320.props](https://gist.github.com/atinfinity/d2d880d7779448529960a685ce8ddc7c) |
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv320_with_cuda.props](https://gist.github.com/atinfinity/5902eccb7f1b04ff42b08097f02da016) |
-| VS2010/VS2012/<br>VS2013/VS2015共通 | 有効 | [opencv320_with_cuda_with_contrib.props](https://gist.github.com/atinfinity/a429102794f1bd7b1227fcd6bbcb247e) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | OFF | [opencv320.props](https://gist.github.com/atinfinity/d2d880d7779448529960a685ce8ddc7c) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | ON | [opencv320_with_cuda.props](https://gist.github.com/atinfinity/5902eccb7f1b04ff42b08097f02da016) |
+| VS2010/VS2012/<br>VS2013/VS2015共通 | ON | [opencv320_with_cuda_with_contrib.props](https://gist.github.com/atinfinity/a429102794f1bd7b1227fcd6bbcb247e) |
