@@ -46,3 +46,9 @@ zipファイルを展開して適当な場所に置きます．<br>
 
 ## おわりに
 ここではWindow環境かつOpenCV 3.2で<code>WITH_TBB</code>をONにする方法を紹介しました．
+
+## 備考
+筆者は以下の環境で動作確認しました．
+- [OpenCV 3.2.0](https://github.com/opencv/opencv/releases/tag/3.2.0)
+- Windows 10 Pro(64bit)
+- Visual Studio 2015 Professional
