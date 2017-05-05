@@ -4,7 +4,7 @@ OpenCV 3.2でWITH_TBBをONにする
 ## はじめに
 OpenCV 3.1まではWindow環境でCMakeを使ってOpenCVをビルドする際に
 
-* 環境変数<code>TBB_INCLUDE_DIR</code>にTBBのインクルードパスを設定する
+* 変数<code>TBB_INCLUDE_DIR</code>にTBBのインクルードパスを設定する
 * <code>WITH_TBB</code>をONにする
 
 ことでTBB実装が有効になっていました・・・が，[Updated TBB search #7757](https://github.com/opencv/opencv/pull/7757)の変更の影響でこの方法ではTBBが検出できなくなってしまいました．
