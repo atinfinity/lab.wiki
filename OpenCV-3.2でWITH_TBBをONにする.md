@@ -18,5 +18,22 @@ Window環境において，OpenCV 3.1まではCMakeでビルドする際に
 ### ライブラリの配置
 zipファイルを展開して適当な場所に置きます．以降は<code>C:\dev</code>以下に置いたものとして説明を行います．
 
+### 変数の設定（CMake）
+
+
+| 変数              | 意味                     |
+|:------------------|:-------------------------|
+| TBB_ENV_INCLUDE   | TBBのインクルードパス    |
+| TBB_ENV_LIB       | TBBのライブラリ(release) |
+| TBB_ENV_LIB_DEBUG | TBBのライブラリ(debug)   |
+
+設定例は以下の通りです．
+
+| 変数              | 設定例                                                    |
+|:------------------|:----------------------------------------------------------|
+| TBB_ENV_INCLUDE   | C:/dev/tbb2017_20170226oss/include                        |
+| TBB_ENV_LIB       | C:/dev/tbb2017_20170226oss/lib/intel64/vc14/tbb.lib       |
+| TBB_ENV_LIB_DEBUG | C:/dev/tbb2017_20170226oss/lib/intel64/vc14/tbb_debug.lib |
+
 ## おわりに
 ここではWindow環境かつOpenCV 3.2で<code>WITH_TBB</code>をONにする方法を紹介しました．
