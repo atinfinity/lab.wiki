@@ -2,7 +2,7 @@ OpenCV 3.2でWITH_TBBをONにする
 -----
 
 ## はじめに
-Window環境において，OpenCV 3.1まではCMakeでビルドする際に
+OpenCV 3.1まではWindow環境でCMakeを使ってOpenCVをビルドする際に
 
 * 環境変数<code>TBB_INCLUDE_DIR</code>にTBBのインクルードパスを設定する
 * <code>WITH_TBB</code>をONにする
