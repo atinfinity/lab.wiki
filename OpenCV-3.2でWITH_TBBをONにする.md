@@ -7,16 +7,18 @@ Window環境において，OpenCV 3.1まではCMakeでビルドする際に
 * 環境変数<code>TBB_INCLUDE_DIR</code>にTBBのインクルードパスを設定する
 * <code>WITH_TBB</code>をONにする
 
-ことでTBBを検出して，TBB実装が有効になっていました・・・が[Updated TBB search #7757](https://github.com/opencv/opencv/pull/7757)の変更の影響でこの方法ではTBBが検出できなくなってしまいました．
+ことでTBB実装が有効になっていました・・・が[Updated TBB search #7757](https://github.com/opencv/opencv/pull/7757)の変更の影響でこの方法ではTBBが検出できなくなってしまいました．
 
 ここではWindow環境かつOpenCV 3.2で<code>WITH_TBB</code>をONにする方法を紹介します．
 
 ## 手順
 ### TBBの入手
-[リリースページ](https://github.com/01org/tbb/releases)からWindows向けのライブラリを入手します．以降はtbb2017_20170226oss_win.zipをダウンロードしたものとして説明を行います．
+[リリースページ](https://github.com/01org/tbb/releases)からWindows向けのライブラリを入手します．<br>
+以降はtbb2017_20170226oss_win.zipをダウンロードしたものとして説明を行います．
 
 ### ライブラリの配置
-zipファイルを展開して適当な場所に置きます．以降は<code>C:\dev</code>以下に置いたものとして説明を行います．
+zipファイルを展開して適当な場所に置きます．<br>
+以降は<code>C:\dev</code>以下に置いたものとして説明を行います．
 
 ### 変数の設定（CMake）
 
@@ -38,6 +40,9 @@ zipファイルを展開して適当な場所に置きます．以降は<code>C:
 ※ここではVS2015用（vc14）かつ64bit（intel64）のライブラリを参照しています．必要に応じて変更ください．
 
 また，バッチファイルで実行する場合は[こちら](https://gist.github.com/atinfinity/ca7c6890bb231124a37a771a8d62fe06)をご参考ください．
+
+## TBB検出変更の背景
+[Updated TBB search #7757](https://github.com/opencv/opencv/pull/7757)の変更内容を見るとわかりますが，以前はプラットフォームやTBBのバージョン毎にチェック処理が入っており複雑になっていました．このPRでは専用の変数を導入することでTBB検出処理の共通化を図ることが目的だと思われます．
 
 ## おわりに
 ここではWindow環境かつOpenCV 3.2で<code>WITH_TBB</code>をONにする方法を紹介しました．
