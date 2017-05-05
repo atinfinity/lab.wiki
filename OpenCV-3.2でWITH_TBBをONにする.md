@@ -37,5 +37,7 @@ zipファイルを展開して適当な場所に置きます．以降は<code>C:
 この指定を行い，<code>WITH_TBB</code>をONにしてCMakeを実行し，OpenCVをビルドします．
 ※ここではVS2015用（vc14）かつ64bit（intel64）のライブラリを参照しています．必要に応じて変更ください．
 
+また，バッチファイルで実行する場合は[こちら](https://gist.github.com/atinfinity/ca7c6890bb231124a37a771a8d62fe06)をご参考ください．
+
 ## おわりに
 ここではWindow環境かつOpenCV 3.2で<code>WITH_TBB</code>をONにする方法を紹介しました．
