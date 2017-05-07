@@ -17,11 +17,11 @@ int main(int argc, const char* argv[])
     // マーカー生成
     int marker_id   = 0;
     int side_pixels = 200;
-    cv::Mat markerImage;
-    cv::aruco::drawMarker(dictionary, marker_id, side_pixels, markerImage);
+    cv::Mat marker_image;
+    cv::aruco::drawMarker(dictionary, marker_id, side_pixels, marker_image);
 
     // 生成したマーカーを表示
-    cv::imshow("markerImage", markerImage);
+    cv::imshow("marker_image", marker_image);
     cv::waitKey(0);
 
     return 0;
