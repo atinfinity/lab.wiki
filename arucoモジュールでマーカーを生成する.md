@@ -28,6 +28,9 @@ int main(int argc, const char* argv[])
 }
 ```
 
+## 実行結果
+![markerImage](http://atinfinity.info/img/opencv/markerImage.png "markerImage")
+
 ## おわりに
 
 ## 備考
