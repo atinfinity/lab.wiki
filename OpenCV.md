@@ -42,6 +42,7 @@ OpenCV
 - [[OpenCVのAVX-512対応]]
 - [[OpenCVのissueを発行する前に]]
 - [[highgui(WITH_GTK=ON)の振る舞いが違う理由を調べる]]
+- [[arucoモジュールを使ってみる]]
 
 ## その他
 - [[OpenCV Advent Calendar 2015投稿記事]]
