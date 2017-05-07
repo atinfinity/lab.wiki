@@ -29,7 +29,7 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
-![markerImage](http://atinfinity.info/img/opencv/markerImage.png "markerImage")
+![marker_image](http://atinfinity.info/img/opencv/markerImage.png "marker_image")
 
 ## おわりに
 
