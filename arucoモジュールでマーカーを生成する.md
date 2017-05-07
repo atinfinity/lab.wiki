@@ -20,7 +20,7 @@ int main(int argc, const char* argv[])
     cv::Mat markerImage;
     cv::aruco::drawMarker(dictionary, marker_id, side_pixels, markerImage);
 
-    // 生成したマーカー表示
+    // 生成したマーカーを表示
     cv::imshow("markerImage", markerImage);
     cv::waitKey(0);
 
