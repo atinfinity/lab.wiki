@@ -2,7 +2,7 @@ arucoモジュールでマーカーを生成する
 -----
 ## はじめに
 OpenCVのarucoモジュールはマーカーを生成する機能を提供しています．<br>
-ここではサンプルコードを交えながらマーカー生成機能を紹介します．
+ここではサンプルコードを交えながらマーカー生成機能の使い方を紹介します．
 
 ## APIの説明
 * cv::aruco::getPredefinedDictionary：定義済みの辞書を取得する関数
@@ -46,7 +46,7 @@ int main(int argc, const char* argv[])
 ![marker_image](http://atinfinity.info/img/opencv/markerImage.png "marker_image")
 
 ## おわりに
-ここではOpenCVのarucoモジュールで提供されているマーカー生成機能を紹介しました．
+ここではOpenCVのarucoモジュールで提供されているマーカー生成機能の使い方を紹介しました．
 
 ## 備考
 筆者は以下の環境で動作確認しました．
