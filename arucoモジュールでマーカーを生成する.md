@@ -8,6 +8,10 @@ arucoモジュールでマーカーを生成する
   * <code>cv::aruco::DICT_6X6_250</code>は6x6 bitで250通りのパターンがあることを示している
   * <code>cv::aruco::DICT_ARUCO_ORIGINAL</code>は本家ArUcoのマーカー．5x5 bitで1024通りのパターンがあることを示している
 * cv::aruco::drawMarker：マーカー画像を生成する関数
+  * 第一引数：cv::Ptr<cv::aruco::Dictionary>型の変数
+  * 第二引数：マーカーID
+  * 第三引数：マーカー画像のサイズ
+  * 第四引数：マーカー画像を格納する変数
 
 ## サンプルコード
 ```C++
