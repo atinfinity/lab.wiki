@@ -48,6 +48,11 @@ int main(int argc, const char* argv[])
 ## おわりに
 ここではOpenCVのarucoモジュールで提供されているマーカー生成機能の使い方を紹介しました．
 
+## 参考URL
+* <http://docs.opencv.org/3.2.0/d9/d6a/group__aruco.html>
+* <http://docs.opencv.org/3.2.0/d5/dae/tutorial_aruco_detection.html>
+* <https://github.com/opencv/opencv_contrib/blob/3.2.0/modules/aruco/samples/create_marker.cpp>
+
 ## 備考
 筆者は以下の環境で動作確認しました．
 - [OpenCV 3.2.0](https://github.com/opencv/opencv/releases/tag/3.2.0)
