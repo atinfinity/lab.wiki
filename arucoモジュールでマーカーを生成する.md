@@ -2,6 +2,13 @@ arucoモジュールでマーカーを生成する
 -----
 ## はじめに
 
+## APIの説明
+* cv::aruco::getPredefinedDictionary：定義済みの辞書を取得する関数
+  * 定義済みの辞書名は[こちら](http://docs.opencv.org/3.2.0/d9/d6a/group__aruco.html#gac84398a9ed9dd01306592dd616c2c975)を参照のこと
+  * <code>cv::aruco::DICT_6X6_250</code>は6x6 bitで250通りのパターンがあることを示している
+  * <code>cv::aruco::DICT_ARUCO_ORIGINAL</code>は本家ArUcoのマーカー．5x5 bitで1024通りのパターンがあることを示している
+* cv::aruco::drawMarker：マーカー画像を生成する関数
+
 ## サンプルコード
 ```C++
 #include <opencv2/core.hpp>
