@@ -29,8 +29,8 @@ int main(int argc, const char* argv[])
     cv::Ptr<cv::aruco::Dictionary> dictionary = cv::aruco::getPredefinedDictionary(dictionary_name);
 
     // マーカー画像生成
-    int marker_id   = 0;
-    int side_pixels = 200;
+    const int marker_id   = 0;
+    const int side_pixels = 200;
     cv::Mat marker_image;
     cv::aruco::drawMarker(dictionary, marker_id, side_pixels, marker_image);
 
