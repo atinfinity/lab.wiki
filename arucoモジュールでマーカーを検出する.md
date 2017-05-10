@@ -6,6 +6,11 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
 
 ## APIの説明
 * cv::aruco::detectMarkers：マーカーを検出する関数
+  * 第一引数：検出対象の画像
+  * 第二引数：cv::Ptrcv::aruco::Dictionary型の変数
+  * 第三引数：検出したマーカーのコーナー
+  * 第四引数：検出したマーカーのID
+
 * cv::aruco::drawDetectedMarkers：検出したマーカーを描画する関数
 
 ## サンプルコード
@@ -25,13 +30,13 @@ int main(int argc, const char* argv[])
 
     // マーカーの検出
     std::vector<int> marker_ids;
-    std::vector<std::vector<cv::Point2f>> marker_corners, rejected_candidates;
+    std::vector<std::vector<cv::Point2f>> marker_corners;
     cv::Ptr<cv::aruco::DetectorParameters> parameters = cv::aruco::DetectorParameters::create();
-    cv::aruco::detectMarkers(image, dictionary, marker_corners, marker_ids, parameters, rejected_candidates);
+    cv::aruco::detectMarkers(image, dictionary, marker_corners, marker_ids, parameters);
 
     // 検出したマーカーの描画
     cv::aruco::drawDetectedMarkers(image, marker_corners, marker_ids);
-    cv::imshow("image", image);
+    cv::imshow("marker_detection", image);
     cv::waitKey(0);
 
     return 0;
