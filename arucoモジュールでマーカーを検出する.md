@@ -55,7 +55,13 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
-以下に入力画像と検出結果を示します．検出結果から検出したマーカーの領域が緑色の線で囲まれており，マーカーのIDが0であることがわかります．
+以下に入力画像と検出結果を示します．この検出結果から
+
+- 検出したマーカーの領域が緑色の線で囲まれている
+- 検出したマーカーの原点に赤色の矩形が描画されている
+- 検出したマーカーのID（この例ではid=0）が描画されている
+
+ことがわかります．
 
 | ![marker_detection_input](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_input.png "marker_detection_input") | ![marker_detection_output](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_output.png "marker_detection_output") |
 |:------------:|:------------:|
