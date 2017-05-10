@@ -43,7 +43,7 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
-![marker_image](http://atinfinity.info/img/opencv/markerImage.png "marker_image")
+![marker_image](http://atinfinity.info/img/opencv/aruco_sample/markerImage.png "marker_image")
 
 ## おわりに
 ここではOpenCVのarucoモジュールで提供されているマーカー生成機能の使い方を紹介しました．
