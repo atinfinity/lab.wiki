@@ -24,10 +24,16 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
 #include <opencv2/aruco.hpp>
 #include <opencv2/imgcodecs.hpp>
 #include <opencv2/highgui.hpp>
+#include <iostream>
 
 int main(int argc, const char* argv[])
 {
     cv::Mat image = cv::imread("marker_detection_input.png", cv::IMREAD_UNCHANGED);
+    if (image.empty())
+    {
+        std::cerr << "Failed to open image file." << std::endl;
+        return -1;
+    }
 
     // dictionary生成
     const cv::aruco::PREDEFINED_DICTIONARY_NAME dictionary_name = cv::aruco::DICT_4X4_50;
