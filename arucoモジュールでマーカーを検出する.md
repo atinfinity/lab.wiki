@@ -5,6 +5,8 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
 ここではサンプルコードを交えながらマーカー検出機能の使い方を紹介します．
 
 ## APIの説明
+* cv::aruco::detectMarkers：マーカーを検出する関数
+* cv::aruco::drawDetectedMarkers：検出したマーカーを描画する関数
 
 ## サンプルコード
 ```C++
