@@ -17,7 +17,7 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
 
 int main(int argc, const char* argv[])
 {
-    cv::Mat image = cv::imread("image.png", cv::IMREAD_UNCHANGED);
+    cv::Mat image = cv::imread("marker_detection_input.png", cv::IMREAD_UNCHANGED);
 
     // dictionary生成
     const cv::aruco::PREDEFINED_DICTIONARY_NAME dictionary_name = cv::aruco::DICT_4X4_50;
@@ -39,13 +39,9 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
-| ![marker_detection_input](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_input.png "marker_detection_input") |
-|:------------:|
-| 入力画像 |
-
-| ![marker_detection_output](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_output.png "marker_detection_output") |
-|:------------:|
-| 検出結果 |
+| ![marker_detection_input](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_input.png "marker_detection_input") | ![marker_detection_output](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_output.png "marker_detection_output") |
+|:------------:|:------------:|
+| 入力画像 | 検出結果 |
 
 ## おわりに
 ここではOpenCVのarucoモジュールで提供されているマーカー検出機能の使い方を紹介しました．
