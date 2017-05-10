@@ -39,6 +39,9 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
+![marker_detection_input](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_input.png "marker_detection_input")
+
+![marker_detection_output](http://atinfinity.info/img/opencv/aruco_sample/marker_detection_output.png "marker_detection_output")
 
 ## おわりに
 ここではOpenCVのarucoモジュールで提供されているマーカー検出機能の使い方を紹介しました．
