@@ -10,6 +10,7 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
   * 第二引数：cv::Ptrcv::aruco::Dictionary型の変数
   * 第三引数：検出したマーカーのコーナー
   * 第四引数：検出したマーカーのID
+  * 第五引数：cv::Ptr<cv::aruco::DetectorParameters>型の変数
 
 * cv::aruco::drawDetectedMarkers：検出したマーカーを描画する関数
 
