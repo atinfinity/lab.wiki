@@ -8,6 +8,7 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
 * cv::aruco::detectMarkers：マーカーを検出する関数
   * 第一引数：検出対象の画像
   * 第二引数：cv::Ptrcv::aruco::Dictionary型の変数
+    * ※検出したいマーカーと同じDictionaryを指定する必要がある（サンプルコードでは<code>cv::aruco::DICT_4X4_50</code>を指定）
   * 第三引数：検出したマーカーのコーナーを格納する変数
   * 第四引数：検出したマーカーのIDを格納する変数
   * 第五引数：cv::Ptr<cv::aruco::DetectorParameters>型の変数
@@ -59,6 +60,7 @@ int main(int argc, const char* argv[])
 * <http://docs.opencv.org/3.2.0/d9/d6a/group__aruco.html>
 * <http://docs.opencv.org/3.2.0/d5/dae/tutorial_aruco_detection.html>
 * <https://github.com/opencv/opencv_contrib/blob/3.2.0/modules/aruco/samples/detect_markers.cpp>
+* [開発メモ その59 OpenCV 3.2 with ContribモジュールでArUcoを使用する – A certain engineer "COMPLEX"](https://taktak.jp/wordpress/2017/05/04/%E9%96%8B%E7%99%BA%E3%83%A1%E3%83%A2-%E3%81%9D%E3%81%AE59-opencv-3-2-with-contrib%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%81%A7aruco%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B/)
 
 ## 備考
 筆者は以下の環境で動作確認しました．
