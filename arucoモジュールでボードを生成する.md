@@ -50,6 +50,9 @@ int main(int argc, const char* argv[])
 ここではOpenCVのarucoモジュールで提供されているボード生成機能の使い方を紹介しました．
 
 ## 参考URL
+- <http://docs.opencv.org/3.2.0/de/d05/classcv_1_1aruco_1_1GridBoard.html>
+- <http://docs.opencv.org/3.2.0/db/da9/tutorial_aruco_board_detection.html>
+- <https://github.com/opencv/opencv_contrib/blob/3.2.0/modules/aruco/samples/create_board.cpp>
 
 ## 備考
 筆者は以下の環境で動作確認しました．
