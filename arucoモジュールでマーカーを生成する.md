@@ -5,12 +5,12 @@ OpenCVのarucoモジュールはマーカーを生成する機能を提供して
 ここではサンプルコードを交えながらマーカー生成機能の使い方を紹介します．
 
 ## APIの説明
-* cv::aruco::getPredefinedDictionary：定義済みの辞書を取得する関数
+* <code>cv::aruco::getPredefinedDictionary</code>：定義済みの辞書を取得する関数
   * 第一引数：定義済みの辞書名
     * 定義済みの辞書名は[こちら](http://docs.opencv.org/3.2.0/d9/d6a/group__aruco.html#gac84398a9ed9dd01306592dd616c2c975)を参照のこと
     * <code>cv::aruco::DICT_6X6_250</code>は6x6 bitのマーカーで250通りのパターンがあることを示している
     * <code>cv::aruco::DICT_ARUCO_ORIGINAL</code>は本家ArUcoのマーカー．5x5 bitのマーカーで1024通りのパターンがあることを示している
-* cv::aruco::drawMarker：マーカー画像を生成する関数
+* <code>cv::aruco::drawMarker</code>：マーカー画像を生成する関数
   * 第一引数：cv::Ptr<cv::aruco::Dictionary>型の変数
   * 第二引数：マーカーID
   * 第三引数：マーカー画像のサイズ
