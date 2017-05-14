@@ -8,7 +8,7 @@ OpenCVのarucoモジュールはボードを生成する機能を提供してい
 * <code>cv::aruco::GridBoard::create</code>：GridBoardオブジェクトを生成する関数
   * 第一引数：x方向に配置するマーカー数
   * 第二引数：y方向に配置するマーカー数
-  * 第三引数：マーカー画像のサイズ（ピクセル単位）
+  * 第三引数：マーカーのサイズ（ピクセル単位）
   * 第四引数：マーカー間の間隔（ピクセル単位）
   * 第五引数：定義済みの辞書名
 
@@ -25,10 +25,10 @@ OpenCVのarucoモジュールはボードを生成する機能を提供してい
 
 int main(int argc, const char* argv[])
 {
-    const int markers_x         = 3;
-    const int markers_y         = 2;
-    const int marker_length     = 100;
-    const int marker_separation = 20;
+    const int markers_x         = 3; // x方向に配置するマーカー数
+    const int markers_y         = 2; // y方向に配置するマーカー数
+    const int marker_length     = 100; // マーカーのサイズ
+    const int marker_separation = 20; // マーカー間の間隔
 
     // dictionary生成
     const cv::aruco::PREDEFINED_DICTIONARY_NAME dictionary_name = cv::aruco::DICT_4X4_50;
