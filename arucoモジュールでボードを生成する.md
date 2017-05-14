@@ -6,7 +6,16 @@ OpenCVのarucoモジュールはボードを生成する機能を提供してい
 
 ## APIの説明
 * cv::aruco::GridBoard::create
+  * 第一引数：x方向に配置するマーカー数
+  * 第二引数：y方向に配置するマーカー数
+  * 第三引数：マーカー画像のサイズ（ピクセル単位）
+  * 第四引数：マーカー間の間隔（ピクセル単位）
+  * 第五引数：定義済みの辞書名
+
 * cv::aruco::GridBoard::draw
+  * 第一引数：ボード画像のサイズ
+  * 第二引数：マーカー画像を格納する変数
+  * 第三引数：ボード画像の余白サイズ（ピクセル単位）
 
 ## サンプルコード
 ```C++
@@ -44,6 +53,10 @@ int main(int argc, const char* argv[])
     return 0;
 }
 ```
+
+下図に<code>marker_separation</code>と<code>margins</code>の関係を示します．
+
+![grid_board_param](http://atinfinity.info/img/opencv/aruco_sample/grid_board_param.png "grid_board_param")
 
 ## 実行結果
 ![grid_board](http://atinfinity.info/img/opencv/aruco_sample/grid_board.png "grid_board")
