@@ -5,6 +5,8 @@ OpenCVのarucoモジュールはボードを生成する機能を提供してい
 ここではサンプルコードを交えながらボード生成機能の使い方を紹介します．
 
 ## APIの説明
+* cv::aruco::GridBoard::create
+* cv::aruco::GridBoard::draw
 
 ## サンプルコード
 ```C++
