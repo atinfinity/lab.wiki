@@ -25,10 +25,10 @@ OpenCVのarucoモジュールはボードを生成する機能を提供してい
 
 int main(int argc, const char* argv[])
 {
-    const int markers_x         = 3; // x方向に配置するマーカー数
-    const int markers_y         = 2; // y方向に配置するマーカー数
+    const int markers_x         = 3;   // x方向に配置するマーカー数
+    const int markers_y         = 2;   // y方向に配置するマーカー数
     const int marker_length     = 100; // マーカーのサイズ
-    const int marker_separation = 20; // マーカー間の間隔
+    const int marker_separation = 20;  // マーカー間の間隔
 
     // dictionary生成
     const cv::aruco::PREDEFINED_DICTIONARY_NAME dictionary_name = cv::aruco::DICT_4X4_50;
