@@ -44,7 +44,7 @@ int main(int argc, const char* argv[])
 ```
 
 ## 実行結果
-![aruco_grid_board](http://atinfinity.info/img/opencv/aruco_sample/aruco_grid_board.png "aruco_grid_board")
+
 
 ## おわりに
 ここではOpenCVのarucoモジュールで提供されているボード生成機能の使い方を紹介しました．
