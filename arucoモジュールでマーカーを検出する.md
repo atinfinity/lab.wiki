@@ -5,7 +5,7 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
 ここではサンプルコードを交えながらマーカー検出機能の使い方を紹介します．
 
 ## APIの説明
-* cv::aruco::detectMarkers：マーカーを検出する関数
+* <code>cv::aruco::detectMarkers</code>：マーカーを検出する関数
   * 第一引数：検出対象の画像
   * 第二引数：cv::Ptrcv::aruco::Dictionary型の変数
     * 検出したいマーカーと同じDictionaryを指定する必要がある点に注意が必要です（サンプルコードでは<code>cv::aruco::DICT_4X4_50</code>を指定）
@@ -13,7 +13,7 @@ OpenCVのarucoモジュールはマーカーを検出する機能を提供して
   * 第四引数：検出したマーカーのIDを格納する変数
   * 第五引数：cv::Ptr<cv::aruco::DetectorParameters>型の変数
 
-* cv::aruco::drawDetectedMarkers：検出したマーカーを描画する関数
+* <code>cv::aruco::drawDetectedMarkers</code>：検出したマーカーを描画する関数
   * 第一引数：検出したマーカーを描画する画像
   * 第二引数：検出したマーカーのコーナー
   * 第三引数：検出したマーカーのID
