@@ -54,7 +54,7 @@ int main(int argc, const char* argv[])
 }
 ```
 
-<code>marker_separation</code>はマーカー間の間隔，<code>margins</code>ボード画像の余白となっています．<br>
+<code>marker_separation</code>はマーカー間の間隔，<code>margins</code>はボード画像の余白となっています．<br>
 下図に<code>marker_separation</code>と<code>margins</code>の関係を示します．
 
 ![grid_board_param](http://atinfinity.info/img/opencv/aruco_sample/grid_board_param.png "grid_board_param")
