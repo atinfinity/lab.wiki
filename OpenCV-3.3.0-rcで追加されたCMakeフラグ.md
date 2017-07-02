@@ -15,5 +15,7 @@ OpenCV 3.3.0-rcで追加されたCMakeフラグ
 - CV_DISABLE_OPTIMIZATION
 - CV_TRACE
 
+※これらのCMakeフラグの役割は確認中．
+
 ## おわりに
 ここではOpenCV 3.3.0-rcで追加されたCMakeフラグについて確認した結果を紹介しました．
