@@ -27,6 +27,9 @@ opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) から�
 ![](https://github.com/opencv/opencv/wiki/images/Intel_IPP_logo.png)
 
 * IPPICVを2015.12から2017.2にアップグレードすることでcoreモジュールとimgprocモジュールの処理速度が15％向上しました（パフォーマンステストにおける幾何平均により算出）．
+
+![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
+
 * SSE4.2/AVX/AVX2のDynamic dispatchingが実装されました．以前は，このような最適化を使用するためにはSSE4.2/AVX/AVX2をONにしてOpenCVをビルドしなければならなかったため，古いハードウェアと互換性がありませんでした．現在のOpenCVは，動作環境のハードウェアに自動的に適応し，古いハードウェアとの互換性を維持しながら新しい命令を利用できるようになりました．OpenCVの既存のAVX/AVX2最適化は，この技術を使用するためにリファクタリングされています．また，DNNのAVX最適化もDynamic dispatchingを用いています．<br><br>
 ![](https://github.com/opencv/opencv/wiki/images/cxx11.png)
 
