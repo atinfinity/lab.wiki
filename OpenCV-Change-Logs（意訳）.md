@@ -31,6 +31,7 @@ opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) から�
 ![](https://github.com/opencv/opencv/wiki/images/cxx11.png)
 
 * OpenCVをC++11ライブラリとして設定およびビルドできるようになりました．<code>-DENABLE_CXX11=ON</code>としてCMakeに渡してください．最新のFedoraのように現代のLinuxディストリビューションの中にはデフォルトで有効になっているものもあります．
+* C++11ユーザのための新しい機能が追加されました．
 
 <a name="3.2"></a>
 ## 3.2
