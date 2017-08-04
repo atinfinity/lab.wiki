@@ -59,7 +59,7 @@ for( auto& pixel: img ) {
 }
 ```
 
-* Intel GPUによってハードウェアアクセラレーションが有効となるビデオのエンコード/デコードが，Intel Media SDKを用いてLinux用に実装されました．
+* Intel GPUによってハードウェアアクセラレーションが有効となるビデオのエンコード/デコードが，Intel Media SDKを用いてLinux用に実装されました(<code>cv::VideoCapture</code>，<code>cv::VideoWriter</code>のためのバックエンドとして用いられています)．
 
 <a name="3.2"></a>
 ## 3.2
