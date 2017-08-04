@@ -59,6 +59,8 @@ for( auto& pixel: img ) {
 }
 ```
 
+![](https://github.com/opencv/opencv/wiki/images/imediasdk.png)
+
 * Intel GPUによってハードウェアアクセラレーションが有効となるビデオのエンコード/デコードが，Intel Media SDKを用いてLinux用に実装されました(<code>cv::VideoCapture</code>，<code>cv::VideoWriter</code>のためのバックエンドとして用いられています)．
   * raw H.264およびMPEG1/2ビデオストリームのエンコードとデコードがサポートされていますが，メディアコンテナはまだサポートされていません．
 
