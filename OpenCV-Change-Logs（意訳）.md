@@ -30,6 +30,8 @@ opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) から�
 * SSE4.2/AVX/AVX2のDynamic dispatchingが実装されました．以前は，このような最適化を使用するためにはSSE4.2/AVX/AVX2をONにしてOpenCVをビルドしなければならなかったため，古いハードウェアと互換性がありませんでした．現在のOpenCVは，動作環境のハードウェアに自動的に適応し，古いハードウェアとの互換性を維持しながら新しい命令を利用できるようになりました．OpenCVの既存のAVX/AVX2最適化は，この技術を使用するためにリファクタリングされています．また，DNNのAVX最適化もDynamic dispatchingを用いています．<br><br>
 ![](https://github.com/opencv/opencv/wiki/images/cxx11.png)
 
+* OpenCVをC++11ライブラリとして設定およびビルドできるようになりました．<code>-DENABLE_CXX11=ON</code>としてCMakeに渡してください．
+
 <a name="3.2"></a>
 ## 3.2
 December, 2016
