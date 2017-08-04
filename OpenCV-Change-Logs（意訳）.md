@@ -26,6 +26,7 @@ opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) から�
 詳細は[Deep Learning in OpenCV](https://github.com/opencv/opencv/wiki/Deep-Learning-in-OpenCV)を参照して下さい．<br><br>
 ![](https://github.com/opencv/opencv/wiki/images/Intel_IPP_logo.png)
 
+* IPPICVを2015.12から2017.2にアップグレードすることでcoreモジュールとimgprocモジュールの処理速度が15％向上しました（パフォーマンステストにおける幾何平均により算出）．
 
 <a name="3.2"></a>
 ## 3.2
