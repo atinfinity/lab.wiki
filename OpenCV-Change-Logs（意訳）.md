@@ -63,7 +63,8 @@ for( auto& pixel: img ) {
 
 * Intel GPUによってハードウェアアクセラレーションが有効となるビデオのエンコード/デコードが，Intel Media SDKを用いてLinux用に実装されました(<code>cv::VideoCapture</code>，<code>cv::VideoWriter</code>のためのバックエンドとして用いられています)．
   * raw H.264およびMPEG1/2ビデオストリームのエンコードとデコードがサポートされていますが，メディアコンテナはまだサポートされていません．
-  * [Media SDK/Server Studioのインストールガイド](https://software.intel.com/en-us/articles/how-to-setup-media-server-studio-on-secondary-os-of-linux)に記載されているように，システムカーネルにはハードウェアの特定のサポートが必要です．また，カーネルの再コンパイルが必要になることがあります。
+  * [Media SDK/Server Studioのインストールガイド](https://software.intel.com/en-us/articles/how-to-setup-media-server-studio-on-secondary-os-of-linux)に記載されているように，システムカーネルにはハードウェアの特定のサポートが必要です．また，カーネルの再コンパイルが必要になることがあります．
+  * <https://github.com/Intel-Media-SDK>も併せて参照ください．
 
 <a name="3.2"></a>
 ## 3.2
