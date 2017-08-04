@@ -31,7 +31,33 @@ opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) から�
 ![](https://github.com/opencv/opencv/wiki/images/cxx11.png)
 
 * OpenCVをC++11ライブラリとして設定およびビルドできるようになりました．<code>-DENABLE_CXX11=ON</code>としてCMakeに渡してください．最新のFedoraのように現代のLinuxディストリビューションの中にはデフォルトで有効になっているものもあります．
-* C++11ユーザのための新しい機能が追加されました．
+* C++11ユーザのための新しい機能が追加されました．<br>
+```c++
+// 1. use parallel_for_ with lambda to compute Mandelbrot fractal
+parallel_for_(Range(0, img.rows*img.cols), [&](const Range& r) {
+    for (int r = r.start; r < r.end; r++) {
+        int i = r/img.cols, j = r%img.cols, t, maxiter=500;
+        complex<float> z0(j * 2.7f/img.cols – 2.1f,
+                          i * 2.4f/img.rows – 1.2f);
+        for (t = 0; t < maxiter; t++) {
+            if (z.real()*z.real()+z.imag()*z.imag()> 4.f) break;
+            z = z*z + z0;
+        }
+        img.at<uchar>(i, j)=uchar(sqrt((float)t/maxiter)*255);
+}});
+
+// 2. using C++ 11 initializers
+auto A = Mat_<double>({0, -1, 0, -1, 5, -1, 0, -1, 0}).reshape(1, 3);
+Vec_<int, 10> digits = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
+
+// 3. apply LUT to 8-bit image in C++ 11 style
+Mat_<Vec3b> img = imread("lena.jpg");
+for( auto& pixel: img ) {
+    pixel[0] = gamma_lut[pixel[0]];
+    pixel[1] = gamma_lut[pixel[1]];
+    pixel[2] = gamma_lut[pixel[2]];
+}
+```
 
 <a name="3.2"></a>
 ## 3.2
