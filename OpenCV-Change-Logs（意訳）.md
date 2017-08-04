@@ -59,6 +59,8 @@ for( auto& pixel: img ) {
 }
 ```
 
+* Intel GPUによってハードウェアアクセラレーションが有効となるビデオのエンコード/デコードが，Intel Media SDKを用いてLinux用に実装されました．
+
 <a name="3.2"></a>
 ## 3.2
 December, 2016
