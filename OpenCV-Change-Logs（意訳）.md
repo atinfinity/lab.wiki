@@ -16,6 +16,8 @@ August, 2017
 
 opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) からメインリポジトリ(opencv)に移動して，大幅に改善しています．
 
+* 高水準のAPIが変更され，より便利になりました．
+
 <a name="3.2"></a>
 ## 3.2
 December, 2016
