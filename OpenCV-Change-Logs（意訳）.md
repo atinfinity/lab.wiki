@@ -67,7 +67,6 @@ for( auto& pixel: img ) {
   * <https://github.com/Intel-Media-SDK>も併せて参照ください．
 
 ### Contributors
-
 #### opencv
 <pre>
 210	Alexander Alekhin
@@ -238,6 +237,66 @@ for( auto& pixel: img ) {
   1	xuning0
   1	ylemkimon
   1	zongwave
+</pre>
+
+#### opencv_contrib
+<pre>
+44	Vladislav Sovrasov
+24	Alexander Alekhin
+14	Aleksandr Rybnikov
+11	Hamdi Sahloul
+11	dkurt
+ 9	Vadim Pisarevsky
+ 7	berak
+ 6	LaurentBerger
+ 5	Maksim Shabunin
+ 4	Balint Cristian
+ 4	arrybn
+ 3	Dmitry Kurtaev
+ 3	Li Peng
+ 3	Pavel Rojtberg
+ 3	Pavel Vlasanek
+ 3	Philipp Hasper
+ 3	Suleyman TURKMEN
+ 3	jexner
+ 2	Kumataro
+ 2	Steven Puttemans
+ 2	Vladislav Samsonov
+ 2	Woody Chow
+ 2	atinfinity
+ 2	lhelontra
+ 2	mshabunin
+ 2	np-csu
+ 2	olivierpascal
+ 1	Diego
+ 1	Edgar Riba
+ 1	Erik Sandrén
+ 1	Erwan Normand
+ 1	Haaris
+ 1	Jcrist99
+ 1	Jeremy Nicola
+ 1	Julian Exner
+ 1	Justin Hotchkiss Palermo
+ 1	Kiran Pradeep
+ 1	Leonardo lontra
+ 1	Lorena García
+ 1	Max-Wang
+ 1	Natsuki Kawai
+ 1	Rostislav Vasilikhin
+ 1	Sergey
+ 1	StevenPuttemans
+ 1	Tham
+ 1	Yorwba
+ 1	Yuriy Obukh
+ 1	abratchik
+ 1	catree
+ 1	goldstar616
+ 1	logic1988
+ 1	nyanp
+ 1	oqtvs
+ 1	saskatchewancatch
+ 1	szk1509
+ 1	utibenkei
 </pre>
 
 <a name="3.2"></a>
