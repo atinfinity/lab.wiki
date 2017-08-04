@@ -11,7 +11,7 @@
 ## 3.3
 August, 2017
 
-高速化されメインリポジトリに移動したdnnモジュール，Halide対応，複数の最適化，その他の改善を含んだOpenCV 3.3がリリースされました．
+高速化されメインリポジトリに移動したdnnモジュール，Halide対応，複数の最適化，その他の改善を含んだOpenCV 3.3がリリースされました．<br>
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
 <a name="3.2"></a>
