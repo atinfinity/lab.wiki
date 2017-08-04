@@ -23,7 +23,9 @@ opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) から�
 * C++とPythonの[新しいサンプル](https://github.com/opencv/opencv/tree/master/samples/dnn)が追加されました．
 * オプションの[Halide](http://halide-lang.org/)バックエンドが追加されました．GPUが十分に高性能である場合，OpenCV DNNをGPU上で高速に動作させることができます．
 
-詳細は[Deep Learning in OpenCV](https://github.com/opencv/opencv/wiki/Deep-Learning-in-OpenCV)を参照して下さい．
+詳細は[Deep Learning in OpenCV](https://github.com/opencv/opencv/wiki/Deep-Learning-in-OpenCV)を参照して下さい．<br><br>
+![](https://github.com/opencv/opencv/wiki/images/Intel_IPP_logo.png)
+
 
 <a name="3.2"></a>
 ## 3.2
