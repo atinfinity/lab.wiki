@@ -3,7 +3,7 @@
 -----
 
 ## 変更点
-* OpenCV 3.3の主なニュースは，DNNモジュールをopencv_contribからメインリポジトリに昇格させ，それを改善し最適化したことです．外部BLASの実装はもう必要ありません．GPU向けとしてHalide(<http://halide-lang.org>)を用いた実験的なDNNのアクセラレーションがあります．
+* OpenCV 3.3の主なニュースは，DNNモジュールをopencv_contribからメインリポジトリに昇格させ，それを改善し最適化したことです．そのため，外部BLASの実装はもう必要としません．GPU向けとしてHalide(<http://halide-lang.org>)を用いた実験的なDNNのアクセラレーションがあります．
 * <code>ENABLE_CXX11</code>フラグを使用することでOpenCVをC++11ライブラリとしてビルドできるようになりました．また，C++11プログラマーのためにいくつかの優れた機能が追加されました．
 * 「dynamic dispatching」と呼ばれる機能によってOpenCVのデフォルトビルドでAVX/AVX21/SSE4.xの最適化が有効になりました．DNNモジュールにはAVX/AVX2の最適化が行われています．
 * Intel Media SDKによってハードウェアアクセラレーションによるビデオのエンコード/デコードがvideoioモジュールで利用できるようになりました．MPEG1/2およびH.264がサポートされています．
