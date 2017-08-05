@@ -19,7 +19,7 @@ opencv_dnnモジュールはcontributionリポジトリ (opencv_contrib) から�
 * 高水準のAPIが変更され，より便利になりました．
 * 回帰テストが拡張され，46の新しいテストが追加されました．
 * TorchやTF loaderやいくつかのprocessing layerでは多くのバグが修正されています．また，我々は特定のネットワークのセットを使ってOpenCV DNNで得られた結果がオリジナルのフレームワークの結果と非常に近いことを確認しています．
-* パフォーマンスは大幅に向上しました．Layer fusionが実装され，performance-critical layerはAVX，AVX2，SSEおよびNEONを使用して最適化されています．そのため，外部BLAS（OpenBLAS，MKL，ATLAS）はもう必要ありません．
+* パフォーマンスは大幅に向上しました．Layer fusionが実装され，performance-critical layerはAVX，AVX2，SSEおよびNEONを使用して最適化されています．そのため，外部BLAS（OpenBLAS，MKL，ATLAS）はもう必要としません．
 * C++とPythonの[新しいサンプル](https://github.com/opencv/opencv/tree/master/samples/dnn)が追加されました．
 * オプションの[Halide](http://halide-lang.org/)バックエンドが追加されました．GPUが十分に高性能である場合，OpenCV DNNをGPU上で高速に動作させることができます．
 
