@@ -36,6 +36,11 @@ OpenCVビルド用スクリプト
 | 3.2 | VS2015 | | [opencv3.2_build_vs2015_x64.bat](https://gist.github.com/atinfinity/ca7c6890bb231124a37a771a8d62fe06) |
 | 3.2 | VS2015 | CUDA有効 | [opencv3.2_build_vs2015_x64-with-cuda.bat](https://gist.github.com/atinfinity/97f58b63683bac3fcb73da49b65a69ad) |
 
+| OpenCV<br>バージョン | Visual<br>Studio | その他 | ビルド用スクリプト |
+|:--|:--|:--|:--|
+| 3.3 | VS2015 | | [opencv3.3_build_vs2015_x64.bat]() |
+| 3.3 | VS2015 | CUDA有効 | [opencv3.3_build_vs2015_x64-with-cuda.bat]() |
+
 <a name="linux"></a>
 # Linux
 ## 2.4.x
