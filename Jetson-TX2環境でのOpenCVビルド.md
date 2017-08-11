@@ -1,11 +1,11 @@
 Jetson TX2環境でのOpenCVビルド
 -----
 
-- [Ubuntu 16.04](#ubuntu16.04)
+- [OpenCV 3.3](#opencv3.3)
 
 ---
 
-<a name="ubuntu16.04"></a>
+<a name="opencv3.3"></a>
 ## OpenCV 3.3(Ubuntu 16.04)
 - [パッケージのインストール](#pkg_install_ubuntu1604)
 - [OpenCVのインストール](#opencv_install_ubuntu1604)
