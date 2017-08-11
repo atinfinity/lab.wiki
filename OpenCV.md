@@ -11,6 +11,7 @@ OpenCV
 
 ### Linux
 - [[Linux環境でのOpenCVビルド]]
+- [[Jetson TX2環境でのOpenCVビルド]]
 - [[ODROID-U3環境でのOpenCVビルド]]
 
 ### Mac OS
