@@ -44,7 +44,7 @@ OpenCV
 - [[OpenCVのissueを発行する前に]]
 - [[highgui(WITH_GTK=ON)の振る舞いが違う理由を調べる]]
 - [[arucoモジュールを使ってみる]]
-- [[OpenCV 3.3.0-rcで追加されたCMakeフラグ]]
+- [[OpenCV 3.3.0で追加されたCMakeフラグ]]
 
 ## その他
 - [[OpenCV Advent Calendar 2015投稿記事]]
