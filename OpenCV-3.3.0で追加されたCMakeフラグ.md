@@ -2,7 +2,7 @@ OpenCV 3.3.0で追加されたCMakeフラグ
 -----
 
 ## はじめに
-[OpenCV 3.3.0-rc](https://github.com/opencv/opencv/releases/tag/3.3.0)がリリースされたので，[OpenCV 3.2.0](https://github.com/opencv/opencv/releases/tag/3.2.0)とのコード差分を見て，追加されたCMakeフラグを確認してみました
+[OpenCV 3.3.0](https://github.com/opencv/opencv/releases/tag/3.3.0)がリリースされたので，[OpenCV 3.2.0](https://github.com/opencv/opencv/releases/tag/3.2.0)とのコード差分を見て，追加されたCMakeフラグを確認してみました
 
 ## 追加されたCMakeフラグ
 - WITH_CPUFEATURES
