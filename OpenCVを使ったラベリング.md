@@ -21,8 +21,7 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 | connectivity | Input | 4 or 8を指定|
 | ltype | Input | ラベリング結果画像の型<br>（CV_32SとCV_16Uがサポートされる）|
 
-詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac2718a64ade63475425558aa669a943a)を参照ください．<br>
-また，公式ドキュメントにも記載されているように0番目のラベルはbackground labelで表している点に注意が必要です．
+詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gac2718a64ade63475425558aa669a943a)を参照ください．また，公式ドキュメントにも記載されているように0番目のラベルはbackground labelで表している点に注意が必要です．
 
 <a name="connectedComponentsWithStats"></a>
 ### 詳細な情報（面積，重心，幅，高さ etc...）を取得できるラベリングAPI
@@ -38,8 +37,7 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 | connectivity | Input | 4 or 8を指定 |
 | ltype | Input | ラベリング結果画像の型<br>（CV_32SとCV_16Uがサポートされる） |
 
-詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gae57b028a2b2ca327227c2399a9d53241)を参照ください．<br>
-また，公式ドキュメントにも記載されているように0番目のラベルはbackground labelで表している点に注意が必要です．
+詳細は[公式APIドキュメントの説明](http://docs.opencv.org/3.0.0/d3/dc0/group__imgproc__shape.html#gae57b028a2b2ca327227c2399a9d53241)を参照ください．また，公式ドキュメントにも記載されているように0番目のラベルはbackground labelで表している点に注意が必要です．
 
 <a name="samplecode"></a>
 ### サンプルコード
