@@ -12,7 +12,15 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 
 <a name="connectedComponents"></a>
 ### 簡易版ラベリングAPI
-<code>int connectedComponents(InputArray image, OutputArray labels, int connectivity=8, int ltype=CV_32S)</code>
+```c++
+int connectedComponents
+(
+    InputArray image, 
+    OutputArray labels, 
+    int connectivity=8, 
+    int ltype=CV_32S
+)
+```
 
 | パラメータ | Input/Output | 意味 |
 |:--|:--|:--|
@@ -25,8 +33,17 @@ OpenCV 3.0から<code>imgproc</code>モジュールにてラベリング専用AP
 
 <a name="connectedComponentsWithStats"></a>
 ### 詳細な情報（面積，重心，幅，高さ etc...）を取得できるラベリングAPI
-<code>int connectedComponentsWithStats(InputArray image, OutputArray labels, OutputArray stats, OutputArray centroids, int connectivity=8, int ltype=CV_32S)
-</code>
+```c++
+int connectedComponentsWithStats
+(
+    InputArray image, 
+    OutputArray labels, 
+    OutputArray stats, 
+    OutputArray centroids, 
+    int connectivity=8, 
+    int ltype=CV_32S
+)
+```
 
 | パラメータ | Input/Output | 意味 |
 |:--|:--|:--|
