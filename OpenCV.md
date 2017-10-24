@@ -30,7 +30,7 @@ OpenCV
 - [[[OpenCV/Python]画像の幅、高さ、チャンネル数、depth取得]]
 - [[[OpenCV/Python]処理時間計測]]
 - [[[OpenCV/Python]画像アスペクト比を維持したウィンドウ表示]]
-- [[[OpenCV/Python]OpenCVを使ったラベリング]]
+- [[OpenCV/Python]OpenCVを使ったラベリング](https://github.com/atinfinity/lab/wiki/%5BOpenCV-Python%5DOpenCV%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%A9%E3%83%99%E3%83%AA%E3%83%B3%E3%82%B0)
 
 ## 小ネタ
 - [[cudacodecモジュールを使って動画デコード処理を行う]]
