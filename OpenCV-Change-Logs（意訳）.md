@@ -42,6 +42,7 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 ![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
 
+* OpenCVはuniversal intrinsicsをVSXにマッピングすることで，PPC64 (64-bit PowerPC) アーキテクチャ向けに最適化されています．パッチを作成したSayed Adelにとても感謝しています．
 
 <a name="3.3"></a>
 ## 3.3
