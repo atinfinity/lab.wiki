@@ -50,6 +50,8 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 ![](https://github.com/opencv/opencv/wiki/images/imediasdk.png)
 
+* MediaSDKによるハードウェアアクセラレーションを活用したビデオのエンコード/デコードがWindows環境でも利用可能になりました．
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
