@@ -36,6 +36,8 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 * YOLOのモデルをパースするための部分的なDarknetパーサーとYOLOのオブジェクト検出ネットワークのいくつかのバリエーションをサポートするためのレイヤーが統合されました．詳細は[こちらのサンプル](https://github.com/opencv/opencv/blob/3.3.1/samples/dnn/yolo_object_detection.cpp)を参照ください．
 
+* FP16ネットワークの予備的なサポートが追加されました．これは，まだFP16で演算を行わず，ネットワークをロードするときにFP16の重みをFP32に変換するというものです．Caffeの場合は[このフォーク](https://github.com/NVIDIA/caffe)に依存しますが，TFの場合は公式バージョンを使用します．
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
