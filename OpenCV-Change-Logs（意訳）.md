@@ -44,6 +44,8 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 * OpenCVはuniversal intrinsicsをVSXにマッピングすることで，PPC64 (64-bit PowerPC) アーキテクチャ向けに最適化されています．パッチを作成したSayed Adelにとても感謝しています．
 
+* bioinspiredモジュールのOpenCLアクセラレーションパスが復元されました．bioinspiredベースのHDR/Backgroundセグメンテーションの[サンプル](https://github.com/opencv/opencv_contrib/blob/3.3.1/modules/bioinspired/samples/retinaDemo.cpp)を参照ください．
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
