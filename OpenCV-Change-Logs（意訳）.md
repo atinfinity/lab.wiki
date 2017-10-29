@@ -16,6 +16,11 @@ GSoC 2017の結果やその他の改善およびdnnモジュールの拡張が�
 <br>
 ![](https://github.com/opencv/opencv/wiki/images/gsoc.png)
 
+GSoC 2017プロジェクトのいくつかの結果が統合されました．
+
+* João Cartuchoによる多言語のチュートリアル追加（メンター：Vincent Rabaud）
+* Jiri HornerによるAKAZE高速化（メンター：Bence Magyar）
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
