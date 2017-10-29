@@ -20,6 +20,9 @@ GSoC 2017プロジェクトのいくつかの結果が統合されました．
 
 * João Cartuchoによる多言語のチュートリアル追加（メンター：Vincent Rabaud）
 * Jiri HornerによるAKAZE高速化（メンター：Bence Magyar）
+* Suman Kumar GhoshによるEnd-to-endのテキスト検出，認識（メンター：Prasanna Krishnasamy）
+
+![](https://github.com/opencv/opencv/wiki/images/JS.png)
 
 <a name="3.3"></a>
 ## 3.3
