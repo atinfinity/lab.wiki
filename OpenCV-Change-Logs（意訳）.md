@@ -32,6 +32,8 @@ change logに専用のセクションが必要なGSoC 2017プロジェクトが1
 
 opencv_dnnはさらに改良，拡張され，新しいサンプルが追加されました：
 
+* 顔検出サンプルと軽量のResnet-10 + SSDベースのネットワークが追加されました．詳細は[こちらのサンプル](https://github.com/opencv/opencv/blob/master/samples/dnn/resnet_ssd_face_python.py)を参照ください．
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
