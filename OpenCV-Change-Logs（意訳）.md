@@ -32,7 +32,7 @@ change logに専用のセクションが必要なGSoC 2017プロジェクトが1
 
 opencv_dnnはさらに改良，拡張され，新しいサンプルが追加されました：
 
-* 顔検出サンプルと軽量のResnet-10 + SSDベースのネットワークが追加されました．詳細は[こちらのサンプル](https://github.com/opencv/opencv/blob/master/samples/dnn/resnet_ssd_face_python.py)を参照ください．
+* 顔検出サンプルと軽量のResnet-10 + SSDベースのネットワークが追加されました．詳細は[こちらのサンプル](https://github.com/opencv/opencv/blob/master/samples/dnn/resnet_ssd_face_python.py)を参照ください．検出器は一般的なデスクトップ/ラップトップで約20〜50FPSで動作し，ネットワークはわずか10MB（FP32）、さらには5MB（FP16）です．
 
 <a name="3.3"></a>
 ## 3.3
