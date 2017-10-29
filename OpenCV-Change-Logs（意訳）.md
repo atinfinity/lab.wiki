@@ -18,7 +18,7 @@ GSoC 2017の結果やその他の改善およびdnnモジュールの拡張が�
 
 GSoC 2017プロジェクトのいくつかの結果が統合されました．
 
-* João Cartuchoによる多言語のチュートリアル追加（メンター：Vincent Rabaud）
+* João Cartuchoによる多言語 (C++/Python/Javaなど) のチュートリアル追加（メンター：Vincent Rabaud）
 * Jiri HornerによるAKAZE高速化（メンター：Bence Magyar）
 * Suman Kumar GhoshによるEnd-to-endのテキスト検出，認識（メンター：Prasanna Krishnasamy）
 
