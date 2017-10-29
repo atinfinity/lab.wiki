@@ -24,6 +24,10 @@ GSoC 2017プロジェクトのいくつかの結果が統合されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/JS.png)
 
+change logに専用のセクションが必要なGSoC 2017プロジェクトが1つあります：
+
+* Gang Song，Congxiang PanによるOpenCVのJavascriptインターフェース（Emscripten technology経由）とインタラクティブWebベースのOpenCVチュートリアル追加．
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
