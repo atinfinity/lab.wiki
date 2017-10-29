@@ -26,7 +26,9 @@ GSoC 2017プロジェクトのいくつかの結果が統合されました．
 
 change logに専用のセクションが必要なGSoC 2017プロジェクトが1つあります：
 
-* Gang Song，Congxiang PanによるOpenCVのJavascriptインターフェース（Emscripten technology経由）とインタラクティブWebベースのOpenCVチュートリアル追加．
+* Gang Song，Congxiang PanによるOpenCVのJavascriptインターフェース（Emscripten technology経由）とインタラクティブWebベースのOpenCVチュートリアル追加．この小規模ながらも強力なチームはSajjad Taheri、Ningxin Hu、Mohammad R Haghighatによって管理されました．
+
+![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
 <a name="3.3"></a>
 ## 3.3
