@@ -30,6 +30,8 @@ change logに専用のセクションが必要なGSoC 2017プロジェクトが1
 
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
+opencv_dnnはさらに改良，拡張され，新しいサンプルが追加されました：
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
