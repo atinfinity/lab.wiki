@@ -46,6 +46,10 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 * bioinspiredモジュールのOpenCLアクセラレーションパスが復元されました．bioinspiredベースのHDR/Backgroundセグメンテーションの[サンプル](https://github.com/opencv/opencv_contrib/blob/3.3.1/modules/bioinspired/samples/retinaDemo.cpp)を参照ください．Iris Pro HD5200上では，CPUブランチより5倍高速化されています．
 
+* KFC trackerは約40％加速されました。
+
+![](https://github.com/opencv/opencv/wiki/images/imediasdk.png)
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
