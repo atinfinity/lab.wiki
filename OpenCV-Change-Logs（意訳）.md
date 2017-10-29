@@ -13,6 +13,8 @@
 October, 2017
 
 GSoC 2017の結果やその他の改善およびdnnモジュールの拡張が含まれたOpenCV 3.3.1がリリースされました．
+<br>
+![](https://github.com/opencv/opencv/wiki/images/gsoc.png)
 
 <a name="3.3"></a>
 ## 3.3
