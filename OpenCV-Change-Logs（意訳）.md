@@ -40,6 +40,9 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 * テキスト検出，画像の自動着色およびその他のネットワークをサポートするためにいくつかの新しいレイヤーが追加されました．
 
+![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
+
+
 <a name="3.3"></a>
 ## 3.3
 August, 2017
