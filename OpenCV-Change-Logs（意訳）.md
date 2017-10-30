@@ -26,7 +26,7 @@ GSoC 2017プロジェクトのいくつかの結果が統合されました．
 
 change logに専用のセクションが必要なGSoC 2017プロジェクトが1つあります：
 
-* Gang Song，Congxiang PanによるOpenCVのJavascriptインターフェース（Emscripten technology経由）とインタラクティブWebベースのOpenCVチュートリアル追加．小規模ながらも強力なこのチームはSajjad Taheri，Ningxin Hu，Mohammad R Haghighatらによって監督されました．
+* Gang Song，Congxiang PanによるOpenCVのJavaScriptインターフェース（Emscripten technology経由）とインタラクティブWebベースのOpenCVチュートリアル追加．小規模ながらも強力なこのチームはSajjad Taheri，Ningxin Hu，Mohammad R Haghighatらによって監督されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
@@ -50,7 +50,7 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 ![](https://github.com/opencv/opencv/wiki/images/imediasdk.png)
 
-* MediaSDKによるハードウェアアクセラレーションを活用したビデオのエンコード/デコードがWindows環境でも利用可能になりました．
+* Intel Media SDKによるハードウェアアクセラレーションを活用したビデオのエンコード/デコードがWindows環境でも利用可能になりました．
 
 <a name="3.3"></a>
 ## 3.3
