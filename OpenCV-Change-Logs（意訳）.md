@@ -36,17 +36,17 @@ opencv_dnnはさらに改良，拡張され，新しいサンプルが追加さ�
 
 * YOLOのモデルをパースするための部分的なDarknetパーサーとYOLOのオブジェクト検出ネットワークのいくつかのバリエーションをサポートするためのレイヤーが統合されました．詳細は[こちらのサンプル](https://github.com/opencv/opencv/blob/3.3.1/samples/dnn/yolo_object_detection.cpp)を参照ください．
 
-* FP16ネットワークの予備的なサポートが追加されました．これは，まだFP16で演算を行わず，ネットワークをロードするときにFP16の重みをFP32に変換するというものです．Caffeの場合は[このフォーク](https://github.com/NVIDIA/caffe)に依存しますが，TFの場合は公式バージョンを使用します．
+* FP16ネットワークの予備的なサポートが追加されました．これは，現時点ではFP16で演算を行わず，ネットワークをロードするときにFP16の重みをFP32に変換するというものです．Caffeの場合は[このフォーク](https://github.com/NVIDIA/caffe)に依存しますが，TFの場合は公式バージョンを使用します．
 
 * テキスト検出，画像の自動着色およびその他のネットワークをサポートするためにいくつかの新しいレイヤーが追加されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
 
-* universal intrinsicsをVSXにマッピングすることで，PPC64 (64-bit PowerPC) アーキテクチャ向けの最適化が行われています．パッチを作成したSayed Adelにとても感謝しています．
+* universal intrinsicsをVSXにマッピングすることで，PPC64 (64-bit PowerPC) アーキテクチャ向けの最適化が行われています．パッチを作成したSayed Adelには非常に感謝しています．
 
 * bioinspiredモジュールのOpenCLアクセラレーションパスが復元されました．bioinspiredベースのHDR/Backgroundセグメンテーションの[サンプル](https://github.com/opencv/opencv_contrib/blob/3.3.1/modules/bioinspired/samples/retinaDemo.cpp)を参照ください．Iris Pro HD5200上では，CPUブランチより5倍高速化されています．
 
-* KFC trackerは約40％加速されました．
+* KFC trackerは約40％高速化されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/imediasdk.png)
 
