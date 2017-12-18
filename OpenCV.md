@@ -49,6 +49,7 @@ OpenCV
 ## その他
 - [[OpenCV Advent Calendar 2015投稿記事]]
 - [[OpenCV Advent Calendar 2016投稿記事]]
+- [[OpenCV Advent Calendar 2017投稿記事]]
 - [[OpenCV Change Logs（意訳）]]
 - [[OpenCV 3.0（サマリー＆意訳）]]
 - [[OpenCV 3.1（サマリー＆意訳）]]
