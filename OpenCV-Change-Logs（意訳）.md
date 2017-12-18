@@ -1,5 +1,6 @@
 このページは<https://github.com/opencv/opencv/wiki/ChangeLog>を個人的に意訳したページです．また，原文にある内容が全て含まれていない場合があります．
 
+- [OpenCV 3.4](#3.4)
 - [OpenCV 3.3.1](#3.3.1)
 - [OpenCV 3.3](#3.3)
 - [OpenCV 3.2](#3.2)
@@ -7,6 +8,147 @@
 - [OpenCV 3.0](#3.0)
 
 -----
+
+<a name="3.4"></a>
+## version:3.4
+December, 2017
+
+さらに拡張されたdnnモジュール，その他の新しい機能追加，改善，バグ修正を含むOpenCV 3.4（NY 2018 edition）がリリースされようとしています．
+
+![](https://github.com/opencv/opencv/wiki/images/gsoc.png)
+
+GSoC 2017 OpenCVプロジェクトの成果である新しい背景差分アルゴリズムの実装が統合されました．[スクリプト](https://github.com/opencv/opencv_contrib/blob/master/modules/bgsegm/samples/evaluation.py)や`LSBP-*`，`GSOC-*`のアルゴリズムをチェックしてみてください．
+
+![](https://github.com/opencv/opencv/wiki/images/GSoC2017_bgfg.jpg)
+
+![](https://github.com/opencv/opencv/wiki/images/dnn.png)
+
+opencv_dnnモジュールがさらに改善および拡張されました．
+
+* faster R-CNNのサポートと[サンプルプログラム](https://github.com/opencv/opencv/blob/master/samples/dnn/faster_rcnn.cpp)を追加しました．
+
+![](https://github.com/opencv/opencv/wiki/images/faster_rcnn.jpg)
+
+* JavaScriptバインディングは，dnnモジュールをカバーするように拡張されています．[チュートリアル](https://docs.opencv.org/master/d5/d86/tutorial_dnn_javascript.html)を参照ください．
+
+* また，dnnモジュールは，OpenCLによるiGPU向けの高速化が行われています．Peng Liや彼のチームには心から感謝します．
+
+![](https://github.com/opencv/opencv/wiki/images/OpenCL.jpg)
+
+* コンパイル済みのOpenCLカーネルのオンディスクキャッシュが最終的に実装されました．多くのOpenCLカーネルを使用するアプリケーションの初期化時間を大幅に短縮できるようになります．
+
+* また，T-APIを介してコンパイル済みのOpenCLカーネルを読み込んで実行することも可能になりました．これは，OpenCL JITコンパイラが使用できない組み込みプラットフォーム上で有用です．詳細はOpenCVのOpenCLアクセラレーションに関する[ガイド](https://github.com/opencv/opencv/wiki/OpenCL-optimizations)を参照ください．
+
+![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
+
+* Bit-exact 8-bit resize has been implemented (currently supported only bilinear interpolation and single-channel images). Use `INTER_LINEAR_EXACT` interpolation mode. In many places in the library we've switched to this new resize. `Bit-exact` means that on any platform with any compiler etc. you will get absolutely the same results for the same scale factor values, there will be no difference (even +/-1) in pixel values in the output image. The function complements a few other bit-exact algorithms added in OpenCV 3.3.1: `cvtColor(RGB<=>Lab, RGB<=>Luv)`.
+
+![](https://github.com/opencv/opencv/wiki/images/rtfm.png)
+
+* Now the [reference guide](https://docs.opencv.org/master/) includes function/method prototypes for the Python bindings, e.g. type "convexHull" in the search field and you will see the C++ declaration and the Python wrapper spec below. That was another GSoC 2017 project. Big thanks to Cartucho and Vincent Rabaud.
+
+* [Excellent tutorial](http://pullrequest.opencv.org/buildbot/export/pr/10304/docs/d9/dab/tutorial_homography.html) (TODO: update the link) on how to compute and use homography matrix in OpenCV has been added. Big thanks to Catree.
+
+* [The guide](https://github.com/opencv/opencv/wiki/MediaSDK-encode-decode-backend) on how to use OpenCV with Intel Media SDK in order to get hardware-accelerated video decoding/encoding has been written by Maksim Shabunin.
+
+* [Another guide](https://github.com/opencv/opencv/wiki/Profiling-OpenCV-Applications) has been added a few months ago by Alexander Alekhin, but was not mentioned before, on how to profile OpenCV-based applications using Intel Tracing Technology tool.
+
+* Quite comprehensive set of [tutorials](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html) on how to use OpenCV within a browser (via javascript bindings) has been created during GSoC 2017
+
+![](https://github.com/opencv/opencv/wiki/images/github2.png)
+
+### Contributors
+#### opencv
+
+<pre>
+    86  Alexander Alekhin
+    21  Maksim Shabunin
+    18  Dmitry Kurtaev
+    16  elenagvo
+    11  Li Peng
+     9  Vitaly Tuzov
+     7  Suleyman TURKMEN
+     6  Sayed Adel
+     6  catree
+     5  Vladislav Sovrasov
+     5  Wu Zhiwen
+     4  Pavel Rojtberg
+     4  Vadim Pisarevsky
+     4  Tomoaki Teshima
+     4  LaurentBerger
+     3  Rostislav Vasilikhin
+     3  tribta
+     2  Fakabbir Amin
+     2  Bhanudutta
+     2  Shinya Ishikawa
+     2  dtmoodie
+     2  Ryan Fox
+     2  Mattia Rizzolo
+     1  Nickola
+     1  Pushkal Katara
+     1  Riyuzakii
+     1  Roman Cattaneo
+     1  Shresth Verma
+     1  Simon Guo
+     1  Wei Hao
+     1  Wu, Zhiwen
+     1  alessandro faria
+     1  berak
+     1  gdkessler
+     1  klchang
+     1  woody.chow
+     1  zhijackchen
+     1  zhongwuzw
+     1  Muhammad Abdullah
+     1  Alexander Nesterov
+     1  Amro
+     1  Andrey Smorodov
+     1  Arthur Pastel
+     1  Cartucho
+     1  Christof Kaufmann
+     1  David Geldreich
+     1  Elena Gvozdeva
+     1  Florian Echtler
+     1  Hamdi Sahloul
+     1  Haritha
+     1  Iago Suárez
+     1  Igor Wodiany
+     1  Ivan Pozdeev
+     1  Jacob MacRitchie
+     1  James Perkins
+     1  Jcrist99
+     1  Jonathan Viney
+     1  Juha Reunanen
+     1  KUANG Fangjun
+     1  Mikhail Paulyshka
+     1  Akhilesh Kumar
+</pre>
+
+#### opencv_contrib
+<pre>
+    20  sghoshcvc
+    18  Vladislav Sovrasov
+     6  Alexander Alekhin
+     5  Hamdi Sahloul
+     4  Suman Ghosh
+     3  berak
+     3  LaurentBerger
+     2  Maksim Shabunin
+     2  Pavel Rojtberg
+     2  Suleyman TURKMEN
+     1  kushalvyaskv
+     1  Adam Gradzki
+     1  sukhad-app
+     1  Anup Parikh
+     1  Egor Pugin
+     1  Leonardo lontra
+     1  Oleg Kalachev
+     1  Vitaly Tuzov
+     1  cDc
+     1  fiammante
+     1  klchang
+     1  kurnianggoro
+</pre>
 
 <a name="3.3.1"></a>
 ## version:3.3.1
