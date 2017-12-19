@@ -55,6 +55,8 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 * Quite comprehensive set of [tutorials](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html) on how to use OpenCV within a browser (via javascript bindings) has been created during GSoC 2017
 
+* GSoC 2017期間中でブラウザ内でOpenCVを使用する方法（JavaScriptバインディングを使用）に関する包括的な[チュートリアル](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html)が作成されました．
+
 ![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
 ### Contributors
