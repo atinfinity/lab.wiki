@@ -53,9 +53,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 * 数か月前に[別のガイド](https://github.com/opencv/opencv/wiki/Profiling-OpenCV-Applications)がAlexander Alekhinによって追加されいましたが，OpenCVベースのアプリケーションをIntel Tracing Technology toolを使用してプロファイリングする方法はこれまで触れられていませんでした．
 
-* Quite comprehensive set of [tutorials](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html) on how to use OpenCV within a browser (via javascript bindings) has been created during GSoC 2017
-
-* GSoC 2017期間中でブラウザ内でOpenCVを使用する方法（JavaScriptバインディングを使用）に関する包括的な[チュートリアル](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html)が作成されました．
+* GSoC 2017期間中にブラウザ内でOpenCVを使用する方法（JavaScriptバインディングを使用）に関する包括的な[チュートリアル](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html)が作成されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
