@@ -47,7 +47,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 * Now the [reference guide](https://docs.opencv.org/master/) includes function/method prototypes for the Python bindings, e.g. type "convexHull" in the search field and you will see the C++ declaration and the Python wrapper spec below. That was another GSoC 2017 project. Big thanks to Cartucho and Vincent Rabaud.
 
-* [Excellent tutorial](http://pullrequest.opencv.org/buildbot/export/pr/10304/docs/d9/dab/tutorial_homography.html) (TODO: update the link) on how to compute and use homography matrix in OpenCV has been added. Big thanks to Catree.
+* OpenCVでホモグラフィ行列を計算して使用する方法に関する[素晴らしいチュートリアル](http://pullrequest.opencv.org/buildbot/export/pr/10304/docs/d9/dab/tutorial_homography.html) (TODO: update the link)が追加されました．Catreeに心から感謝します．
 
 * [The guide](https://github.com/opencv/opencv/wiki/MediaSDK-encode-decode-backend) on how to use OpenCV with Intel Media SDK in order to get hardware-accelerated video decoding/encoding has been written by Maksim Shabunin.
 
