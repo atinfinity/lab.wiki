@@ -49,7 +49,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 * OpenCVでホモグラフィ行列を計算して使用する方法に関する[素晴らしいチュートリアル](http://pullrequest.opencv.org/buildbot/export/pr/10304/docs/d9/dab/tutorial_homography.html) (TODO: update the link)が追加されました．Catreeに心から感謝します．
 
-* [The guide](https://github.com/opencv/opencv/wiki/MediaSDK-encode-decode-backend) on how to use OpenCV with Intel Media SDK in order to get hardware-accelerated video decoding/encoding has been written by Maksim Shabunin.
+* OpenCV(with Intel Media SDK)でハードウェアアクセラレーションによるビデオデコード/エンコードを行うための[ガイド](https://github.com/opencv/opencv/wiki/MediaSDK-encode-decode-backend)をMaksim Shabuninが書いてくれました．
 
 * [Another guide](https://github.com/opencv/opencv/wiki/Profiling-OpenCV-Applications) has been added a few months ago by Alexander Alekhin, but was not mentioned before, on how to profile OpenCV-based applications using Intel Tracing Technology tool.
 
