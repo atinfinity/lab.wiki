@@ -41,7 +41,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
 
-* Bit-exact 8-bit resizeが実装されました（現在，バイリニア補間とシングルチャンネル画像のみサポートされています）．使用するには`INTER_LINEAR_EXACT`の補間モードを指定してください．ライブラリの多くの箇所でこの新しいresizeに切り替えています． `Bit-exact` means that on any platform with any compiler etc. you will get absolutely the same results for the same scale factor values, there will be no difference (even +/-1) in pixel values in the output image. The function complements a few other bit-exact algorithms added in OpenCV 3.3.1: `cvtColor(RGB<=>Lab, RGB<=>Luv)`.
+* Bit-exact 8-bit resizeが実装されました（現在，バイリニア補間とシングルチャンネル画像のみサポートされています）．使用するには`INTER_LINEAR_EXACT`の補間モードを指定してください．ライブラリの多くの箇所でこの新しいresizeに切り替えています． `Bit-exact`は任意のコンパイラなどを使用するプラットフォーム上で動作することを意味しています．you will get absolutely the same results for the same scale factor values, there will be no difference (even +/-1) in pixel values in the output image. The function complements a few other bit-exact algorithms added in OpenCV 3.3.1: `cvtColor(RGB<=>Lab, RGB<=>Luv)`.
 
 ![](https://github.com/opencv/opencv/wiki/images/rtfm.png)
 
