@@ -31,7 +31,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 * JavaScriptバインディングは，dnnモジュールをカバーするように拡張されています．[チュートリアル](https://docs.opencv.org/master/d5/d86/tutorial_dnn_javascript.html)を参照ください．
 
-* また，dnnモジュールは，OpenCLによるiGPU向けの高速化が行われています．Peng Liや彼のチームには心から感謝します．
+* また，dnnモジュールは，OpenCLによるiGPU向けの高速化が行われています．Peng Liや彼のチームに心から感謝します．
 
 ![](https://github.com/opencv/opencv/wiki/images/OpenCL.jpg)
 
