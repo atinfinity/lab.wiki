@@ -45,7 +45,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/rtfm.png)
 
-* Now the [reference guide](https://docs.opencv.org/master/) includes function/method prototypes for the Python bindings, e.g. type "convexHull" in the search field and you will see the C++ declaration and the Python wrapper spec below. That was another GSoC 2017 project. Big thanks to Cartucho and Vincent Rabaud.
+* 現在の[リファレンスガイド](https://docs.opencv.org/master/)には，Pythonバインディングの関数/メソッドのプロトタイプが含まれています．検索フィールドに"convexHull"と入力するとC++宣言とPythonラッパー仕様が次のように表示されます．これは別のGSoC 2017プロジェクトの成果です．CartuchoとVincent Rabaudに心から感謝します．
 
 * OpenCVでホモグラフィ行列を計算して使用する方法に関する[素晴らしいチュートリアル](http://pullrequest.opencv.org/buildbot/export/pr/10304/docs/d9/dab/tutorial_homography.html) (TODO: update the link)が追加されました．Catreeに心から感謝します．
 
