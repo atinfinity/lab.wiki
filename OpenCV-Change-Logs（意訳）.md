@@ -57,8 +57,8 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
-* ~250 patches have been merged since OpenCV 3.3.1
-* over 200 issues have been closed
+* OpenCV 3.3.1から250弱のパッチがマージされました
+* OpenCV 3.3.1から200以上のissueがクローズされました
 
 ### Contributors
 #### opencv
