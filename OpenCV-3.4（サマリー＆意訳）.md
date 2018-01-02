@@ -35,3 +35,6 @@ sghoshcvc, Vladislav Sovrasov, Alexander Alekhin, Vitaly Tuzov, berak, Hamdi Sah
 - iOS framework: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.4.0/opencv-3.4.0-ios-framework.zip/download)
 - Android SDK: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.4.0/opencv-3.4.0-android-sdk.zip/download)
 - 全プラットフォームのソースコードはGitHubからダウンロードできます．: [zip](https://github.com/opencv/opencv/archive/3.4.0.zip)形式，[tar.gz](https://github.com/opencv/opencv/archive/3.4.0.tar.gz)形式
+
+2018年があなたにとって良いものになりますように．<br>
+OpenCV dev team
