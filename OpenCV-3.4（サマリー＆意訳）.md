@@ -8,4 +8,6 @@ Dec 23, 2017
 <img src=https://opencv.org/assets/news/opencv_ny.jpg "">
 </div>
 
+私達はクリスマスと新年の祝日を迎える前に最新で最高のOpenCV 3.4を発表でき大変嬉しく思います．
+
 ## 変更点
