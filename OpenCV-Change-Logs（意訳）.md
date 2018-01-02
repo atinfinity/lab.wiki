@@ -13,7 +13,9 @@
 ## version:3.4
 December, 2017
 
-さらに拡張されたdnnモジュール，その他の新しい機能追加，改善，バグ修正を含むOpenCV 3.4（NY 2018 edition）がリリースされようとしています．
+![](https://github.com/opencv/opencv/wiki/images/opencv_ny.jpg)
+
+さらに拡張された _dnn_ モジュール，その他の新しい機能追加，改善，バグ修正を含むOpenCV 3.4（NY 2018 edition）がリリースされました．
 
 ![](https://github.com/opencv/opencv/wiki/images/gsoc.png)
 
