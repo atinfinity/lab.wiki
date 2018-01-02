@@ -53,7 +53,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 * OpenCV(with Intel Media SDK)でハードウェアアクセラレーションによるビデオデコード/エンコードを行うための[ガイド](https://github.com/opencv/opencv/wiki/MediaSDK-encode-decode-backend)をMaksim Shabuninが書いてくれました．
 
-* 数か月前に[別のガイド](https://github.com/opencv/opencv/wiki/Profiling-OpenCV-Applications)がAlexander Alekhinによって追加されいましたが，OpenCVベースのアプリケーションをIntel Tracing Technology toolを使用してプロファイリングする方法はこれまで触れられていませんでした．
+* 数か月前に[別のガイド](https://github.com/opencv/opencv/wiki/Profiling-OpenCV-Applications)がAlexander Alekhinによって追加されていましたが，OpenCVベースのアプリケーションをIntel Tracing Technology toolを使用してプロファイリングする方法はこれまで触れられていませんでした．
 
 * GSoC 2017期間中にブラウザ内でOpenCVを使用する方法（JavaScriptバインディングを使用）に関する包括的な[チュートリアル](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html)が作成されました．
 
