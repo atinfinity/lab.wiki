@@ -1,6 +1,10 @@
 このページは<http://opencv.org/opencv-3-0.html>のサマリーを個人的に意訳したページです．また，原文にある内容が全て含まれていない場合があります．
 
 -----
+
+# OpenCV 3.0
+Jun 4, 2015<br><br>
+
 OpenCV開発チームは，これまでのOpenCVにおいて最も多くの機能を備え，最も高速で，高い安定性を実現した最新版のOpenCV 3.0正式リリースを発表しました．  
 
 3.0-rcからの変更点は<http://code.opencv.org/projects/opencv/wiki/ChangeLog>から知ることができます．
