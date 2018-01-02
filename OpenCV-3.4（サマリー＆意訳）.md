@@ -27,3 +27,11 @@ Alexander Alekhin, Dmitry Kurtaev, Maksim Shabunin, Li Peng, elenagvo, Vitaly Tu
 
 ### opencv_contrib
 sghoshcvc, Vladislav Sovrasov, Alexander Alekhin, Vitaly Tuzov, berak, Hamdi Sahloul, Maksim Shabunin, Pavel Rojtberg, Suman Ghosh, LaurentBerger, Leonardo BrÃ¡s, Suleyman TURKMEN, Adam Gradzki, Anup Parikh, Dmitry Kurtaev, Egor Pugin, Leonardo lontra, Oleg Kalachev, Vladislav Samsonov, cDc, fiammante, klchang, kurnianggoro, kushalvyaskv, sukhad-app
+
+## ダウンロード
+最新バージョンは[SourceForge](https://sourceforge.net/projects/opencvlibrary/)と[GitHub](https://github.com/opencv/opencv/releases/tag/3.4.0)から入手できます
+
+- Windows 自己展開アーカイブ: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.4.0/opencv-3.4.0-vc14_vc15.exe/download)
+- iOS framework: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.4.0/opencv-3.4.0-ios-framework.zip/download)
+- Android SDK: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.4.0/opencv-3.4.0-android-sdk.zip/download)
+- 全プラットフォームのソースコードはGitHubからダウンロードできます．: [zip](https://github.com/opencv/opencv/archive/3.4.0.zip)形式，[tar.gz](https://github.com/opencv/opencv/archive/3.4.0.tar.gz)形式
