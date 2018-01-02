@@ -55,7 +55,7 @@ Special thanks goes to:
 ## ダウンロード
 最新バージョンは[SourceForge](http://sourceforge.net/projects/opencvlibrary/)と[GitHub](https://github.com/Itseez/opencv/releases/tag/3.2.0)から入手できます
 
-- Windows 自己展開アーカイブ: [sourceforge](http://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.2.0/)
-- iOS framework: [sourceforge](http://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.2.0/)
-- Android SDK: [sourceforge](http://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.2.0/)
+- Windows 自己展開アーカイブ: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.2.0/opencv-3.2.0-vc14.exe/download)
+- iOS framework: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.2.0/opencv-3.2.0-ios-framework.zip/download)
+- Android SDK: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.2.0/opencv-3.2.0-android-sdk.zip/download)
 - 全プラットフォームのソースコードはGitHubからダウンロードできます．: [zip](https://github.com/Itseez/opencv/archive/3.2.0.zip)形式，[tar.gz](https://github.com/Itseez/opencv/archive/3.2.0.tar.gz)形式
