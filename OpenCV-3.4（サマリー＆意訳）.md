@@ -20,3 +20,10 @@ Dec 23, 2017
 OpenCV 3.4の変更点や新機能の詳細については<https://github.com/opencv/opencv/wiki/ChangeLog#version34>を参照ください．
 
 ## コントリビューター
+git logに基づいてコントリビューターのリストを以下に示します：
+
+### opencv
+Alexander Alekhin, Dmitry Kurtaev, Maksim Shabunin, Li Peng, elenagvo, Vitaly Tuzov, Suleyman TURKMEN, catree, Tomoaki Teshima, Sayed Adel, LaurentBerger, Vladislav Sovrasov, Wu Zhiwen, Pavel Rojtberg, Rostislav Vasilikhin, Vadim Pisarevsky, tribta, Bhanudutta, Fakabbir Amin, Mattia Rizzolo, Ryan Fox, Shinya Ishikawa, berak, dtmoodie, Akhilesh Kumar, Alexander Nesterov, Alexander Rybnikov, Amro, Andrey Smorodov, Arthur Pastel, Cartucho, Christof Kaufmann, David Geldreich, Elena Gvozdeva, Florian Echtler, Hamdi Sahloul, Haritha, Iago Suárez, Igor Wodiany, Ivan Pozdeev, Jacob MacRitchie, James Perkins, Jcrist99, Jiri Horner, Jonathan Viney, Juha Reunanen, KUANG Fangjun, Mikhail Paulyshka, Muhammad Abdullah, Nickola, Pushkal Katara, Riyuzakii, Roman Cattaneo, Shresth Verma, Simon Guo, Wei Hao, Wu, Zhiwen, alessandro faria, gdkessler, klchang, woody.chow, wxzs5, zhijackchen, zhongwuzw
+
+### opencv_contrib
+sghoshcvc, Vladislav Sovrasov, Alexander Alekhin, Vitaly Tuzov, berak, Hamdi Sahloul, Maksim Shabunin, Pavel Rojtberg, Suman Ghosh, LaurentBerger, Leonardo BrÃ¡s, Suleyman TURKMEN, Adam Gradzki, Anup Parikh, Dmitry Kurtaev, Egor Pugin, Leonardo lontra, Oleg Kalachev, Vladislav Samsonov, cDc, fiammante, klchang, kurnianggoro, kushalvyaskv, sukhad-app
