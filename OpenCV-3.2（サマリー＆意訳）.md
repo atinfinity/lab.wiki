@@ -2,6 +2,9 @@
 
 -----
 
+# OpenCV 3.2
+Dec 23, 2016<br><br>
+
 ## 変更点
 OpenCV 3.1からの詳細な変更点は <https://github.com/opencv/opencv/wiki/ChangeLog> から見つけることができます．
 ここではサマリーを述べることにします．
