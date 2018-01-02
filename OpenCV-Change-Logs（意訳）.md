@@ -33,7 +33,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 * JavaScriptバインディングは，dnnモジュールをカバーするように拡張されています．[チュートリアル](https://docs.opencv.org/master/d5/d86/tutorial_dnn_javascript.html)を参照ください．
 
-* また，dnnモジュールは，OpenCLによるiGPU向けの高速化が行われています．Peng Liや彼のチームに心から感謝します．
+* また，dnnモジュールは，OpenCLによるiGPU向けの高速化が行われています．特にMobileNet-SSDネットワークはOpenCV 3.3.1に比べて7倍高速に動作します．Peng Liや彼のチームに心から感謝します．
 
 ![](https://github.com/opencv/opencv/wiki/images/OpenCL.jpg)
 
@@ -43,7 +43,7 @@ opencv_dnnモジュールがさらに改善および拡張されました．
 
 ![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
 
-* Bit-exact 8-bit resizeが実装されました（現在，バイリニア補間とシングルチャンネル画像のみサポートされています）．使用するには`INTER_LINEAR_EXACT`の補間モードを指定してください．ライブラリの多くの箇所でこの新しいresizeに切り替えています． `Bit-exact`は任意のコンパイラなどを使用するプラットフォーム上で動作することを意味しています．同じスケールファクタ値では全く同じ結果が得られ，出力画像のピクセル値には差異（+/-1）は発生しません．この関数はOpenCV 3.3.1で追加されたいくつかのbit-exactアルゴリズムを補完します: `cvtColor(RGB<=>Lab, RGB<=>Luv)`
+* Bit-exact 8-bit resizeが実装されました（現在，バイリニア補間のみサポートされています）．使用するには`INTER_LINEAR_EXACT`の補間モードを指定してください．ライブラリの多くの箇所でこの新しいresizeに切り替えています． `Bit-exact`は任意のコンパイラなどを使用するプラットフォーム上で動作することを意味しています．同じスケールファクタ値では全く同じ結果が得られ，出力画像のピクセル値には差異（+/-1）は発生しません．この関数はOpenCV 3.3.1で追加されたいくつかのbit-exactアルゴリズムを補完します: `cvtColor(RGB<=>Lab, RGB<=>Luv)`
 
 ![](https://github.com/opencv/opencv/wiki/images/rtfm.png)
 
