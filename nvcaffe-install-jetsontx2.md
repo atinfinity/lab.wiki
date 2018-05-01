@@ -1,8 +1,11 @@
 Jetson TX2環境上でのNVCaffeインストール
 -----
 
+## はじめに
+このページでは、Jetson TX2環境上でのNVCaffeをインストールする手順をまとめています。
+
 ## NVCaffeとは
-[NVCaffe](https://github.com/NVIDIA/caffe)は、[BVLC Caffe](https://github.com/BVLC/caffe)からforkされたNVIDIAがメンテナンスしているCaffeでFP16での学習・推論サポートやcuDNN convolutionアルゴリズム自動選択など本家には無いNVIDIA GPU向けの機能が追加されています。詳細は[こちら](https://github.com/NVIDIA/caffe#nvcaffe)を参照ください。
+[NVCaffe](https://github.com/NVIDIA/caffe)は、[BVLC Caffe](https://github.com/BVLC/caffe)からforkされ、NVIDIAがメンテナンスしているCaffeです。また、NVCaffeは、FP16の学習・推論サポート、cuDNNにおけるconvolutionアルゴリズムの自動選択など、本家には無いNVIDIA GPU向けの機能が追加されています。詳細は[こちら](https://github.com/NVIDIA/caffe#nvcaffe)を参照ください。
 
 ## 開発環境
 筆者は以下の環境で動作確認しました。
@@ -15,7 +18,7 @@ Jetson TX2環境上でのNVCaffeインストール
 - CUDA ToolKit 9.0
 
 ## 依存パッケージのインストール
-以下のコマンドを実行してNVCaffeの依存パッケージをインストールする。
+以下のコマンドを実行してNVCaffeの依存パッケージをインストールします。
 
 ```shell
 $ sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler
@@ -27,7 +30,7 @@ $ sudo ln -s /usr/lib/aarch64-linux-gnu/libturbojpeg.so.0.1.0 /usr/lib/aarch64-l
 ```
 
 ## ソースコード取得
-以下のコマンドを実行してNVCaffeのソースコードを取得する（今回は`v0.17.0`を使用する）。
+以下のコマンドを実行してNVCaffeのソースコードを取得します（今回は`v0.17.0`を使用します）。
 
 ```shell
 $ git clone https://github.com/NVIDIA/caffe.git
@@ -36,20 +39,20 @@ $ git checkout v0.17.0
 ```
 
 ## ビルド設定
-以下のコマンドを実行する。
+以下のコマンドを実行します。
 
 ```shell
 $ cp Makefile.config.example Makefile.config
 ```
 
-その後、`Makefile.config`に対して以下の変更を加える
+その後、`Makefile.config`に対して以下の変更を加えます。
 
 - `USE_CUDNN := 1`
 - `OPENCV_VERSION := 3`
 - `CUDA_ARCH := -gencode arch=compute_62,code=sm_62`
 
 ## ビルド
-以下のコマンドを実行してNVCaffeをビルドする。
+以下のコマンドを実行してNVCaffeをビルドします。
 
 ```shell
 $ make -j4
@@ -57,7 +60,7 @@ $ make distribute
 ```
 
 ## パス設定
-NVCaffeのパスを通すために`.bashrc`を以下のように変更する。
+NVCaffeのパスを通すために`.bashrc`を以下のように変更します。
 
 ```diff
 + export CAFFE_ROOT=/home/nvidia/dev/caffe
@@ -65,7 +68,7 @@ NVCaffeのパスを通すために`.bashrc`を以下のように変更する。
 + export LD_LIBRARY_PATH=/usr/local/cuda-9.0/lib64:${CAFFE_ROOT}/build/lib:${LD_LIBRARY_PATH}
 ```
 
-その後、以下のコマンドを実行して`.bashrc`を反映させる。
+その後、以下のコマンドを実行して`.bashrc`を反映させます。
 
 ```shell
 $ source ~/.bashrc
