@@ -2,6 +2,7 @@ Jetson TX2環境上でのNVCaffeインストール
 -----
 
 ## NVCaffeとは
+[NVCaffe](https://github.com/NVIDIA/caffe)は、[BVLC Caffe](https://github.com/BVLC/caffe)からforkされたNVIDIAがメンテナンスしているCaffeでFP16での学習・推論サポートやcuDNN convolutionアルゴリズム自動選択など本家には無いNVIDIA GPU向けの機能が追加されています。詳細は[こちら](https://github.com/NVIDIA/caffe#nvcaffe)を参照ください。
 
 ## 依存パッケージのインストール
 以下のコマンドを実行してNVCaffeの依存パッケージをインストールする。
