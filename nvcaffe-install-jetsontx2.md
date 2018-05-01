@@ -62,6 +62,9 @@ $ source ~/.bashrc
 ```
 
 ## 動作確認
+以下のコマンドを実行することでNVCaffeのテストプログラムを実行することができます。  
+※ただし、Jetson TX2上で実行すると非常に時間が掛かります。
+
 ```shell
 $ make runtest
 ```
