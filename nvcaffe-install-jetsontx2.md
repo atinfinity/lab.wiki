@@ -10,7 +10,10 @@ Jetson TX2環境上でのNVCaffeインストール
 ## 開発環境
 筆者は以下の環境で動作確認しました。
 
+### ハードウェア
 - Jetson TX2
+
+### ソフトウェア
 - JetPack 3.2
 - Ubuntu 16.04 64bit
 - [NVCaffe v0.17.0](https://github.com/NVIDIA/caffe/releases/tag/v0.17.0)
