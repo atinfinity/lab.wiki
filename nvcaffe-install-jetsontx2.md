@@ -1,7 +1,6 @@
 Jetson TX2環境上でのNVCaffeインストール
 -----
 
-# NVCaffeをJetson TX2上にインストールする
 ## NVCaffeとは
 
 ## 依存パッケージのインストール
