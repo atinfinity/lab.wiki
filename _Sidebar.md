@@ -1,8 +1,8 @@
-###  [[Home]]
+##  [[Home]]
 ---
 
-### Menu
-#### Computer Vision
+## Menu
+### Computer Vision
 - [[OpenCV]]
 - [[OpenVX]]
 - [[Halide]]
@@ -10,7 +10,7 @@
 ### GPGPU
 - [[MAGMA]]
 
-#### AR
+### AR
 - [[ArUco]]
 
 ### ROS
@@ -19,15 +19,15 @@
 ### Jetson
 - [[Jetson TX2]]
 
-#### ARM
+### ARM
 - [[ARMプログラミング]]
 
-#### プログラミング言語
+### プログラミング言語
 - [[Python]]
 
-#### 開発環境
+### 開発環境
 - [[Android]]
 - [[開発ツール]]
 
-#### 勉強会
+### 勉強会
 - [[勉強会発表資料]]
