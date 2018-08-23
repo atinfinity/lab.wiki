@@ -13,3 +13,13 @@ Alexander Alekhin, Dmitry Kurtaev, Li Peng, Maksim Shabunin, Fangjun Kuang, Vita
 
 ### opencv_contrib
 Pavel Rojtberg, Hamdi Sahloul, Alexander Alekhin, KUANG Fangjun, Maksim Shabunin, Vitaly Tuzov, berak, catree, Adam, Andrej Muhič, Fangjun Kuang, John Cant, Kv Manohar, Plamen Dimitrov, Suleyman TURKMEN, Yujun Shi, adrianheron, caseymcc, klchang
+
+## ダウンロード
+いつものように最新バージョンは<https://github.com/opencv/opencv/tree/3.4.1>からcloneすることができ，Windows、Android、iOSの場合はバイナリパッケージ形式でSourceForgeからダウンロードできます．
+
+- Windows 自己展開アーカイブ: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-win/3.4.1/opencv-3.4.1-vc14_vc15.exe/download)
+- iOS framework: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-ios/3.4.1/opencv-3.4.1-ios-framework.zip/download)
+- Android SDK: [sourceforge](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/3.4.1/opencv-3.4.1-android-sdk.zip/download)
+
+Yours truly,  
+OpenCV dev team
