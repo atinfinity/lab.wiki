@@ -41,6 +41,7 @@ $ cd cmake-3.12.2
 $ ./bootstrap
 $ make -j4
 $ sudo make install
+$ sudo ldconfig
 ```
 
 ## Intel RealSense SDKのソースコード取得
