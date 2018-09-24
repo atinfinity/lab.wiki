@@ -57,7 +57,7 @@ $ sudo udevadm control --reload-rules && udevadm trigger
 $ sudo reboot
 ```
 
-## librealsenseのビルド
+## librealsenseインストール
 ```shell
 $ cd librealsense
 $ mkdir build
