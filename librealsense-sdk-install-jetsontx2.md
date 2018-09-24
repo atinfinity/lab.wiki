@@ -42,7 +42,7 @@ $ make -j4
 $ sudo make install
 ```
 
-## USB setting
+## USB設定
 ```shell
 $ git clone https://github.com/IntelRealSense/librealsense.git
 $ cd librealsense
