@@ -2,7 +2,7 @@ NVCaffeインストール（Jetson TX2環境）
 -----
 
 ## はじめに
-このページでは、Jetson TX2環境上でのNVCaffeをインストールする手順をまとめています。
+このページでは、Jetson TX2環境上でNVCaffeをインストールする手順をまとめています。
 
 ## NVCaffeとは
 [NVCaffe](https://github.com/NVIDIA/caffe)は、[BVLC Caffe](https://github.com/BVLC/caffe)からforkされ、NVIDIAがメンテナンスしているCaffeです。また、NVCaffeは、FP16の学習・推論サポート、cuDNNにおけるconvolutionアルゴリズムの自動選択など、本家には無いNVIDIA GPU向けの機能が追加されています。詳細は[こちら](https://github.com/NVIDIA/caffe#nvcaffe)を参照ください。
