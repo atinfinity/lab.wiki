@@ -21,7 +21,7 @@ OpenCV 4.0正式リリース前の最初の中間リリースであるOpenCV 4.0
 
 さらにOpenCV 4.0 alphaでは他にはない以下の機能があります．:
 
-- OpenCV 4.0はC++11ライブラリとなり，C++11準拠のコンパイラが必要になります．したがって，ラムダ関数を持つparallel_for、cv::Matでの便利なiteration，要素リストによるcv::Matの初期化などの素晴らしい機能が標準で利用可能となります．
+- OpenCV 4.0はC++11ライブラリとなり，C++11準拠のコンパイラが必要になります．したがって，ラムダ関数を持つ`cv::parallel_for_`，cv::Matでの便利なiteration，要素リストによるcv::Matの初期化などの素晴らしい機能が標準で利用可能となります．
 - `cv::String`と`cv::Ptr`をC++標準の`std::string`と`std::shared_ptr`に置き換えました．また，`std::threads`のスレッドプールを`cv::parallel_for_`のバックエンドとして使用できるようになりました．
 - OpenCV 1.xのlegacy C API（`CvMat`，`IplImage`など）は部分的に削除されています．これらのクリーンアップはOpenCV 4.0正式リリースまでにほぼ完了させる必要があります．
 - 基本的なFP16サポート追加（`CV_16F`という新しいtypeの追加）
