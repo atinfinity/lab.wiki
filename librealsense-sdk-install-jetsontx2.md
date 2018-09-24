@@ -74,4 +74,4 @@ USB3ポートにIntel RealSense D435を接続し，rs-captureを起動します�
 ```
 
 ## 参考URL
-- https://mikeisted.wordpress.com/2018/04/09/intel-realsense-d435-on-jetson-tx2/
+- [Intel Realsense D435 on Jetson TX2 – Mike Isted](https://mikeisted.wordpress.com/2018/04/09/intel-realsense-d435-on-jetson-tx2/)
