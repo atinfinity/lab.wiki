@@ -32,7 +32,7 @@ $ sudo apt-get install cmake-curses-gui
 ```
 
 ## 最新版CMakeインストール
-[Installing CMake](https://cmake.org/install/)を参考にして最新版のCMakeをインストールします．
+`BUILD_WITH_CUDA`のフラグを有効にすると[CMake v3.8以上が必要となる](https://github.com/IntelRealSense/librealsense/blob/v2.16.0/CMakeLists.txt#L16)となるため，[Installing CMake](https://cmake.org/install/)を参考にして最新版のCMakeをインストールします．
 
 ```shell
 $ wget https://cmake.org/files/v3.12/cmake-3.12.2.tar.gz
