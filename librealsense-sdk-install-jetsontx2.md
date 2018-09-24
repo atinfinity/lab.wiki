@@ -42,11 +42,15 @@ $ make -j4
 $ sudo make install
 ```
 
-## USB設定
+## Intel RealSense SDKのソースコード取得
 ```shell
 $ git clone https://github.com/IntelRealSense/librealsense.git
 $ cd librealsense
 $ git checkout v2.16.0
+```
+
+## USB設定
+```shell
 $ sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
 $ sudo udevadm control --reload-rules && udevadm trigger
 $ sudo reboot
