@@ -1,4 +1,4 @@
-Jetson TX2環境上でのIntel RealSense SDKインストール
+Jetson TX2環境上での[Intel RealSense SDK](https://github.com/IntelRealSense/librealsense)インストール
 -----
 
 ## はじめに
@@ -16,6 +16,7 @@ Jetson TX2環境上でのIntel RealSense SDKインストール
 - Ubuntu 16.04 64bit
 - gcc 5.4.0
 - CUDA ToolKit 9.0
+- [Intel RealSense SDK v2.16.0](https://github.com/IntelRealSense/librealsense/releases/tag/v2.16.0)
 
 ## 依存パッケージのインストール
 以下のコマンドを実行してIntel RealSense SDKの依存パッケージをインストールします．
