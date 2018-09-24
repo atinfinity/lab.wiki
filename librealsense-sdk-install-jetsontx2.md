@@ -41,7 +41,6 @@ $ cd cmake-3.12.2
 $ ./bootstrap
 $ make -j4
 $ sudo make install
-$ sudo ldconfig
 ```
 
 ## Intel RealSense SDKのソースコード取得
@@ -68,6 +67,7 @@ $ cd build
 $ cmake -DBUILD_EXAMPLES=true -DCMAKE_BUILD_TYPE=release -DBUILD_UNIT_TESTS=false -DBUILD_WITH_CUDA=true ..
 $ make -j4
 $ sudo make install
+$ sudo ldconfig
 ```
 
 ## rs-captureの起動
