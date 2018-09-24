@@ -1,4 +1,4 @@
-Jetson TX2環境上でのNVCaffeインストール
+NVCaffeインストール（Jetson TX2環境）
 -----
 
 ## はじめに
