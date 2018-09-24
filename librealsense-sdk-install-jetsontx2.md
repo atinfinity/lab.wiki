@@ -64,13 +64,14 @@ $ mkdir build
 $ cd build
 $ cmake -DBUILD_EXAMPLES=true -DCMAKE_BUILD_TYPE=release -DBUILD_UNIT_TESTS=false -DBUILD_WITH_CUDA=true ..
 $ make -j4
+$ sudo make install
 ```
 
 ## rs-captureの起動
 USB3ポートにIntel RealSense D435を接続し，rs-captureを起動します．
 
 ```shell
-./examples/capture/rs-capture 
+/usr/local/bin/rs-capture
 ```
 
 ## 参考URL
