@@ -1,8 +1,8 @@
-Jetson TX2環境上での[Intel RealSense SDK](https://github.com/IntelRealSense/librealsense)インストール
+Intel RealSense SDKインストール（Jetson TX2環境）
 -----
 
 ## はじめに
-このページでは、Jetson TX2環境にてIntel RealSense SDKをインストールする手順をまとめています．
+このページでは、Jetson TX2環境にて[Intel RealSense SDK](https://github.com/IntelRealSense/librealsense)をインストールする手順をまとめています．
 
 ## 開発環境
 筆者は以下の環境で動作確認しました．
