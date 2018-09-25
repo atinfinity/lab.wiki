@@ -57,7 +57,7 @@ $ sudo udevadm control --reload-rules && udevadm trigger
 $ sudo reboot
 ```
 
-## librealsenseインストール
+## Intel RealSense SDKインストール
 Intel RealSense SDKにおいてGPU利用を有効化するために`BUILD_WITH_CUDA`のフラグをONにしてビルドします．
 
 ```shell
