@@ -179,8 +179,8 @@ sudo apt-get -yV install liblapacke-dev
 また，ATLASを使う場合は以下の手順でパッケージをインストールできます。
 
 ```
-sudo apt-get install libatlas-base-dev
-sudo apt-get install liblapacke-dev
+sudo apt-get -yV install libatlas-base-dev
+sudo apt-get -yV install liblapacke-dev
 ```
 
 ---
