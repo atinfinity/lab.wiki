@@ -18,7 +18,7 @@ $ sudo service docker stop
 
 ## /var/lib/dockerのデータ退避
 これまでのデータは`/var/lib/docker`に残っているので外部ストレージにデータを退避します．  
-ここでは`/mnt/extra/docker`に退避することとします．
+以降の説明では，`/mnt/extra/docker`に外部ストレージがマウントされていることとします．
 
 ```shell
 $ sudo mkdir /mnt/extra/docker
