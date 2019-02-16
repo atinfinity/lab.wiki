@@ -4,6 +4,8 @@
 通常，docker imageは`/var/lib/docker`以下に保存されますが，使い方によっては容量が大きな別ストレージに保存したいということもあります．ここではdocker image保存先を外部ストレージに変更する方法をまとめます．
 
 ## 動作確認環境
+- OS : Ubuntu 18.04 64 bit
+- Docker : v18.09.2
 
 ## dockerサービス停止
 設定変更を行う前にdockerのサービスを停止させます．
@@ -40,10 +42,20 @@ $ sudo service docker start
 
 ## 動作確認
 ```shell
-$ docker info
+$ docker info | grep "Docker Root Dir"
 ```
 
+と実行して
+
+```shell
+Docker Root Dir: /mnt/extra/docker
+```
+
+となっていれば設定が正しく反映できていることがわかります．
+
 ## 不要ファイルの削除
+これまでの設定で`/var/lib/docker`は不要になったので削除しておきます．
+
 ```shell
 $ sudo rm -rf /var/lib/docker
 ```
