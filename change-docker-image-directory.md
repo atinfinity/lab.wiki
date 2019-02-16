@@ -1,15 +1,20 @@
 # docker image保存先を外部ストレージに変更する
 
 ## はじめに
+通常，docker imageは`/var/lib/docker`以下に保存されますが，使い方によっては容量が大きな別ストレージに保存したいということもあります．ここではdocker image保存先を外部ストレージに変更する方法をまとめます．
 
 ## 動作確認環境
 
 ## dockerサービス停止
+設定変更を行う前にdockerのサービスを停止させます．
+
 ```shell
 $ sudo service docker stop
 ```
 
 ## /var/lib/dockerのデータ退避
+これまでのデータは`/var/lib/docker`に残っているので外部ストレージにデータを退避します．  
+ここでは`/mnt/extra/docker`に退避することとします．
 
 ```shell
 $ sudo mkdir /mnt/extra/docker
@@ -17,7 +22,7 @@ $ sudo rsync -aXS /var/lib/docker/. /mnt/extra/docker/
 ```
 
 ## 設定変更
-`/etc/docker/daemon.json` でデータ保存先を`/mnt/extra/docker`に設定します．
+`/etc/docker/daemon.json`に以下のような記述を行うことでdocker imageのデータ保存先を`/mnt/extra/docker`に設定します．
 
 ```json
 {
@@ -26,6 +31,8 @@ $ sudo rsync -aXS /var/lib/docker/. /mnt/extra/docker/
 ```
 
 ## 設定の反映
+上記の設定を反映するために以下のコマンドを実行し，デーモンをリロードし，dockerサービスを再起動します．
+
 ```shell
 $ sudo systemctl daemon-reload
 $ sudo service docker start
@@ -34,6 +41,11 @@ $ sudo service docker start
 ## 動作確認
 ```shell
 $ docker info
+```
+
+## 不要ファイルの削除
+```shell
+$ sudo rm -rf /var/lib/docker
 ```
 
 ## 参考URL
