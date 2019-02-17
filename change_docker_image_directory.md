@@ -35,7 +35,7 @@ $ sudo rsync -aXS /var/lib/docker/. /mnt/extra/docker/
 ```
 
 ## 設定の反映
-上記の設定を反映するために以下のコマンドを実行し，デーモンをリロードし，dockerサービスを再起動します．
+これまでの設定を反映するために以下のコマンドを実行し，デーモンをリロードしてdockerサービスを起動します．
 
 ```shell
 $ sudo systemctl daemon-reload
