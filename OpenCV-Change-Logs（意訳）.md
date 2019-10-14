@@ -27,11 +27,15 @@ OpenCV 4.xの秋のアップデートがリリースされました．
     * カスタムレイヤー管理の新しいアプローチ．現在，すべてのOpenCVレイヤーのフォールバックはIEのカスタムレイヤーとして実装されており，グラフの分割が少なくなるため効率が向上します．
   * `dnn::Model`クラスと`dnn::ClassificationModel`, `dnn::DetectionModel`, `dnn::SegmentationModel`などのタスク固有クラスを導入した高レベルAPIの追加．ディープラーニングネットワークの自動前処理および後処理をサポートします．
 
+![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
+
 * パフォーマンス改善およびサポートするプラットフォーム追加：
   * MIPS platformsのためのMSA SIMD実装追加: https://github.com/opencv/opencv/pull/15422
   * OpenCV.jsの最適化 (GSoC projectの一部としてスレッド並列化およびSIMD実装が行われました): https://github.com/opencv/opencv/pull/15371
   * SIMD intrinsicsを用いた最適化の拡充: dotProd, FAST corners, HOG, LK pyramid (VSX), norm, warpPerspective, etc
   * Cascade Lake世代CPU検出処理のバグ修正
+
+![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
 * OpenCVコミュニティからの多くの素晴らしいパッチ適用：
   * GUI: topmostウィンドウモードサポート(Win32/COCOA)：https://github.com/opencv/opencv/pull/14872
