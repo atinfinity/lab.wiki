@@ -20,7 +20,7 @@ OpenCV 4.xの秋のアップデートがリリースされました．
 
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
-* DNNモジュール:
+* DNNモジュール：
   * Intel® Inference Engineバックエンド(OpenVINO™)追加：
     * 2019R3サポート
     * modern IE Core APIサポート
