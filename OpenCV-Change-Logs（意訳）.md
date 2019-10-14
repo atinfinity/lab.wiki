@@ -1,5 +1,6 @@
 このページは<https://github.com/opencv/opencv/wiki/ChangeLog>を個人的に意訳したページです．また，原文にある内容が全て含まれていない場合があります．
 
+- [OpenCV 4.1.2](#4.1.2)
 - [OpenCV 3.4](#3.4)
 - [OpenCV 3.3.1](#3.3.1)
 - [OpenCV 3.3](#3.3)
@@ -8,6 +9,154 @@
 - [OpenCV 3.0](#3.0)
 
 -----
+
+<a name="4.1.2"></a>
+## version:4.1.2
+October, 2019  
+
+OpenCV 4.xの秋のアップデートがリリースされました．  
+
+本リリースのハイライト：
+
+* DNNモジュール:
+  * Intel® Inference Engineバックエンド(OpenVINO™)：
+    * 2019R3サポート
+    * modern IE Core APIサポート
+    * カスタムレイヤー管理の新しいアプローチ．現在，すべてのOpenCVレイヤーのフォールバックはIEのカスタムレイヤーとして実装されており，グラフの分割が少なくなるため効率が向上します．
+  * `dnn::Model`クラスと`dnn::ClassificationModel`, `dnn::DetectionModel`, `dnn::SegmentationModel`などのタスク固有クラスを導入した高レベルAPIの追加．ディープラーニングネットワークの自動前処理および後処理をサポートします．
+
+* パフォーマンス改善およびサポートするプラットフォーム追加：
+  * MIPS platformsのためのMSA SIMD実装追加: https://github.com/opencv/opencv/pull/15422
+  * OpenCV.jsの最適化 (GSoC projectの一部としてスレッド並列化およびSIMD実装が行われました): https://github.com/opencv/opencv/pull/15371
+  * SIMD intrinsicsを用いた最適化の拡充: dotProd, FAST corners, HOG, LK pyramid (VSX), norm, warpPerspective, etc
+  * Cascade Lake世代CPU検出処理のバグ修正
+
+* OpenCVコミュニティからの多くの素晴らしいパッチ適用：
+  * GUI: topmostウィンドウモードサポート(Win32/COCOA)：https://github.com/opencv/opencv/pull/14872
+  * Java: 多次元のMat.toString()を扱う場合のバグ修正：https://github.com/opencv/opencv/pull/15181
+  * "Turbo" colormapの実装追加 https://github.com/opencv/opencv/pull/15388
+  * QRコード検出の検出精度改善：https://github.com/opencv/opencv/pull/15356
+  * GSoC: learning-based super-resolutionモジュール追加：https://github.com/opencv/opencv_contrib/pull/2229 and https://github.com/opencv/opencv_contrib/pull/2231
+  * 白いarucoマーカーのコーナー検出精度改善：https://github.com/opencv/opencv_contrib/pull/2236
+  * arucoマーカーのパターン生成ツール追加：https://github.com/opencv/opencv_contrib/pull/2250
+  * そして，サンプル/チュートリアルのコードを改善し，クリーンアップしてくれた[@sturkmen72](http://github.com/sturkmen72)に感謝します
+
+* 重大な変更：
+  * calcHist()の精度をしきい値で固定する変更
+
+### Contributors
+
+<details>
+<summary>opencv (74 contributors)</summary>
+<pre>
+git shortlog --no-merges -ns 4.1.1..4.1.2
+    55  Alexander Alekhin
+    18  Dmitry Kurtaev
+    16  Maksim Shabunin
+     8  Vitaly Tuzov
+     7  Paul E. Murphy
+     6  Andrey Golubev
+     6  Lubov Batanina
+     5  Suleyman TURKMEN
+     4  AsyaPronina
+     4  luz.paz
+     3  Anton Potapov
+     3  Chip Kerchner
+     3  ChipKerchner
+     3  Sebastián Gurin
+     3  smirnov-alexey
+     2  Braedy Kuzma
+     2  Dmitry Budnikov
+     2  Hugo Lindström
+     2  John Smith
+     2  Marcin Tolysz
+     2  Talamanov, Anatoliy
+     2  TheGoddessInari
+     2  Tomoaki Teshima
+     2  Victor Romero
+     2  Zyrin
+     2  atinfinity
+     2  dab0bby
+     2  ilbalance
+     1  APrigarina
+     1  Alexey Smirnov
+     1  Andrew Ryrie
+     1  Brandon
+     1  Daniel Kapusi
+     1  David Carlier
+     1  Diego
+     1  Dmitry Matveev
+     1  Douwe Gelling
+     1  Elms
+     1  Everton Constantino
+     1  Evgeny Latkin
+     1  Giles Payne
+     1  Ilya Lavrenov
+     1  Jaime
+     1  Jake Howard
+     1  Kazuma Furuhashi
+     1  LaurentBerger
+     1  Mark Harfouche
+     1  Martti Laine
+     1  Matt Bennett
+     1  Matthias Gehre
+     1  OrestChura
+     1  Philippe FOUBERT
+     1  Pinaev Danil
+     1  Prakhar Varshney
+     1  Rosen Penev
+     1  Sayed Adel
+     1  Sean McBride
+     1  Sebastián Gurín
+     1  Thang Tran
+     1  Vishal Chiluka
+     1  Wenzhao Xiang
+     1  Wise86
+     1  andrey-golubev
+     1  ann
+     1  berak
+     1  collin
+     1  craterkamath
+     1  dcouwenh
+     1  fishjam
+     1  huihut
+     1  mipsopen-fwu
+     1  takacsd
+     1  xitong
+     1  yaohai [姚海]
+</pre>
+</details>
+
+<details>
+<summary>opencv_contrib (24 contributors)</summary>
+<pre>
+git shortlog --no-merges -ns 4.1.1..4.1.2
+     4  Alexander Alekhin
+     2  Maksim Shabunin
+     2  Marcin Tolysz
+     2  Tomoaki Teshima
+     1  Daniel Canelhas
+     1  Fanny Monori
+     1  Geert Willems
+     1  Graham Reeves
+     1  Josh Chien
+     1  Moeed
+     1  Nicolas Abril
+     1  Nuzhny007
+     1  Paul Debus
+     1  Rajkiran Natarajan
+     1  SSE4
+     1  Suleyman TURKMEN
+     1  Tobias Senst
+     1  Vishal Bhaskar Chiluka
+     1  Xavier Weber
+     1  adilfaqah
+     1  berak
+     1  clunietp
+     1  kqwyf
+     1  lizeth huertas
+</pre>
+</details>
 
 <a name="3.4"></a>
 ## version:3.4
