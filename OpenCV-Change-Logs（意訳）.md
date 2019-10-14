@@ -380,6 +380,8 @@ OpenCV 4.xの春のアップデートがリリースされました．
 
 Highlights of this release:
 
+![](https://github.com/opencv/opencv/wiki/images/dnn.png)
+
 * DNN module:
   * Reduced peak memory consumption for some models by up to 30%.
   * Updated and improved integration with Intel Inference Engine:
@@ -389,12 +391,18 @@ Highlights of this release:
     * Extended OpenCV DNN samples to support various models from [OpenVINO Open Model Zoo](https://github.com/opencv/open_model_zoo)
   * New networks from TensorFlow Object Detection API: Faster-RCNNs, SSDs and Mask-RCNN with dilated convolutions, FPN SSD
 
+![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
+
 * Performance improvements:
   * More optimization using AVX2 instruction set.
   * Automatic runtime dispatching is available for large set of functions from core and imgproc modules.
 
+![](https://github.com/opencv/opencv/wiki/images/android_ocv_small.png)
+
 * Android support:
   * VideoCapture C++ interface supports [Android Media NDK (21+) video I/O file capture back-end](https://github.com/opencv/opencv/pull/14005)
+
+![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
 * Integrated many great patches from OpenCV community:
   * [Matplotlib Perceptually Uniform Sequential colormaps](https://github.com/opencv/opencv/pull/13587)
