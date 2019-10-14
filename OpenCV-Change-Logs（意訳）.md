@@ -11,6 +11,7 @@
 -----
 
 <a name="4.1.2"></a>
+
 ## version:4.1.2
 October, 2019  
 
@@ -164,7 +165,184 @@ git shortlog --no-merges -ns 4.1.1..4.1.2
 </pre>
 </details>
 
+<a name="4.1.1"></a>
+
+## version:4.1.1
+
+July, 2019  
+
+OpenCV 4.xの夏のアップデートがリリースされました．  
+
+本リリースのハイライト：
+
+* DNNモジュール：
+  * 3D convolution networks initial support. There are Convolution, BatchNorm, Pooling, Eltwise layers implemented. Deconvolution3D layer is supported with DNN_BACKEND_INFERENCE_ENGINE only for now. Check [Action recognition sample](https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/action_recognition.py).
+  * Intel Inference Engine backend:
+    * 2018R5 release is now minimal supported version
+    * Asynchornous inference support. Use `cv::dnn::Net::forwardAsync` which returns `std::future<Mat>` instance. Check updated object detection samples for details: [C++](https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/object_detection.cpp), [Python](https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/object_detection.py)<br><p>OpenCV face detection network efficiency on a single Intel Neural Compute Stick 2:</p><table>
+<thead>
+<tr>
+<th>sync</th>
+<th>x3 asynchronous forwards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>26.43 FPS</td>
+<td>53.2 FPS (x2.01)</td>
+</tr>
+</tbody>
+</table><br>
+<li>
+<p>Deep learning networks visualization diagrams using dot files (<code>cv::dnn::Net::dumpToFile</code>).</p>
+</li>
+<li>
+<p>A lot of improvements for ONNX and TenforFlow importers.</p>
+</li>
+
+* Performance improvements:
+  * AVX512 SIMD backend for wide universal intrinsics (w.u.i.)
+  * More optimizations using wide universal intrinsics
+
+* Android support:
+  * Added CameraActivity utility class to automate Camera permission handling on Android
+  * Changed default C++ runtime: c++_static -> c++_shared
+  * Unified code for frame size selection between JavaCamera2View / JavaCameraView
+
+* And many other great patches from OpenCV community:
+  * Added IPPE method for planar pose estimation in solvePnP ( https://github.com/opencv/opencv/pull/14362 )
+  * Added solvePnPRefineLM and solvePnPRefineVVS ( https://github.com/opencv/opencv/pull/14431 )
+  * Logging revamp ( https://github.com/opencv/opencv/pull/13909 by @kinchungwong )
+  * opencv_contrib: [Tracking-by-Matching approach](https://github.com/opencv/opencv_contrib/pull/2182)
+  * opencv_contrib: added [AR samples into ovis module](https://github.com/opencv/opencv_contrib/pull/2150)
+
+* Breaking changes:
+  * solveP3P, solvePnP and solvePnPGeneric return result in double precision unless the parameters are not empty
+
+### Contributors
+<details>
+<summary>opencv (82 contributors)</summary>
+<pre>
+git shortlog --no-merges -ns 4.1.0..4.1.1
+   129	Alexander Alekhin
+    32	Dmitry Kurtaev
+    19	Maksim Shabunin
+    14	Vitaly Tuzov
+    11	Lubov Batanina
+    11	Ruslan Garnov
+     8	Andrey Golubev
+     7	atalaman
+     6	Ahmed Ashour
+     5	Anton Potapov
+     5	Rostislav Vasilikhin
+     5	Thang Tran
+     4	Liubov Batanina
+     4	catree
+     3	Alexey Smirnov
+     3	LaurentBerger
+     3	SchultzC
+     3	Stefan Brüns
+     3	Tomoaki Teshima
+     3	arnaudbrejeon
+     3	mehlukas
+     2	Chip Kerchner
+     2	David Carlier
+     2	Diego
+     2	Giles Payne
+     2	Hugo Lindström
+     2	Jan Starzynski
+     2	Pavel Rojtberg
+     2	Sayed Adel
+     2	Suleyman TURKMEN
+     2	gal0is
+     2	utibenkei
+     1	Adam Rankin
+     1	Alexander Nesterov
+     1	Alexey Nikolaev
+     1	Allan Rodriguez
+     1	Apoorv Goel
+     1	AsyaPronina
+     1	Cameron Martin
+     1	Chip Kerchner Chip.Kerchner@ibm.com
+     1	Dal Rupnik
+     1	Daniel Ingram
+     1	Fady Essam
+     1	Feng Chen
+     1	Guillaume Jacob
+     1	James Bowley
+     1	Joe Howse
+     1	Kang
+     1	Kang Yifei
+     1	Kohei Yoshida
+     1	Lukas Mehl
+     1	Madhav
+     1	Manolis Stamatogiannakis
+     1	Manthan Keim
+     1	Nick Yang
+     1	Nuzhny007
+     1	Rafa Gomez-Jordana
+     1	Ryan Wong
+     1	Sergiu Deitsch
+     1	Sheel-Patel
+     1	StefanBruens
+     1	Ted Steiner
+     1	Tomasz Gorochowik
+     1	Vishal Chiluka
+     1	Yashas Samaga B L
+     1	anton-potapov
+     1	armenpoghosov
+     1	bommo1
+     1	dianlujitao
+     1	jxu
+     1	kiwixz
+     1	kupferb
+     1	lain
+     1	masa-iwm
+     1	michal-kowalczyk
+     1	ostarling
+     1	rasmus25
+     1	seungju
+     1	take1014
+     1	tribta
+     1	vdgussem
+     1	wenzhao
+</pre>
+</details>
+
+<details>
+<summary>opencv_contrib (25 contributors)</summary>
+<pre>
+git shortlog --no-merges -ns 4.1.0..4.1.1
+     6	Alexander Alekhin
+     4	Pavel Rojtberg
+     3	dnandha
+     2	Ahmed Ashour
+     2	LaurentBerger
+     2	Leonid Beynenson
+     2	Rostislav Vasilikhin
+     2	Tomoaki Teshima
+     1	Andrew
+     1	James Bowley
+     1	Krutika Bapat
+     1	Lizeth Huertas
+     1	RAJKIRAN NATARAJAN
+     1	Suleyman TURKMEN
+     1	Tobias Senst
+     1	Vishal Chiluka
+     1	aj28faty
+     1	berak
+     1	bitsun
+     1	catree
+     1	clunietp
+     1	lichun
+     1	mehlukas
+     1	sebastian
+     1	tegusi
+</pre>
+</details>
+
 <a name="3.4"></a>
+
 ## version:3.4
 December, 2017
 
