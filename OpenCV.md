@@ -46,10 +46,13 @@ OpenCV
 - [[arucoモジュールを使ってみる]]
 - [[OpenCV 3.3.0で追加されたCMakeフラグ]]
 
-## その他
+## OpenCV Advent Calendar
 - [[OpenCV Advent Calendar 2015投稿記事]]
 - [[OpenCV Advent Calendar 2016投稿記事]]
 - [[OpenCV Advent Calendar 2017投稿記事]]
+- [[OpenCV Advent Calendar 2018投稿記事]]
+
+## その他
 - [[OpenCV Change Logs（意訳）]]
 - [[OpenCV 3.0（サマリー＆意訳）]]
 - [[OpenCV 3.1（サマリー＆意訳）]]
