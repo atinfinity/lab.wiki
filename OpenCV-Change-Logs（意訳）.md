@@ -223,14 +223,20 @@ OpenCV 4.xの夏のアップデートがリリースされました．
 </li>
 </ul>
 
+![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
+
 * Performance improvements:
   * AVX512 SIMD backend for wide universal intrinsics (w.u.i.)
   * More optimizations using wide universal intrinsics
+
+![](https://github.com/opencv/opencv/wiki/images/android_ocv_small.png)
 
 * Android support:
   * Added CameraActivity utility class to automate Camera permission handling on Android
   * Changed default C++ runtime: c++_static -> c++_shared
   * Unified code for frame size selection between JavaCamera2View / JavaCameraView
+
+![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
 * And many other great patches from OpenCV community:
   * Added IPPE method for planar pose estimation in solvePnP ( https://github.com/opencv/opencv/pull/14362 )
