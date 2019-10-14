@@ -176,11 +176,50 @@ OpenCV 4.xの夏のアップデートがリリースされました．
 
 本リリースのハイライト：
 
-* DNNモジュール：
-  * 3D convolution networks initial support. There are Convolution, BatchNorm, Pooling, Eltwise layers implemented. Deconvolution3D layer is supported with DNN_BACKEND_INFERENCE_ENGINE only for now. Check [Action recognition sample](https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/action_recognition.py).
-  * Intel Inference Engine backend:
-    * 2018R5 release is now minimal supported version
-    * Asynchornous inference support. Use `cv::dnn::Net::forwardAsync` which returns `std::future<Mat>` instance. Check updated object detection samples for details: [C++](https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/object_detection.cpp), [Python](https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/object_detection.py)
+<ul>
+<li>
+<p>DNN module:</p>
+<ul>
+<li>
+<p>3D convolution networks initial support. There are Convolution, BatchNorm, Pooling, Eltwise layers implemented. Deconvolution3D layer is supported with <code>DNN_BACKEND_INFERENCE_ENGINE</code> only for now. Check <a href="https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/action_recognition.py">Action recognition sample</a>.</p>
+</li>
+<li>
+<p>Intel Inference Engine backend:</p>
+<ul>
+<li>
+<p>2018R5 release is now minimal supported version</p>
+</li>
+<li>
+<p>Asynchornous inference support. Use <code>cv::dnn::Net::forwardAsync</code> which returns <code>std::future&lt;Mat&gt;</code> instance. Check updated object detection samples for details: <a href="https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/object_detection.cpp">C++</a>, <a href="https://github.com/opencv/opencv/blob/4.1.1/samples/dnn/object_detection.py">Python</a></p>
+<p>OpenCV face detection network efficiency on a single Intel Neural Compute Stick 2:</p>
+<table>
+<thead>
+<tr>
+<th>sync</th>
+<th>x3 asynchronous forwards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>26.43 FPS</td>
+<td>53.2 FPS (x2.01)</td>
+</tr>
+</tbody>
+</table>
+<p>details: <a href="https://github.com/opencv/opencv/pull/14516">https://github.com/opencv/opencv/pull/14516</a></p>
+</li>
+</ul>
+</li>
+<li>
+<p>Deep learning networks visualization diagrams using dot files (<code>cv::dnn::Net::dumpToFile</code>).</p>
+</li>
+<li>
+<p>A lot of improvements for ONNX and TenforFlow importers.</p>
+</li>
+</ul>
+</li>
+</ul>
+
 * Performance improvements:
   * AVX512 SIMD backend for wide universal intrinsics (w.u.i.)
   * More optimizations using wide universal intrinsics
