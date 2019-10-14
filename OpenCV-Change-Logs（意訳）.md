@@ -21,7 +21,7 @@ OpenCV 4.xの秋のアップデートがリリースされました．
 ![](https://github.com/opencv/opencv/wiki/images/dnn.png)
 
 * DNNモジュール:
-  * Intel® Inference Engineバックエンド(OpenVINO™)：
+  * Intel® Inference Engineバックエンド(OpenVINO™)追加：
     * 2019R3サポート
     * modern IE Core APIサポート
     * カスタムレイヤー管理の新しいアプローチ．現在，すべてのOpenCVレイヤーのフォールバックはIEのカスタムレイヤーとして実装されており，グラフの分割が少なくなるため効率が向上します．
