@@ -30,19 +30,19 @@ OpenCV 4.xの秋のアップデートがリリースされました．
 ![](https://github.com/opencv/opencv/wiki/images/speed.jpg)
 
 * パフォーマンス改善およびサポートするプラットフォーム追加：
-  * MIPS platformsのためのMSA SIMD実装追加: https://github.com/opencv/opencv/pull/15422
-  * OpenCV.jsの最適化 (GSoC projectの一部としてスレッド並列化およびSIMD実装が行われました): https://github.com/opencv/opencv/pull/15371
-  * SIMD intrinsicsを用いた最適化の拡充: dotProd, FAST corners, HOG, LK pyramid (VSX), norm, warpPerspective, etc
+  * MIPS platformsのためのMSA SIMD実装追加：https://github.com/opencv/opencv/pull/15422
+  * OpenCV.jsの最適化 (GSoC projectの一部としてスレッド並列化およびSIMD実装が行われました)：https://github.com/opencv/opencv/pull/15371
+  * SIMD intrinsicsを用いた最適化の拡充：dotProd, FAST corners, HOG, LK pyramid (VSX), norm, warpPerspective, etc
   * Cascade Lake世代CPU検出処理のバグ修正
 
 ![](https://github.com/opencv/opencv/wiki/images/github2.png)
 
 * OpenCVコミュニティからの多くの素晴らしいパッチ適用：
-  * GUI: topmostウィンドウモードサポート(Win32/COCOA)：https://github.com/opencv/opencv/pull/14872
-  * Java: 多次元のMat.toString()を扱う場合のバグ修正：https://github.com/opencv/opencv/pull/15181
+  * GUI：topmostウィンドウモードサポート(Win32/COCOA)：https://github.com/opencv/opencv/pull/14872
+  * Java：多次元のMat.toString()を扱う場合のバグ修正：https://github.com/opencv/opencv/pull/15181
   * "Turbo" colormapの実装追加 https://github.com/opencv/opencv/pull/15388
   * QRコード検出の検出精度改善：https://github.com/opencv/opencv/pull/15356
-  * GSoC: learning-based super-resolutionモジュール追加：https://github.com/opencv/opencv_contrib/pull/2229 and https://github.com/opencv/opencv_contrib/pull/2231
+  * GSoC：learning-based super-resolutionモジュール追加：https://github.com/opencv/opencv_contrib/pull/2229 and https://github.com/opencv/opencv_contrib/pull/2231
   * 白いarucoマーカーのコーナー検出精度改善：https://github.com/opencv/opencv_contrib/pull/2236
   * arucoマーカーのパターン生成ツール追加：https://github.com/opencv/opencv_contrib/pull/2250
   * そして，サンプル/チュートリアルのコードを改善し，クリーンアップしてくれた[@sturkmen72](http://github.com/sturkmen72)に感謝します
