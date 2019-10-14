@@ -1,6 +1,7 @@
 このページは<https://github.com/opencv/opencv/wiki/ChangeLog>を個人的に意訳したページです．また，原文にある内容が全て含まれていない場合があります．
 
 - [OpenCV 4.1.2](#4.1.2)
+- [OpenCV 4.1.1](#4.1.1)
 - [OpenCV 3.4](#3.4)
 - [OpenCV 3.3.1](#3.3.1)
 - [OpenCV 3.3](#3.3)
