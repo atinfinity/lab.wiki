@@ -177,6 +177,8 @@ OpenCV 4.xの夏のアップデートがリリースされました．
 
 本リリースのハイライト：
 
+![](https://github.com/opencv/opencv/wiki/images/dnn.png)
+
 <ul>
 <li>
 <p>DNN module:</p>
