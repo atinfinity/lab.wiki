@@ -7,6 +7,7 @@
 - [OpenCVのインストール](#opencv_install_ubuntu1504)
 - [動作確認](#checking_ubuntu1504)
 
+<a name="pkg_install_ubuntu1504"></a>
 ### パッケージのインストール
 <code>apt-get</code>コマンドを用いて各種パッケージをインストールする
 
