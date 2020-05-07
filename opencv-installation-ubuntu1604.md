@@ -12,7 +12,12 @@
 
 #### 開発ツール
 ```
+sudo apt-get -yV install build-essential
 sudo apt-get -yV install cmake
+```
+
+#### 行列演算
+```
 sudo apt-get -yV install libeigen3-dev
 ```
 
