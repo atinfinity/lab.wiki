@@ -1,0 +1,1 @@
+# OpenCVビルド(Ubuntu 18.04)
