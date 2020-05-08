@@ -82,7 +82,7 @@ tar xfvz opencv-4.3.0.tar.gz
 ```
 
 #### CMakeの実行
-<https://gist.github.com/atinfinity/4a69fb3a28346d97d2be91a0d074d035>を参考にCMakeを実行してMakefileを生成する
+<https://gist.github.com/atinfinity/35b82911694e15c2270677389f7128ae>を参考にCMakeを実行してMakefileを生成する
 
 #### ビルド
 ```
