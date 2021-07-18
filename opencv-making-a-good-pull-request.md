@@ -89,7 +89,8 @@ CIコンフィグレーションとしてどれを記載するか判断つかな
 
 ## チェックリスト
 
-OpenCVのGitHubリポジトリからPull Request作成するとチェックリストが自動生成される。チェックリスト（ここではOpenCV 4.5.3時点のチェックリストを示す）は以下の通りです。
+OpenCVのGitHubリポジトリからPull Request作成するとチェックリストが自動生成されます。  
+チェックリスト（ここではOpenCV 4.5.3時点のチェックリストを示す）は以下の通りです。
 <https://github.com/opencv/opencv/blob/4.5.3/.github/PULL_REQUEST_TEMPLATE.md>
 
 Pull Request作成時にこれらのチェックボックスに対する対応を行い、チェックを埋めておくとよいでしょう。
