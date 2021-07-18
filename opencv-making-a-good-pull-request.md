@@ -35,7 +35,7 @@ OpenCV 2.4系を管理するブランチ。
 
 - Only critical bugfixes will be accepted
 
-とあるので、クリティカルなバグ修正以外はこのブランチをターゲットにしてPull Requestを作ることはないです。
+とあるので、2.4系にも影響するクリティカルなバグ修正以外はこのブランチをターゲットにしてPull Requestを作ることはないです。
 
 ### 3.4
 
