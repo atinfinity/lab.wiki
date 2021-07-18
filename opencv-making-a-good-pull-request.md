@@ -17,7 +17,7 @@ OpenCVのソースコードを変更、追加する場合、以下のコーデ�
 
 ## ブランチ
 
-Merge Request時のターゲットブランチを決めるために以下のページを読むとよいです。  
+Pull Request時のターゲットブランチを決めるために以下のページを読むとよいです。  
 <https://github.com/opencv/opencv/wiki/Branches>
 
 <https://github.com/opencv/opencv/branches>、<https://github.com/opencv/opencv_contrib/branches>には以下のブランチがあります。
