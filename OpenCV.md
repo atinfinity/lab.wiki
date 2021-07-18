@@ -54,6 +54,7 @@ OpenCV
 - [[OpenCV Advent Calendar 2020投稿記事]]
 
 ## その他
+- [OpenCVにPull Requestを送るために](https://github.com/atinfinity/lab/wiki/opencv-making-a-good-pull-request)
 - [[OpenCV Change Logs（意訳）]]
 - [[OpenCV 3.0（サマリー＆意訳）]]
 - [[OpenCV 3.1（サマリー＆意訳）]]
