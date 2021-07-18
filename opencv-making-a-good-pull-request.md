@@ -1,6 +1,6 @@
 # OpenCVにPull Requestを送るために
 
-OpenCVにPull Requestを送る際に気を付けておくとよさそうだと思っている点をツラツラと書いてみました。適宜更新予定です。
+OpenCVにPull Requestを送る際に留意しておくとよさそうだと思っている点をツラツラと書いてみました。適宜更新予定です。
 
 ## How to contribute to OpenCV
 
