@@ -51,6 +51,7 @@ OpenCV
 - [[OpenCV Advent Calendar 2016投稿記事]]
 - [[OpenCV Advent Calendar 2017投稿記事]]
 - [[OpenCV Advent Calendar 2018投稿記事]]
+- [[OpenCV Advent Calendar 2020投稿記事]]
 
 ## その他
 - [[OpenCV Change Logs（意訳）]]
