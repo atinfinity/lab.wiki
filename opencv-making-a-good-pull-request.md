@@ -72,7 +72,20 @@ OpenCV 5以降を管理するブランチ。
 
 ## CIコンフィグレーション
 
+変更の影響が明らかな場合はテストを回すCIコンフィグレーションをPull Requestに記載することがあります。  
+記載例は<https://github.com/opencv/opencv/pull/20354#issue-683149771>です。  
+ここだと以下のように書かれていますね。
+
+```
+force_builders=Custom
+build_image:Custom=halide:16.04
+buildworker:Custom=linux-4,linux-6
+```
+
+CIコンフィグレーションの説明は以下にあります。  
 <https://github.com/opencv/opencv/wiki/CI-configuration>
+
+CIコンフィグレーションとしてどれを記載するか判断つかない場合は何も書かなくてよいでしょう。
 
 ## チェックリスト
 
