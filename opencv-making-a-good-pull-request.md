@@ -20,11 +20,22 @@ OpenCVのソースコードを変更、追加する場合、以下のコーデ�
 Merge Request時のターゲットブランチを決めるために以下のページを読むとよいです。  
 <https://github.com/opencv/opencv/wiki/Branches>
 
+<https://github.com/opencv/opencv/branches>、<https://github.com/opencv/opencv_contrib/branches>には以下のブランチがあります。
+
+- 2.4
+- 3.4
+- master
+- next
+
+これらのブランチの位置付けを後述します。
+
 ### 2.4
 
 OpenCV 2.4系を管理するブランチ。
 
-- クリティカルなバグ修正のみ適用される
+- Only critical bugfixes will be accepted
+
+とあるので、クリティカルなバグ修正以外はこのブランチをターゲットにしてPull Requestを作ることはないです。
 
 ### 3.4
 
@@ -54,7 +65,7 @@ OpenCV 5以降を管理するブランチ。
 
 ## テスト
 
-パフォーマンスに関わる変更を行う場合は以下のページを読んでおくとよいです。
+パフォーマンスに関わる変更を行う場合は以下のページを読んでおくとよいでしょう。
 
 - <https://github.com/opencv/opencv/wiki/HowToUsePerfTests>
 - <https://github.com/opencv/opencv/wiki/HowToWritePerfTests>
