@@ -1,0 +1,71 @@
+# OpenCVにPull Requestを送るために
+
+OpenCVにPull Requestを送る際に気を付けておくとよさそうだと思っている点をツラツラと書いてみました。適宜更新予定です。
+
+## How to contribute to OpenCV
+
+OpenCVのコントリビュートに関するお作法が書いてあります。  
+<https://github.com/opencv/opencv/wiki/How_to_contribute>
+
+Pull Request作成に関してはこちらを参照ください。  
+<https://github.com/opencv/opencv/wiki/How_to_contribute#making-a-good-pull-request>
+
+## コーディングガイドライン
+
+OpenCVのソースコードを変更、追加する場合、以下のコーディングガイドラインを一読し、準拠しておくとよいです。  
+<https://github.com/opencv/opencv/wiki/Coding_Style_Guide>
+
+## ブランチ
+
+Merge Request時のターゲットブランチを決めるために以下のページを読むとよいです。  
+<https://github.com/opencv/opencv/wiki/Branches>
+
+### 2.4
+
+OpenCV 2.4系を管理するブランチ。
+
+- クリティカルなバグ修正のみ適用される
+
+### 3.4
+
+OpenCV 3.4系を管理するブランチ。
+
+- Target this branch in case of these patches:
+  - bug fixes
+  - optimizations
+  - documentation improvements
+  - sample improvements or adding new samples for existing functionality
+  - small improvements or new features which don't break compatibility with previous releases
+  - and other patches which are applicable for the 3.4 branch
+
+上記記載があるので、OpenCV 3.4系に適用できるものは3.4ブランチをターゲットにしてPull Requestを作るのが望ましいと思います。
+
+### master
+
+OpenCV 4系を管理するブランチ。
+
+- API compatibility must be preserved
+- If your pull request is also applicable to the 3.4 branch, you should - choose that branch as "base"
+- If you've already created pull request based on the master branch, but - it is also applicable to 3.4, you will be asked to rebase it to 3.4, see the instruction in the following section.
+
+### next
+
+OpenCV 5以降を管理するブランチ。
+
+## テスト
+
+パフォーマンスに関わる変更を行う場合は以下のページを読んでおくとよいです。
+
+- <https://github.com/opencv/opencv/wiki/HowToUsePerfTests>
+- <https://github.com/opencv/opencv/wiki/HowToWritePerfTests>
+
+## CIコンフィグレーション
+
+<https://github.com/opencv/opencv/wiki/CI-configuration>
+
+## チェックリスト
+
+OpenCVのGitHubリポジトリからPull Request作成するとチェックリストが自動生成される。チェックリスト（ここではOpenCV 4.5.3時点のチェックリストを示す）は以下の通りです。
+<https://github.com/opencv/opencv/blob/4.5.3/.github/PULL_REQUEST_TEMPLATE.md>
+
+Pull Request作成時にこれらのチェックボックスに対する対応を行い、チェックを埋めておくとよいでしょう。
