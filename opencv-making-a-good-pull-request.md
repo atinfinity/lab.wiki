@@ -15,7 +15,7 @@ Pull Request作成に関してはこちらを参照ください。
 OpenCVのソースコードを変更、追加する場合、以下のコーディングガイドラインを一読し、準拠しておくとよいです。  
 <https://github.com/opencv/opencv/wiki/Coding_Style_Guide>
 
-## ブランチ
+## ターゲットブランチ
 
 Pull Request時のターゲットブランチを決めるために以下のページを読むとよいです。  
 <https://github.com/opencv/opencv/wiki/Branches>
@@ -65,7 +65,7 @@ OpenCV 5以降を管理するブランチ。
 
 ## テスト
 
-パフォーマンスに関わる変更を行う場合は以下のページを読んでおくとよいでしょう。
+パフォーマンスに関わる変更を行う場合、パフォーマンステスト結果が必要になります。以下のページを読んでおくとよいでしょう。
 
 - <https://github.com/opencv/opencv/wiki/HowToUsePerfTests>
 - <https://github.com/opencv/opencv/wiki/HowToWritePerfTests>
