@@ -82,10 +82,9 @@ build_image:Custom=halide:16.04
 buildworker:Custom=linux-4,linux-6
 ```
 
-指定できるCIコンフィグレーションの説明は以下にあります。  
+指定できるCIコンフィグレーションの説明は以下にあります。CIコンフィグレーションとしてどれを指定するか判断つかない場合は未記入のままでよいです。  
 <https://github.com/opencv/opencv/wiki/CI-configuration>
 
-CIコンフィグレーションとしてどれを指定するか判断つかない場合は未記入のままでよいです。
 
 ## チェックリスト
 
