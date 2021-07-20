@@ -41,7 +41,6 @@ OpenCV
 - [[cv::parallel_for_を使ってみる]]
 - [[OpenCV 3.0でTickMeterを使う]]
 - [[OpenCVのAVX-512対応]]
-- [[OpenCVのissueを発行する前に]]
 - [[highgui(WITH_GTK=ON)の振る舞いが違う理由を調べる]]
 - [[arucoモジュールを使ってみる]]
 - [[OpenCV 3.3.0で追加されたCMakeフラグ]]
@@ -54,6 +53,7 @@ OpenCV
 - [[OpenCV Advent Calendar 2020投稿記事]]
 
 ## その他
+- [[OpenCVのissueを発行する前に]]
 - [OpenCVにPull Requestを送るために](https://github.com/atinfinity/lab/wiki/opencv-making-a-good-pull-request)
 - [[OpenCV Change Logs（意訳）]]
 - [[OpenCV 3.0（サマリー＆意訳）]]
