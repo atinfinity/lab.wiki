@@ -36,6 +36,7 @@ sudo apt-get -yV install libtbb-dev
 ```
 
 #### 画像フォーマット関連
+
 ```
 sudo apt-get -yV install libjpeg-dev
 sudo apt-get -yV install libopenjp2-7-dev
@@ -45,8 +46,13 @@ sudo apt-get -yV install libopenexr-dev
 sudo apt-get -yV install libwebp-dev
 ```
 
-### 動画像関連
+#### 動画像関連
+
 ```
+sudo apt-get -yV install libavcodec-dev
+sudo apt-get -yV install libavformat-dev
+sudo apt-get -yV install libavutil-dev
+sudo apt-get -yV install libswscale-dev
 sudo apt-get -yV install libavresample-dev
 ```
 
