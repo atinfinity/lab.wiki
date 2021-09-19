@@ -45,8 +45,13 @@ sudo apt-get -yV install libopenexr-dev
 sudo apt-get -yV install libwebp-dev
 ```
 
-### 動画像関連
+#### 動画像関連
+
 ```
+sudo apt-get -yV install libavcodec-dev
+sudo apt-get -yV install libavformat-dev
+sudo apt-get -yV install libavutil-dev
+sudo apt-get -yV install libswscale-dev
 sudo apt-get -yV install libavresample-dev
 ```
 
