@@ -64,7 +64,7 @@ sudo apt-get -yV install libhdf5-dev
 #### Python関連
 ```
 sudo apt-get -yV install libpython3-dev
-sudo apt-get -yV install python3-numpy python3-scipy python3-matplotlib
+sudo apt-get -yV install python3-numpy
 ```
 
 #### 備考
