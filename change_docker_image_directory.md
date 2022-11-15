@@ -14,6 +14,7 @@
 
 ```shell
 $ sudo service docker stop
+$ sudo systemctl stop docker.socket
 ```
 
 ## /var/lib/dockerのデータ退避
