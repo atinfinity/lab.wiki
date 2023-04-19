@@ -6,8 +6,8 @@
 ## 動作確認環境
 筆者は以下の環境で動作確認しました．
 
-- OS : Ubuntu 18.04 64 bit
-- Docker : v18.09.2
+- OS : Ubuntu 22.04 64 bit
+- Docker : v23.0.4
 
 ## dockerサービス停止
 設定変更を行う前にdockerのサービスを停止させます．
