@@ -1,15 +1,18 @@
 # docker image保存先を外部ストレージに変更する
 
 ## はじめに
+
 通常，docker imageは`/var/lib/docker`以下に保存されますが，dockerの使い方によっては容量に余裕がある別ストレージに保存したいということもあります．ここではdocker image保存先を外部ストレージに変更する方法をまとめます．
 
 ## 動作確認環境
+
 筆者は以下の環境で動作確認しました．
 
 - OS : Ubuntu 22.04 64 bit
-- Docker : v23.0.4
+- Docker Engine : v23.0.4
 
 ## dockerサービス停止
+
 設定変更を行う前にdockerのサービスを停止させます．
 
 ```shell
@@ -18,6 +21,7 @@ $ sudo systemctl stop docker.socket
 ```
 
 ## /var/lib/dockerのデータ退避
+
 これまでのデータは`/var/lib/docker`に残っているので外部ストレージにデータを退避します．  
 以降の説明では，`/mnt/extra`に外部ストレージがマウントされていることとします．
 
@@ -27,6 +31,7 @@ $ sudo rsync -aXS /var/lib/docker/. /mnt/extra/docker/
 ```
 
 ## 設定変更
+
 `/etc/docker/daemon.json`に以下のような記述を行うことでdocker imageのデータ保存先を`/mnt/extra/docker`に設定します．
 
 ```json
@@ -50,6 +55,7 @@ $ sudo rsync -aXS /var/lib/docker/. /mnt/extra/docker/
 とあるようにgraphオプションが削除されたためです。
 
 ## 設定の反映
+
 これまでの設定を反映するために以下のコマンドを実行し，デーモンをリロードしてdockerサービスを起動します．
 
 ```shell
@@ -58,6 +64,7 @@ $ sudo service docker start
 ```
 
 ## 動作確認
+
 ```shell
 $ docker info | grep "Docker Root Dir"
 ```
@@ -71,6 +78,7 @@ Docker Root Dir: /mnt/extra/docker
 となっていれば設定が正しく反映できていることがわかります．
 
 ## 不要ファイルの削除
+
 これまでの設定で`/var/lib/docker`は不要になったので削除しておきます．
 
 ```shell
@@ -78,5 +86,7 @@ $ sudo rm -rf /var/lib/docker
 ```
 
 ## 参考URL
+
 - http://blog.callas1900.net/2017/01/varlibdocker.html
 - https://sandro-keil.de/blog/docker-daemon-tuning-and-json-file-configuration/
+- https://docs.docker.com/engine/release-notes/23.0/#removed
