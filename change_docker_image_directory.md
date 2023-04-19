@@ -35,6 +35,20 @@ $ sudo rsync -aXS /var/lib/docker/. /mnt/extra/docker/
 } 
 ```
 
+また、Docker Engine 23.0以降を使っている方は以下のように設定します。
+
+```json
+{
+  "data-root": "/mnt/extra/docker"
+} 
+```
+
+というのも、<https://docs.docker.com/engine/release-notes/23.0/#removed>に
+
+> Remove the `-g` and `--graph` daemon options in favor of `--data-root`.
+
+とあるようにgraphオプションが削除されたためです。
+
 ## 設定の反映
 これまでの設定を反映するために以下のコマンドを実行し，デーモンをリロードしてdockerサービスを起動します．
 
