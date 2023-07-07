@@ -35,7 +35,7 @@ $ sudo rsync -aXS /var/lib/docker/. /mnt/extra/docker/
 `/etc/docker/daemon.json`に設定を記述することでdocker imageのデータ保存先を`/mnt/extra/docker`に設定します。  
 Docker Engineのバージョンによって設定方法が異なる点に注意が必要です。
 
-### Docker Engine 20.10以前
+### Docker Engine 23.0未満
 
 `/etc/docker/daemon.json`に以下のような記述を行い、docker imageのデータ保存先を`/mnt/extra/docker`に設定します。
 
